@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="system-ui, sans-serif">
+  <title>A typed one-time code is relayed by a phishing site; a passkey assertion is not</title>
+  <desc>Two panels. Top: a user types a six-digit code into a phishing page, which relays it to the real site; the code carries no origin, so the real site accepts it. Bottom: the user's browser reports the origin of the phishing page to the authenticator, which holds credentials only for the real site's RP ID, so it has nothing to sign for the lookalike. On the real site, the assertion is signed together with the origin and the RP ID hash, and the server checks the challenge, the origin, the RP ID hash and the signature.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Typed one-time code</text>
+  <rect x="12" y="40" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="77" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">User</text>
+  <text x="77" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">types 6 digits</text>
+  <rect x="200" y="40" width="170" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="285" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Phishing page</text>
+  <text x="285" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">looks like Parcel</text>
+  <rect x="430" y="40" width="140" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="500" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Real site</text>
+  <text x="500" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">checks the code</text>
+  <line x1="142" y1="68" x2="200" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="370" y1="68" x2="430" y2="68" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="582" y="62" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">accepted</text>
+  <text x="582" y="82" text-anchor="start" font-size="13" fill="var(--muted)">carries no origin</text>
+  <line x1="12" y1="126" x2="708" y2="126" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="154" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Passkey (WebAuthn)</text>
+  <rect x="12" y="172" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="87" y="196.45" text-anchor="middle" font-size="14" fill="currentColor">Browser</text>
+  <text x="87" y="213.65" text-anchor="middle" font-size="13" fill="var(--muted)">reports the origin</text>
+  <rect x="206" y="172" width="200" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="306" y="196.45" text-anchor="middle" font-size="14" fill="currentColor">Authenticator</text>
+  <text x="306" y="213.65" text-anchor="middle" font-size="13" fill="var(--muted)">credential: parcel.example</text>
+  <line x1="162" y1="200" x2="206" y2="200" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="450" y="172" width="258" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="579" y="196.45" text-anchor="middle" font-size="14" fill="currentColor">On the lookalike origin</text>
+  <text x="579" y="213.65" text-anchor="middle" font-size="13" fill="var(--muted)">no credential for its RP ID</text>
+  <line x1="406" y1="200" x2="450" y2="200" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="12" y="262" text-anchor="start" font-size="13" fill="currentColor">On the real site the authenticator signs the challenge together with the origin and the RP ID hash.</text>
+  <rect x="12" y="280" width="696" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360" y="304.45" text-anchor="middle" font-size="14" fill="currentColor">Real site's check</text>
+  <text x="360" y="321.65" text-anchor="middle" font-size="13" fill="var(--muted)">type, challenge, origin, RP ID hash, then the signature with the credential's public key</text>
+  <text x="12" y="366" text-anchor="start" font-size="13" fill="var(--muted)">From the WebAuthn Level 3 steps (section 7.2). The author did not run a browser.</text>
+</svg>

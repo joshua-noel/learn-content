@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 315" font-family="system-ui, sans-serif">
+  <title>Anatomy of one agent evaluation</title>
+  <desc>A task enters a clean trial where a model and harness act on an environment. The trial leaves an outcome (the end state) and a transcript (every step). Graders score mainly the outcome, read the transcript for evidence, and produce a score.</desc>
+  <defs><marker id="m-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="m-model" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="m-neutral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="m-tool" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker></defs>
+  <rect x="8" y="125" width="100" height="70" rx="8" fill="var(--surface)" stroke="var(--muted)" stroke-width="2"/>
+  <text x="58.0" y="146.9" text-anchor="middle" font-size="14" fill="currentColor">Task</text>
+  <text x="58.0" y="164.9" text-anchor="middle" font-size="14" fill="currentColor">inputs and</text>
+  <text x="58.0" y="182.9" text-anchor="middle" font-size="14" fill="currentColor">criteria</text>
+  <line x1="108" y1="160" x2="128" y2="160" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-neutral)"/>
+  <rect x="130" y="40" width="260" height="240" rx="8" fill="none" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="260" y="64" text-anchor="middle" font-size="14" fill="currentColor" font-weight="700">One trial, clean start</text>
+  <rect x="146" y="78" width="100" height="50" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="196.0" y="107.9" text-anchor="middle" font-size="14" fill="currentColor">Model</text>
+  <rect x="276" y="78" width="100" height="50" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="326.0" y="107.9" text-anchor="middle" font-size="14" fill="currentColor">Harness</text>
+  <line x1="246" y1="103" x2="274" y2="103" stroke="var(--c1)" stroke-width="2" marker-end="url(#m-model)"/>
+  <rect x="146" y="196" width="230" height="66" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="261.0" y="224.9" text-anchor="middle" font-size="14" fill="currentColor">Environment</text>
+  <text x="261.0" y="242.9" text-anchor="middle" font-size="14" fill="currentColor">files, database, web app</text>
+  <line x1="326" y1="128" x2="326" y2="194" stroke="var(--c2)" stroke-width="2" marker-end="url(#m-tool)"/>
+  <text x="334" y="166" text-anchor="start" font-size="13" fill="currentColor">actions</text>
+  <line x1="196" y1="194" x2="196" y2="130" stroke="var(--c3)" stroke-width="2" marker-end="url(#m-data)"/>
+  <text x="204" y="166" text-anchor="start" font-size="13" fill="currentColor">observations</text>
+  <rect x="410" y="90" width="110" height="64" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="465.0" y="117.9" text-anchor="middle" font-size="14" fill="currentColor">Outcome</text>
+  <text x="465.0" y="135.9" text-anchor="middle" font-size="14" fill="currentColor">end state</text>
+  <rect x="410" y="196" width="110" height="64" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="465.0" y="223.9" text-anchor="middle" font-size="14" fill="currentColor">Transcript</text>
+  <text x="465.0" y="241.9" text-anchor="middle" font-size="14" fill="currentColor">every step</text>
+  <line x1="376" y1="222" x2="408" y2="228" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-neutral)"/>
+  <line x1="376" y1="200" x2="408" y2="140" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-neutral)"/>
+  <rect x="548" y="90" width="162" height="64" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="629.0" y="118.0" text-anchor="middle" font-size="13" fill="currentColor">Graders</text>
+  <text x="629.0" y="135.1" text-anchor="middle" font-size="13" fill="currentColor">code, model, human</text>
+  <rect x="548" y="196" width="162" height="64" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="629.0" y="215.6" text-anchor="middle" font-size="13" fill="currentColor">Score</text>
+  <text x="629.0" y="232.6" text-anchor="middle" font-size="13" fill="currentColor">pass or fail,</text>
+  <text x="629.0" y="249.6" text-anchor="middle" font-size="13" fill="currentColor">plus partial credit</text>
+  <line x1="520" y1="122" x2="546" y2="122" stroke="var(--muted)" stroke-width="3" marker-end="url(#m-neutral)"/>
+  <line x1="520" y1="228" x2="548" y2="152" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m-neutral)"/>
+  <line x1="629" y1="154" x2="629" y2="194" stroke="var(--c3)" stroke-width="2" marker-end="url(#m-data)"/>
+  <text x="130" y="303" text-anchor="start" font-size="13" fill="currentColor">Solid arrow: grade this. Dashed arrow: read it, grade it sparingly.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui, sans-serif">
+  <title>One decode step on 4 and on 8 GPUs</title>
+  <desc>Two stacked columns for the 70B model with 32 requests of 2,000 cached tokens. On 4 GPUs the step takes 22.0 ms, of which 1.7 ms is communication. On 8 GPUs it takes 11.9 ms, of which 1.8 ms is communication. A dashed outline shows the 11.0 ms that halving would give. The memory time halves, the communication time does not, so 8 GPUs are 1.85 times faster, not twice.</desc>
+  <text x="14.0" y="26.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Decode step, 70B model, 32 requests with 2,000 cached tokens each</text>
+  <line x1="60.0" y1="290.0" x2="500.0" y2="290.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <rect x="90.0" y="95.9" width="90.0" height="194.1" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="90.0" y="79.6" width="90.0" height="16.3" rx="2" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="135.0" y="69.6" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">22.0 ms</text>
+  <text x="135.0" y="312.0" text-anchor="middle" font-size="14" fill="currentColor">4 GPUs</text>
+  <text x="82.0" y="92.7" text-anchor="end" font-size="13" fill="var(--muted)">1.7 ms</text>
+  <rect x="230.0" y="192.9" width="90.0" height="97.1" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="230.0" y="176.0" width="90.0" height="17.0" rx="2" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="275.0" y="166.0" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">11.9 ms</text>
+  <text x="275.0" y="312.0" text-anchor="middle" font-size="14" fill="currentColor">8 GPUs</text>
+  <text x="222.0" y="189.4" text-anchor="end" font-size="13" fill="var(--muted)">1.8 ms</text>
+  <rect x="370.0" y="184.8" width="90.0" height="105.2" rx="2" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="415.0" y="174.8" text-anchor="middle" font-size="14" fill="var(--muted)">11.0 ms</text>
+  <text x="415.0" y="312.0" text-anchor="middle" font-size="14" fill="var(--muted)">8 GPUs, if halved</text>
+  <text x="275.0" y="54.0" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.85 times faster, not 2</text>
+  <rect x="530.0" y="110.0" width="18.0" height="18.0" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="556.0" y="124.0" text-anchor="start" font-size="13" fill="currentColor">reading weights</text>
+  <text x="556.0" y="142.0" text-anchor="start" font-size="13" fill="currentColor">and cache from memory</text>
+  <rect x="530.0" y="170.0" width="18.0" height="18.0" rx="2" fill="var(--accent)" stroke="var(--accent)" stroke-width="1"/>
+  <text x="556.0" y="184.0" text-anchor="start" font-size="13" fill="currentColor">all-reduces</text>
+  <text x="556.0" y="202.0" text-anchor="start" font-size="13" fill="currentColor">(communication)</text>
+</svg>

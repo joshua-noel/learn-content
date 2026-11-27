@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">A seat's states, and how an expired hold counts as free without any background job</title>
+<desc id="d">Three states, free, held and sold. An arrow from free to held is labeled hold. An arrow from held to sold is labeled confirm with the same hold id. An arrow from held back to free is labeled release. A dashed loop on held is labeled the next buyer's hold statement after hold_expires_at. A control box says that a held seat whose expiry has passed is treated as free by the hold statement, so correctness does not need a sweeper.</desc>
+<defs><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c5)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">One seat row</text>
+<rect x="30" y="120" width="150" height="80" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="105" y="157" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">free</text>
+<text x="105" y="175" font-size="13" text-anchor="middle" style="fill:var(--muted)">status = 'free'</text>
+<rect x="270" y="120" width="180" height="80" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="157" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">held</text>
+<text x="360" y="175" font-size="13" text-anchor="middle" style="fill:var(--muted)">hold_id, expiry</text>
+<rect x="540" y="120" width="150" height="80" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="615" y="157" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">sold</text>
+<text x="615" y="175" font-size="13" text-anchor="middle" style="fill:var(--muted)">order_id</text>
+<line x1="180" y1="150" x2="270" y2="150" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="225" y="140" font-size="14" text-anchor="middle" style="fill:var(--fg)">hold</text>
+<line x1="450" y1="150" x2="540" y2="150" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="495" y="140" font-size="14" text-anchor="middle" style="fill:var(--fg)">confirm</text>
+<line x1="270" y1="180" x2="180" y2="180" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="225" y="200" font-size="14" text-anchor="middle" style="fill:var(--fg)">release</text>
+<path d="M 330 120 C 330 72, 390 72, 390 120" style="fill:none;stroke:var(--c5);stroke-width:2" stroke-dasharray="6 4" marker-end="url(#ah-c5)"/>
+<text x="410" y="84" font-size="13" text-anchor="start" style="fill:var(--muted)">after the expiry, the next buyer</text>
+<text x="410" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">takes it with the same statement</text>
+<rect x="30" y="235" width="660" height="105" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="266" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">The guard in the hold statement</text>
+<text x="360" y="284" font-size="13" text-anchor="middle" style="fill:var(--muted)">WHERE status = 'free' OR (status = 'held' AND hold_expires_at &lt;= now())</text>
+<text x="360" y="302" font-size="13" text-anchor="middle" style="fill:var(--muted)">An expired hold counts as free as soon as its time passes.</text>
+<text x="360" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">A sweeper only tidies; correctness never waits for it.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img">
+<title>Why accepting with probability min(1, p over q) gives exactly p</title>
+<desc>For four tokens A to D the target model has probabilities 0.5, 0.3, 0.15 and 0.05 and the draft model has 0.3, 0.4, 0.2 and 0.1. For each token the overlap, the smaller of the two, is the probability mass that is accepted, 0.3, 0.3, 0.15 and 0.05, which adds to 0.8. Where the draft is too high, on tokens B, C and D, the surplus is rejected. Where the target is higher, on token A, the shortfall of 0.2 is made up by resampling from the residual.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<line x1="70" y1="230" x2="690" y2="230" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="70" y1="60" x2="70" y2="230" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="66" y1="230.0" x2="70" y2="230.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="62" y="235.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<line x1="66" y1="168.1818181818182" x2="70" y2="168.1818181818182" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="62" y="173.1818181818182" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.2</text>
+<line x1="66" y1="106.36363636363637" x2="70" y2="106.36363636363637" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="62" y="111.36363636363637" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.4</text>
+<line x1="66" y1="75.45454545454547" x2="70" y2="75.45454545454547" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="62" y="80.45454545454547" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.5</text>
+<rect x="110" y="137.27272727272728" width="44" height="92.72727272727272" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="160" y="137.27272727272728" width="44" height="92.72727272727272" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="160" y="75.45454545454547" width="44" height="61.81818181818181" rx="0" style="fill:var(--accent);fill-opacity:0.45;stroke:var(--accent);stroke-width:1.5;"/>
+<text x="132" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">q</text>
+<text x="182" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">p</text>
+<text x="157" y="270" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">token A</text>
+<text x="132" y="131.27272727272728" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.3</text>
+<text x="182" y="69.45454545454547" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.5</text>
+<rect x="260" y="137.27272727272728" width="44" height="92.72727272727272" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="260" y="106.36363636363637" width="44" height="30.909090909090917" rx="0" style="fill:var(--c6);fill-opacity:0.45;stroke:var(--c6);stroke-width:1.5;"/>
+<rect x="310" y="137.27272727272728" width="44" height="92.72727272727272" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="282" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">q</text>
+<text x="332" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">p</text>
+<text x="307" y="270" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">token B</text>
+<text x="282" y="100.36363636363637" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.4</text>
+<text x="332" y="131.27272727272728" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.3</text>
+<rect x="410" y="183.63636363636363" width="44" height="46.36363636363636" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="410" y="168.1818181818182" width="44" height="15.454545454545459" rx="0" style="fill:var(--c6);fill-opacity:0.45;stroke:var(--c6);stroke-width:1.5;"/>
+<rect x="460" y="183.63636363636363" width="44" height="46.36363636363636" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="432" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">q</text>
+<text x="482" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">p</text>
+<text x="457" y="270" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">token C</text>
+<text x="432" y="162.1818181818182" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.2</text>
+<text x="482" y="177.63636363636363" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.15</text>
+<rect x="560" y="214.54545454545456" width="44" height="15.454545454545453" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="560" y="199.0909090909091" width="44" height="15.454545454545453" rx="0" style="fill:var(--c6);fill-opacity:0.45;stroke:var(--c6);stroke-width:1.5;"/>
+<rect x="610" y="214.54545454545456" width="44" height="15.454545454545453" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="582" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">q</text>
+<text x="632" y="250" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">p</text>
+<text x="607" y="270" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">token D</text>
+<text x="582" y="193.0909090909091" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.1</text>
+<text x="632" y="208.54545454545456" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0.05</text>
+<rect x="460" y="14" width="14" height="14" rx="0" style="fill:var(--c2);fill-opacity:0.6;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="480" y="26" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">accepted overlap: min(p, q)</text>
+<rect x="460" y="36" width="14" height="14" rx="0" style="fill:var(--c6);fill-opacity:0.45;stroke:var(--c6);stroke-width:1.5;"/>
+<text x="480" y="48" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">draft surplus: rejected</text>
+<rect x="460" y="58" width="14" height="14" rx="0" style="fill:var(--accent);fill-opacity:0.45;stroke:var(--accent);stroke-width:1.5;"/>
+<text x="480" y="70" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">target shortfall: filled by resampling</text>
+<text x="110" y="28" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Overlap = 0.3 + 0.3 + 0.15 + 0.05 = 0.8</text>
+</svg>

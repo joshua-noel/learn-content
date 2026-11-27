@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Transaction boundaries around a seat hold and a payment</title>
+<desc id="d">Transaction 1 holds the seat with an expiry. Then the service calls the card processor with an idempotency key, outside any database transaction. On success transaction 2 marks the seat sold. On failure an undo transaction releases the hold. If the service crashes the hold expires on its own.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<rect x="20" y="60" width="200" height="150" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12" stroke-dasharray="6 4"/>
+<text x="120" y="52" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Transaction 1</text>
+<rect x="40" y="80" width="160" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120.0" y="110.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Hold seat</text>
+<rect x="40" y="142" width="160" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120.0" y="172.0" font-size="13" text-anchor="middle" font-weight="bold" style="fill:currentColor">Insert hold + expiry</text>
+<rect x="270" y="100" width="170" height="80" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18" stroke-dasharray="6 4"/>
+<text x="355.0" y="135.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Charge card</text>
+<text x="355.0" y="155.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">idempotency key</text>
+<text x="355" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">outside any transaction</text>
+<rect x="500" y="60" width="200" height="150" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12" stroke-dasharray="6 4"/>
+<text x="600" y="52" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Transaction 2</text>
+<rect x="520" y="80" width="160" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600.0" y="110.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Mark seat sold</text>
+<rect x="520" y="142" width="160" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600.0" y="172.0" font-size="13" text-anchor="middle" font-weight="bold" style="fill:currentColor">Record payment id</text>
+<line x1="220" y1="140" x2="268" y2="140" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<line x1="440" y1="140" x2="498" y2="140" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="470" y="128" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">ok</text>
+<path d="M355 180 L355 262" style="fill:none;stroke:var(--c5);stroke-width:2" marker-end="url(#ah)"/>
+<text x="365" y="225" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c5)">declined or error</text>
+<rect x="230" y="266" width="250" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="355.0" y="299.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Undo: release the hold</text>
+<rect x="520" y="266" width="180" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="610.0" y="289.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Crash anywhere</text>
+<text x="610.0" y="309.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">hold expires on its own</text>
+<text x="360" y="385" font-size="14" text-anchor="middle" style="fill:var(--muted)">Each local transaction is short. The expiry is the safety net.</text>
+</svg>

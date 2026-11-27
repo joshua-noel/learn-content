@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Sliding-window attention and how far it reaches</title>
+  <desc>Left: a causal mask restricted to a window of 4 positions, for 12 positions; each row may see itself and the 3 before it. Right: for a longer sequence, the number of positions the last token depends on after 1 to 5 layers grows by 3 each layer, which is layers times (window minus one) plus one.</desc>
+  <text x="14.0" y="24.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">which keys each query may see (window 4)</text>
+  <rect x="14.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="35.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="40.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="35.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="56.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="61.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="35.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="56.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="77.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="82.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="35.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="56.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="77.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="98.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="103.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="56.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="77.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="98.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="119.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="124.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="77.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="98.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="119.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="140.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="145.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="98.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="119.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="140.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="161.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="166.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="119.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="140.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="161.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="182.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="203.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="187.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="140.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="161.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="182.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="203.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="224.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="208.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="161.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="182.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="203.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="224.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="245.0" y="229.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="182.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="203.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="224.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="245.0" y="250.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="14.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="35.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="56.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="77.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="98.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="119.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="140.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="161.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--surface)" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="182.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="203.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="224.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <rect x="245.0" y="271.0" width="19.0" height="19.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="14.0" y="308.0" text-anchor="start" font-size="13" fill="var(--muted)">rows: queries, columns: keys</text>
+  <text x="420.0" y="24.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">positions the last token depends on</text>
+  <text x="420.0" y="70.0" text-anchor="start" font-size="14" fill="currentColor">1 layer</text>
+  <rect x="500.0" y="52.0" width="40.0" height="26.0" rx="3" fill="var(--c2)" stroke="var(--c2)" stroke-width="1"/>
+  <text x="548.0" y="71.0" text-anchor="start" font-size="14" fill="currentColor">4</text>
+  <text x="420.0" y="114.0" text-anchor="start" font-size="14" fill="currentColor">2 layers</text>
+  <rect x="500.0" y="96.0" width="70.0" height="26.0" rx="3" fill="var(--c2)" stroke="var(--c2)" stroke-width="1"/>
+  <text x="578.0" y="115.0" text-anchor="start" font-size="14" fill="currentColor">7</text>
+  <text x="420.0" y="158.0" text-anchor="start" font-size="14" fill="currentColor">3 layers</text>
+  <rect x="500.0" y="140.0" width="100.0" height="26.0" rx="3" fill="var(--c2)" stroke="var(--c2)" stroke-width="1"/>
+  <text x="608.0" y="159.0" text-anchor="start" font-size="14" fill="currentColor">10</text>
+  <text x="420.0" y="202.0" text-anchor="start" font-size="14" fill="currentColor">4 layers</text>
+  <rect x="500.0" y="184.0" width="130.0" height="26.0" rx="3" fill="var(--c2)" stroke="var(--c2)" stroke-width="1"/>
+  <text x="638.0" y="203.0" text-anchor="start" font-size="14" fill="currentColor">13</text>
+  <text x="420.0" y="246.0" text-anchor="start" font-size="14" fill="currentColor">5 layers</text>
+  <rect x="500.0" y="228.0" width="160.0" height="26.0" rx="3" fill="var(--c2)" stroke="var(--c2)" stroke-width="1"/>
+  <text x="668.0" y="247.0" text-anchor="start" font-size="14" fill="currentColor">16</text>
+  <text x="420.0" y="290.0" text-anchor="start" font-size="14" fill="var(--muted)">window 4: each layer adds 3, so layers x 3 + 1</text>
+  <text x="420.0" y="312.0" text-anchor="start" font-size="14" fill="var(--muted)">Mistral 7B: 4,096 x 32 = 131,072</text>
+</svg>

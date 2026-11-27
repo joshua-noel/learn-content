@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-labelledby="t d">
+<title id="t">State machine replication ships commands; log shipping ships effects</title>
+<desc id="d">Two designs side by side. On the left, a leader sends the same command to three replicas and each replica runs it, so every replica computes; this needs a deterministic command. On the right, a primary runs the command once and sends the changes it made, in a log of data-block updates, to standbys that only apply them; this avoids the determinism requirement but only the primary computes.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Ship the command</text>
+<text x="20" y="48" font-size="13" text-anchor="start" style="fill:var(--muted)">state machine replication</text>
+<rect x="20" y="70" width="130" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="85" y="91" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Leader</text>
+<text x="85" y="109" font-size="13" text-anchor="middle" style="fill:var(--muted)">orders the log</text>
+<rect x="210" y="70" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="280" y="91" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica 1</text>
+<text x="280" y="109" font-size="13" text-anchor="middle" style="fill:var(--muted)">runs it too</text>
+<line x1="150" y1="95" x2="208" y2="95" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="210" y="134" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="280" y="155" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica 2</text>
+<text x="280" y="173" font-size="13" text-anchor="middle" style="fill:var(--muted)">runs it too</text>
+<line x1="150" y1="95" x2="208" y2="159" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="210" y="198" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="280" y="219" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica 3</text>
+<text x="280" y="237" font-size="13" text-anchor="middle" style="fill:var(--muted)">runs it too</text>
+<line x1="150" y1="95" x2="208" y2="223" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="85" y="150" font-size="13" text-anchor="middle" style="fill:var(--muted)">sends:</text>
+<text x="85" y="168" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">command</text>
+<text x="380" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Ship the effects</text>
+<text x="380" y="48" font-size="13" text-anchor="start" style="fill:var(--muted)">log shipping, as PostgreSQL does</text>
+<rect x="380" y="70" width="130" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="445" y="91" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Primary</text>
+<text x="445" y="109" font-size="13" text-anchor="middle" style="fill:var(--muted)">runs the command</text>
+<rect x="570" y="70" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="640" y="91" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Standby 1</text>
+<text x="640" y="109" font-size="13" text-anchor="middle" style="fill:var(--muted)">applies changes</text>
+<line x1="510" y1="95" x2="568" y2="95" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="570" y="134" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="640" y="155" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Standby 2</text>
+<text x="640" y="173" font-size="13" text-anchor="middle" style="fill:var(--muted)">applies changes</text>
+<line x1="510" y1="95" x2="568" y2="159" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="570" y="198" width="140" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="640" y="219" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Standby 3</text>
+<text x="640" y="237" font-size="13" text-anchor="middle" style="fill:var(--muted)">applies changes</text>
+<line x1="510" y1="95" x2="568" y2="223" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="445" y="150" font-size="13" text-anchor="middle" style="fill:var(--muted)">sends:</text>
+<text x="445" y="168" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">block changes</text>
+<rect x="20" y="276" width="330" height="76" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="185" y="301" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Every replica computes</text>
+<text x="185" y="319" font-size="13" text-anchor="middle" style="fill:var(--muted)">Needs a deterministic command:</text>
+<text x="185" y="337" font-size="13" text-anchor="middle" style="fill:var(--muted)">no clock, no random, no set order</text>
+<rect x="380" y="276" width="320" height="76" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="540" y="301" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Only the primary computes</text>
+<text x="540" y="319" font-size="13" text-anchor="middle" style="fill:var(--muted)">No determinism needed, but the log</text>
+<text x="540" y="337" font-size="13" text-anchor="middle" style="fill:var(--muted)">is tied to the storage format</text>
+</svg>

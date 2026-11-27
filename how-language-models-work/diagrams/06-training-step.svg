@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">One training step</title>
+<desc id="d">A row of five boxes: text, tokens, model, prediction, loss. For the text the cat sat, the model gives the token sat a probability of 0.125, so the loss is minus the natural log of 0.125, which is 2.08. A return arrow labeled gradient runs from the loss back to the model parameters, which are changed a little.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="71" y="56" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c3)" font-weight="600">Text</text>
+<rect x="10" y="70" width="122" height="96" rx="8" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="71" y="112" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">the cat sat</text>
+<text x="71" y="138" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">on the mat</text>
+<text x="211" y="56" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c3)" font-weight="600">Tokens</text>
+<rect x="150" y="70" width="122" height="96" rx="8" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="211" y="112" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">ids 7 1 6</text>
+<text x="211" y="138" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">the|cat|sat</text>
+<text x="351" y="56" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c4)" font-weight="600">Model</text>
+<rect x="290" y="70" width="122" height="96" rx="8" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="351" y="112" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">parameters</text>
+<text x="351" y="138" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">(the weights)</text>
+<text x="491" y="56" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c5)" font-weight="600">Prediction</text>
+<rect x="430" y="70" width="122" height="96" rx="8" fill="var(--c5)" fill-opacity="0.22" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="491" y="112" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">P(sat | cat)</text>
+<text x="491" y="138" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">= 0.125</text>
+<text x="631" y="56" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c5)" font-weight="600">Loss</text>
+<rect x="570" y="70" width="122" height="96" rx="8" fill="var(--c5)" fill-opacity="0.22" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="631" y="112" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">-ln 0.125</text>
+<text x="631" y="138" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">= 2.08</text>
+<line x1="134" y1="118" x2="147" y2="118" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="274" y1="118" x2="287" y2="118" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="414" y1="118" x2="427" y2="118" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="554" y1="118" x2="567" y2="118" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 631 170 L 631 218 L 351 218 L 351 172" stroke="var(--accent)" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="491" y="246" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--accent)" font-weight="600">Gradient: change every parameter a little to lower the loss</text>
+<text x="10" y="308" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Repeated for every position in every batch. The text is not stored; only the parameters change.</text>
+</svg>

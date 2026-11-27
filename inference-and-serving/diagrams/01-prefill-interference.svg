@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>Three ways to treat one large prefill</title>
+  <desc>Three timelines on a shared scale of 0 to 260 milliseconds, 40 users decoding. First lane: the whole 4,000-token prompt joins one pass, which takes 215 milliseconds, and the decoding users get no token for that time. Second lane: chunked prefill puts about 472 prompt tokens into each pass with the decodes, nine passes of 27 milliseconds each, so the users wait 27 milliseconds between tokens. Third lane: the prompt is prefilled on other GPUs, taking 213 milliseconds there, and the decoding GPUs keep a steady 8 millisecond rhythm but must receive the prompt's keys and values.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <line x1="150.0" y1="338.0" x2="696.0" y2="338.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="150.0" y1="338.0" x2="150.0" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="150.0" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">0</text>
+  <line x1="247.5" y1="338.0" x2="247.5" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="247.5" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">50</text>
+  <line x1="345.0" y1="338.0" x2="345.0" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="345.0" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">100</text>
+  <line x1="442.5" y1="338.0" x2="442.5" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="442.5" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">150</text>
+  <line x1="540.0" y1="338.0" x2="540.0" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="540.0" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">200</text>
+  <line x1="637.5" y1="338.0" x2="637.5" y2="343.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="637.5" y="358.0" text-anchor="middle" font-size="13" fill="currentColor">250</text>
+  <text x="696.0" y="358.0" text-anchor="end" font-size="13" fill="var(--muted)">ms</text>
+  <text x="14.0" y="58.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">One big pass</text>
+  <text x="14.0" y="76.0" text-anchor="start" font-size="13" fill="var(--muted)">(no chunking)</text>
+  <rect x="150.0" y="40.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="165.6" y="40.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="181.2" y="40.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="196.8" y="40.0" width="418.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="406.9" y="60.0" text-anchor="middle" font-size="13" fill="currentColor">prompt + 40 decodes: 215 ms</text>
+  <text x="406.9" y="88.0" text-anchor="middle" font-size="13" fill="currentColor">every stream stalls 215 ms</text>
+  <line x1="196.8" y1="74.0" x2="615.0" y2="74.0" stroke="var(--c6)" stroke-width="3"/>
+  <text x="14.0" y="144.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Chunked prefill</text>
+  <text x="14.0" y="162.0" text-anchor="start" font-size="13" fill="var(--muted)">(budget 512)</text>
+  <rect x="150.0" y="126.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="165.6" y="126.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="181.2" y="126.0" width="13.6" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="196.8" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="200.8" y="145.0" text-anchor="start" font-size="12" fill="currentColor">pass 1</text>
+  <rect x="250.0" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="303.3" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="356.5" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="409.8" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="463.0" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="516.3" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="569.5" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <rect x="622.8" y="126.0" width="51.2" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="409.8" y="174.0" text-anchor="middle" font-size="13" fill="currentColor">9 passes of 27 ms; users wait 27 ms between tokens</text>
+  <text x="14.0" y="216.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Separate GPUs</text>
+  <text x="14.0" y="234.0" text-anchor="start" font-size="13" fill="var(--muted)">(disaggregated)</text>
+  <text x="150.0" y="202.0" text-anchor="start" font-size="13" fill="var(--muted)">prefill GPUs</text>
+  <rect x="196.8" y="210.0" width="414.0" height="24.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="404.8" y="227.0" text-anchor="middle" font-size="13" fill="currentColor">prefill alone: 213 ms</text>
+  <rect x="612.8" y="210.0" width="7.0" height="24.0" rx="1" fill="var(--accent)" stroke="var(--accent)" stroke-width="1"/>
+  <text x="624.8" y="206.0" text-anchor="start" font-size="13" fill="currentColor">KV moves</text>
+  <text x="150.0" y="260.0" text-anchor="start" font-size="13" fill="var(--muted)">decode GPUs</text>
+  <rect x="150.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="165.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="181.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="196.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="212.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="228.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="243.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="259.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="274.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="290.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="306.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="321.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="337.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="352.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="368.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="384.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="399.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="415.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="430.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="446.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="462.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="477.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="493.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="508.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="524.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="540.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="555.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="571.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="586.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="602.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="618.0" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="633.6" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="649.2" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="664.8" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <rect x="680.4" y="264.0" width="13.6" height="20.0" rx="2" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="423.0" y="304.0" text-anchor="middle" font-size="13" fill="currentColor">steady 8 ms between tokens, but 524 MB of keys and values must arrive</text>
+</svg>

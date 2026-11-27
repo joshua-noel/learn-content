@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" role="img" aria-labelledby="t d">
+<title id="t">Single call, workflow or agent</title>
+<desc id="d">A decision flow. First question: can one call with retrieval and examples do it? If yes, use a single call. If no, ask whether you can write the steps down in advance. If yes, use a workflow, where your code decides the path. If no, ask whether the next step depends on the last tool result. If yes, use an agent loop, where the model decides. If no, you probably have a workflow. A note says a workflow has a fixed number of calls and an agent varies.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="20" y="20" width="290" height="62" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="165" y="47.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Can one call do it?</text>
+<text x="165" y="65.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">with retrieval and examples</text>
+<rect x="20" y="130" width="290" height="62" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="165" y="157.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Can you list the steps?</text>
+<text x="165" y="175.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">write them down in advance</text>
+<rect x="20" y="240" width="290" height="62" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="165" y="267.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Depends on the last result?</text>
+<text x="165" y="285.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">which step comes next</text>
+<rect x="410" y="20" width="290" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="555" y="47.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Single call</text>
+<text x="555" y="65.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one request, cost known</text>
+<rect x="410" y="130" width="290" height="62" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="555" y="157.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Workflow</text>
+<text x="555" y="175.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">your code decides the path</text>
+<rect x="410" y="240" width="290" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="555" y="267.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Agent loop</text>
+<text x="555" y="285.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the model decides, you cap it</text>
+<rect x="20" y="350" width="290" height="62" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="165" y="377.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Workflow</text>
+<text x="165" y="395.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">probably a fixed path after all</text>
+<line x1="310" y1="51" x2="410" y2="51" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="360" y="43" font-size="13" text-anchor="middle" style="fill:var(--fg)">yes</text>
+<line x1="310" y1="161" x2="410" y2="161" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="360" y="153" font-size="13" text-anchor="middle" style="fill:var(--fg)">yes</text>
+<line x1="310" y1="271" x2="410" y2="271" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="360" y="263" font-size="13" text-anchor="middle" style="fill:var(--fg)">yes</text>
+<line x1="165" y1="82" x2="165" y2="130" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="175" y="108" font-size="13" text-anchor="start" style="fill:var(--fg)">no</text>
+<line x1="165" y1="192" x2="165" y2="240" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="175" y="218" font-size="13" text-anchor="start" style="fill:var(--fg)">no</text>
+<line x1="165" y1="302" x2="165" y2="350" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="175" y="328" font-size="13" text-anchor="start" style="fill:var(--fg)">no</text>
+<rect x="410" y="330" width="290" height="112" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="420" y="349" font-size="13" text-anchor="start" style="fill:var(--muted)">what it costs</text>
+<text x="422" y="370" font-size="13" text-anchor="start" style="fill:var(--fg)">workflow: fixed calls, known cost</text>
+<text x="422" y="388" font-size="13" text-anchor="start" style="fill:var(--fg)">agent: calls vary, cost is a spread</text>
+<text x="422" y="406" font-size="13" text-anchor="start" style="fill:var(--fg)">Anthropic's own figures: about 4x</text>
+<text x="422" y="424" font-size="13" text-anchor="start" style="fill:var(--fg)">a chat's tokens (agent), 15x (several)</text>
+</svg>

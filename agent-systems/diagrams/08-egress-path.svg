@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui, sans-serif">
+  <title>Filesystem and network boundary around an agent tool</title>
+  <desc>A tool process inside a sandbox can read and write only the workspace. Secrets such as SSH keys and cloud credentials are outside the sandbox and not visible. The process has no direct network. Its only outside path is a socket to a proxy that runs outside the sandbox and checks each destination against an allowlist.</desc>
+  <defs><marker id="m-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-state" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-tool" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker></defs>
+  <rect x="8" y="20" width="300" height="340" rx="8" fill="none" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="158" y="44" text-anchor="middle" font-size="14" fill="currentColor" font-weight="700">Sandbox</text>
+  <rect x="40" y="64" width="236" height="70" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="158.0" y="94.9" text-anchor="middle" font-size="14" fill="currentColor">Tool process</text>
+  <text x="158.0" y="112.9" text-anchor="middle" font-size="14" fill="currentColor">runs the agent's commands</text>
+  <rect x="40" y="186" width="236" height="64" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="158.0" y="213.9" text-anchor="middle" font-size="14" fill="currentColor">Workspace</text>
+  <text x="158.0" y="231.9" text-anchor="middle" font-size="14" fill="currentColor">read and write</text>
+  <line x1="158" y1="134" x2="158" y2="184" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-state)"/>
+  <rect x="40" y="290" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="158.0" y="316.9" text-anchor="middle" font-size="14" fill="currentColor">No direct network</text>
+  <rect x="340" y="64" width="150" height="70" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="415.0" y="86.5" text-anchor="middle" font-size="13" fill="currentColor">Egress proxy</text>
+  <text x="415.0" y="103.5" text-anchor="middle" font-size="13" fill="currentColor">outside the sandbox</text>
+  <text x="415.0" y="120.5" text-anchor="middle" font-size="13" fill="currentColor">via one socket</text>
+  <line x1="276" y1="99" x2="338" y2="99" stroke="var(--c2)" stroke-width="2" marker-end="url(#m-tool)"/>
+  <rect x="540" y="40" width="172" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="626.0" y="64.0" text-anchor="middle" font-size="13" fill="currentColor">api.example.com</text>
+  <text x="626.0" y="81.0" text-anchor="middle" font-size="13" fill="currentColor">on the allowlist</text>
+  <line x1="490" y1="90" x2="538" y2="70" stroke="var(--c2)" stroke-width="2" marker-end="url(#m-tool)"/>
+  <rect x="540" y="130" width="172" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="626.0" y="154.1" text-anchor="middle" font-size="13" fill="currentColor">evil.example</text>
+  <text x="626.0" y="171.1" text-anchor="middle" font-size="13" fill="currentColor">not on the list</text>
+  <line x1="490" y1="112" x2="538" y2="152" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-bad)"/>
+  <text x="626" y="208" text-anchor="middle" font-size="13" fill="currentColor">blocked</text>
+  <rect x="340" y="236" width="150" height="92" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="415.0" y="269.6" text-anchor="middle" font-size="13" fill="currentColor">Secrets</text>
+  <text x="415.0" y="286.6" text-anchor="middle" font-size="13" fill="currentColor">~/.ssh, ~/.aws,</text>
+  <text x="415.0" y="303.6" text-anchor="middle" font-size="13" fill="currentColor">tokens</text>
+  <text x="415" y="348" text-anchor="middle" font-size="13" fill="currentColor">not mounted in the sandbox</text>
+  <text x="626" y="260" text-anchor="middle" font-size="13" fill="currentColor">The proxy checks the</text>
+  <text x="626" y="278" text-anchor="middle" font-size="13" fill="currentColor">destination and the</text>
+  <text x="626" y="296" text-anchor="middle" font-size="13" fill="currentColor">operation, not just</text>
+  <text x="626" y="314" text-anchor="middle" font-size="13" fill="currentColor">the host name.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>A link-preview feature, unsafe and guarded</title>
+  <desc>Two rows. In the unsafe row, a user's address goes to the fetcher, which loads a page on an outside site. That page answers with a redirect to an internal service, which sits inside the internal network boundary, and the fetcher follows it and returns the internal credential. In the guarded row the fetcher resolves the host name once, classifies the resolved address, connects to that same address, and refuses redirects, so the internal service is never contacted.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Unsafe: fetch whatever the user gives, follow redirects</text>
+  <rect x="12" y="40" width="120" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="72" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">User's URL</text>
+  <text x="72" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">looks harmless</text>
+  <line x1="132" y1="68" x2="160" y2="68" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="160" y="40" width="120" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="220" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Fetcher</text>
+  <text x="220" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">our code</text>
+  <line x1="280" y1="68" x2="308" y2="68" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="308" y="40" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="373" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Outside page</text>
+  <text x="373" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">answers 302</text>
+  <line x1="438" y1="68" x2="484" y2="68" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="474" y="24" width="234" height="92" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="486" y="44" text-anchor="start" font-size="13" fill="var(--muted)">Internal network</text>
+  <rect x="494" y="54" width="194" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="591" y="76.45" text-anchor="middle" font-size="14" fill="currentColor">Internal service</text>
+  <text x="591" y="93.65" text-anchor="middle" font-size="13" fill="var(--muted)">returns a credential</text>
+  <line x1="12" y1="126" x2="708" y2="126" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="152" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Guarded: classify the address, connect to that address, no redirects</text>
+  <rect x="12" y="170" width="120" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="72" y="194.45" text-anchor="middle" font-size="14" fill="currentColor">User's URL</text>
+  <text x="72" y="211.65" text-anchor="middle" font-size="13" fill="var(--muted)">any spelling</text>
+  <line x1="132" y1="198" x2="150" y2="198" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="150" y="170" width="128" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="214" y="194.45" text-anchor="middle" font-size="14" fill="currentColor">Resolve once</text>
+  <text x="214" y="211.65" text-anchor="middle" font-size="13" fill="var(--muted)">all A and AAAA</text>
+  <line x1="278" y1="198" x2="296" y2="198" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="296" y="170" width="140" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="366" y="194.45" text-anchor="middle" font-size="14" fill="currentColor">Classify</text>
+  <text x="366" y="211.65" text-anchor="middle" font-size="13" fill="var(--muted)">public, or allowed</text>
+  <line x1="436" y1="198" x2="454" y2="198" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="454" y="170" width="128" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="518" y="194.45" text-anchor="middle" font-size="14" fill="currentColor">Connect</text>
+  <text x="518" y="211.65" text-anchor="middle" font-size="13" fill="var(--muted)">to that address</text>
+  <line x1="582" y1="198" x2="600" y2="198" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="600" y="170" width="108" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="654" y="194.45" text-anchor="middle" font-size="14" fill="currentColor">Redirects</text>
+  <text x="654" y="211.65" text-anchor="middle" font-size="13" fill="var(--muted)">not followed</text>
+  <text x="12" y="262" text-anchor="start" font-size="13" fill="currentColor">Refused before any connection: loopback, private, link-local, the metadata address.</text>
+  <text x="12" y="286" text-anchor="start" font-size="13" fill="currentColor">A second lookup between the check and the connection would let a rebinding name point inward.</text>
+  <text x="12" y="314" text-anchor="start" font-size="13" fill="var(--muted)">The allow-list is by address and port: the same host's other port was refused.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">A 45-minute design session, phase by phase</title>
+<desc id="d">Eight phases on a minute scale from 0 to 45. Requirements take 5 minutes, numbers 3, entities 2, the API 5, the data model with the diagram and one request walked through it 10, deep dives 12, failure and growth 3, and the last 5 minutes are the interviewer's turn for the candidate's questions. Three phases carry a mark for the usual way to lose the room.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="13" text-anchor="start" style="fill:var(--muted)">Phase</text>
+<text x="300" y="28" font-size="13" text-anchor="end" style="fill:var(--muted)">Minutes</text>
+<line x1="315" y1="38" x2="315" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="315" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">0</text>
+<line x1="400.556" y1="38" x2="400.556" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="400.556" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">10</text>
+<line x1="486.111" y1="38" x2="486.111" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="486.111" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">20</text>
+<line x1="571.667" y1="38" x2="571.667" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="571.667" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">30</text>
+<line x1="657.222" y1="38" x2="657.222" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="657.222" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">40</text>
+<line x1="700" y1="38" x2="700" y2="330" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="700" y="28" font-size="13" text-anchor="middle" style="fill:var(--muted)">45</text>
+<text x="20" y="70" font-size="14" text-anchor="start" style="fill:var(--fg)">Requirements and scope</text>
+<text x="300" y="70" font-size="13" text-anchor="end" style="fill:var(--muted)">0 to 5</text>
+<rect x="315" y="52" width="42.7778" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<line x1="365.778" y1="59" x2="377.778" y2="71" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="365.778" y1="71" x2="377.778" y2="59" style="stroke:var(--c5);stroke-width:3"/>
+<text x="385.778" y="70" font-size="13" text-anchor="start" style="fill:var(--muted)">components first</text>
+<text x="20" y="104" font-size="14" text-anchor="start" style="fill:var(--fg)">Numbers that move a decision</text>
+<text x="300" y="104" font-size="13" text-anchor="end" style="fill:var(--muted)">5 to 8</text>
+<rect x="357.778" y="86" width="25.6667" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<line x1="391.444" y1="93" x2="403.444" y2="105" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="391.444" y1="105" x2="403.444" y2="93" style="stroke:var(--c5);stroke-width:3"/>
+<text x="411.444" y="104" font-size="13" text-anchor="start" style="fill:var(--muted)">no numbers</text>
+<text x="20" y="138" font-size="14" text-anchor="start" style="fill:var(--fg)">Entities</text>
+<text x="300" y="138" font-size="13" text-anchor="end" style="fill:var(--muted)">8 to 10</text>
+<rect x="383.444" y="120" width="17.1111" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="20" y="172" font-size="14" text-anchor="start" style="fill:var(--fg)">API</text>
+<text x="300" y="172" font-size="13" text-anchor="end" style="fill:var(--muted)">10 to 15</text>
+<rect x="400.556" y="154" width="42.7778" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="20" y="206" font-size="14" text-anchor="start" style="fill:var(--fg)">Data model, diagram, one request</text>
+<text x="300" y="206" font-size="13" text-anchor="end" style="fill:var(--muted)">15 to 25</text>
+<rect x="443.333" y="188" width="85.5556" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="20" y="240" font-size="14" text-anchor="start" style="fill:var(--fg)">Deep dives, led by you</text>
+<text x="300" y="240" font-size="13" text-anchor="end" style="fill:var(--muted)">25 to 37</text>
+<rect x="528.889" y="222" width="102.667" height="26" rx="2" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.55"/>
+<line x1="508.889" y1="229" x2="520.889" y2="241" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="508.889" y1="241" x2="520.889" y2="229" style="stroke:var(--c5);stroke-width:3"/>
+<text x="500.889" y="240" font-size="13" text-anchor="end" style="fill:var(--muted)">waiting to be asked</text>
+<text x="20" y="274" font-size="14" text-anchor="start" style="fill:var(--fg)">Failure, growth, left out</text>
+<text x="300" y="274" font-size="13" text-anchor="end" style="fill:var(--muted)">37 to 40</text>
+<rect x="631.556" y="256" width="25.6667" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="20" y="308" font-size="14" text-anchor="start" style="fill:var(--fg)">Your questions</text>
+<text x="300" y="308" font-size="13" text-anchor="end" style="fill:var(--muted)">40 to 45</text>
+<rect x="657.222" y="290" width="42.7778" height="26" rx="2" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.25"/>
+<line x1="18" y1="333" x2="30" y2="345" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="18" y1="345" x2="30" y2="333" style="stroke:var(--c5);stroke-width:3"/>
+<text x="40" y="345" font-size="13" text-anchor="start" style="fill:var(--muted)">the usual way to lose the room in that phase (section 7)</text>
+</svg>

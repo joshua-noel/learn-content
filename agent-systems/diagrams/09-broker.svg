@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="system-ui, sans-serif">
+  <title>An access broker between an agent and a resource</title>
+  <desc>Two modes. In proxy mode the agent calls the broker, which checks policy, writes an audit record and attaches the real credential to the outgoing request, so the agent never sees the secret. In mint mode the agent asks the broker, which checks policy and returns a narrow, short-lived token; the agent then calls the resource directly with that token.</desc>
+  <defs><marker id="m-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="m-model" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="m-tool" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker></defs>
+  <text x="8" y="24" text-anchor="start" font-size="15" fill="currentColor" font-weight="700">A. Proxy mode</text>
+  <rect x="20" y="40" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="95.0" y="68.0" text-anchor="middle" font-size="13" fill="currentColor">Agent</text>
+  <text x="95.0" y="85.0" text-anchor="middle" font-size="13" fill="currentColor">in the sandbox</text>
+  <rect x="285" y="40" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="360.0" y="68.0" text-anchor="middle" font-size="13" fill="currentColor">Broker</text>
+  <text x="360.0" y="85.0" text-anchor="middle" font-size="13" fill="currentColor">policy, secrets, audit</text>
+  <rect x="550" y="40" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="625.0" y="68.0" text-anchor="middle" font-size="13" fill="currentColor">Resource</text>
+  <text x="625.0" y="85.0" text-anchor="middle" font-size="13" fill="currentColor">API, repo, database</text>
+  <line x1="170" y1="72" x2="283" y2="72" stroke="var(--c1)" stroke-width="2" marker-end="url(#m-model)"/>
+  <rect x="206.6" y="48.6" width="38.8" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="226" y="60" text-anchor="middle" font-size="12" fill="currentColor">call</text>
+  <line x1="435" y1="72" x2="548" y2="72" stroke="var(--c2)" stroke-width="2" marker-end="url(#m-tool)"/>
+  <rect x="440.2" y="48.6" width="103.6" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="492" y="60" text-anchor="middle" font-size="12" fill="currentColor">+ real secret</text>
+  <text x="360" y="128" text-anchor="middle" font-size="13" fill="currentColor">The agent never holds the real secret.</text>
+  <line x1="8" y1="150" x2="712" y2="150" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="8" y="176" text-anchor="start" font-size="15" fill="currentColor" font-weight="700">B. Mint mode</text>
+  <rect x="20" y="192" width="150" height="72" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="95.0" y="224.1" text-anchor="middle" font-size="13" fill="currentColor">Agent</text>
+  <text x="95.0" y="241.1" text-anchor="middle" font-size="13" fill="currentColor">in the sandbox</text>
+  <rect x="285" y="192" width="150" height="72" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="360.0" y="224.1" text-anchor="middle" font-size="13" fill="currentColor">Broker</text>
+  <text x="360.0" y="241.1" text-anchor="middle" font-size="13" fill="currentColor">policy, secrets, audit</text>
+  <rect x="550" y="192" width="150" height="72" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="625.0" y="224.1" text-anchor="middle" font-size="13" fill="currentColor">Resource</text>
+  <text x="625.0" y="241.1" text-anchor="middle" font-size="13" fill="currentColor">API, repo, database</text>
+  <line x1="170" y1="213" x2="283" y2="213" stroke="var(--c1)" stroke-width="2" marker-end="url(#m-model)"/>
+  <rect x="199.4" y="191.6" width="53.2" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="226" y="203" text-anchor="middle" font-size="12" fill="currentColor">1. ask</text>
+  <line x1="283" y1="243" x2="172" y2="243" stroke="var(--c3)" stroke-width="2" marker-end="url(#m-data)"/>
+  <rect x="167.0" y="250.6" width="118.0" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="226" y="262" text-anchor="middle" font-size="12" fill="currentColor">2. narrow token</text>
+  <path d="M95,266 L95,330 L625,330 L625,268" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#m-data)"/>
+  <rect x="163.9" y="309.6" width="392.2" height="18.2" rx="3" fill="var(--surface)"/>
+  <text x="360" y="322" text-anchor="middle" font-size="13" fill="currentColor">3. direct call with the narrow, short-lived token</text>
+  <text x="360" y="368" text-anchor="middle" font-size="13" fill="currentColor">Either way, the broker decides, and records what it decided.</text>
+</svg>

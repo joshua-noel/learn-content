@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Backup copies of the last tasks cut the time lost to straggling machines</title>
+<desc id="d">Grouped bars of the mean time to finish 1,000 tasks on 100 workers, for 0, 1, 3 and 10 percent of workers running 10 times slower. Without backup copies the time grows from 117 to 238 seconds. With backups it stays between 114 and 131 seconds.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Mean time to finish 1,000 tasks (my simulation, 200 runs each)</text>
+<line x1="70" y1="270" x2="700" y2="270" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="70" y1="60" x2="70" y2="270" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="64" y="274" font-size="13" text-anchor="end" style="fill:var(--muted)">0 s</text>
+<text x="64" y="190" font-size="13" text-anchor="end" style="fill:var(--muted)">100 s</text>
+<text x="64" y="106" font-size="13" text-anchor="end" style="fill:var(--muted)">200 s</text>
+<rect x="100" y="171.888" width="50" height="98.112" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="125" y="165.888" font-size="13" text-anchor="middle" style="fill:var(--fg)">117</text>
+<rect x="158" y="173.988" width="50" height="96.012" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="183" y="167.988" font-size="13" text-anchor="middle" style="fill:var(--fg)">114</text>
+<text x="154" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">0% slow</text>
+<rect x="255" y="140.22" width="50" height="129.78" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="280" y="134.22" font-size="13" text-anchor="middle" style="fill:var(--fg)">154</text>
+<rect x="313" y="172.896" width="50" height="97.104" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="338" y="166.896" font-size="13" text-anchor="middle" style="fill:var(--fg)">116</text>
+<text x="309" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1% slow</text>
+<rect x="410" y="110.232" width="50" height="159.768" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="435" y="104.232" font-size="13" text-anchor="middle" style="fill:var(--fg)">190</text>
+<rect x="468" y="170.124" width="50" height="99.876" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="493" y="164.124" font-size="13" text-anchor="middle" style="fill:var(--fg)">119</text>
+<text x="464" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3% slow</text>
+<rect x="565" y="70.5" width="50" height="199.5" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="590" y="64.5" font-size="13" text-anchor="middle" style="fill:var(--fg)">238</text>
+<rect x="623" y="159.876" width="50" height="110.124" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="648" y="153.876" font-size="13" text-anchor="middle" style="fill:var(--fg)">131</text>
+<text x="619" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">10% slow</text>
+<rect x="70" y="320" width="14" height="14" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="90" y="332" font-size="13" text-anchor="start" style="fill:var(--fg)">no backup copies</text>
+<rect x="260" y="320" width="14" height="14" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="280" y="332" font-size="13" text-anchor="start" style="fill:var(--fg)">backup copies of the last tasks</text>
+</svg>

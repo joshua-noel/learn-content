@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">A query on a non-key attribute with a local and a global index</title>
+<desc id="d">Left: with a local index the query goes to every shard and the answers are merged. Right: with a global index the query goes to one index partition, which names the shards that hold the matching rows. The global index is updated after the data, so it can lag.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Local index: ask every shard</text>
+<text x="390" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Global index: ask one partition</text>
+<rect x="20" y="130" width="100" height="56" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="70" y="154.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Client</text>
+<text x="70" y="172.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">city = Oslo</text>
+<rect x="230" y="56" width="110" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285" y="82.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 1</text>
+<line x1="120" y1="158" x2="228" y2="77" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="230" y="114" width="110" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285" y="140.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 2</text>
+<line x1="120" y1="158" x2="228" y2="135" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="230" y="172" width="110" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285" y="198.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 3</text>
+<line x1="120" y1="158" x2="228" y2="193" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="230" y="230" width="110" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285" y="256.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 4</text>
+<line x1="120" y1="158" x2="228" y2="251" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="390" y="130" width="100" height="56" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="440" y="154.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Client</text>
+<text x="440" y="172.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">city = Oslo</text>
+<rect x="520" y="130" width="90" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="565" y="154.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Index</text>
+<text x="565" y="172.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Oslo</text>
+<line x1="490" y1="158" x2="518" y2="158" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="625" y="70" width="80" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="665" y="96" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 2</text>
+<rect x="625" y="200" width="80" height="42" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="665" y="226" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Shard 4</text>
+<line x1="610" y1="145" x2="623" y2="100" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<line x1="610" y1="172" x2="623" y2="212" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<text x="20" y="290" font-size="13" text-anchor="start" style="fill:var(--muted)">Local: writes touch one shard. Reads touch all of them, and the slowest decides.</text>
+<text x="20" y="310" font-size="13" text-anchor="start" style="fill:var(--muted)">Global: reads touch one index partition; writes touch several, so the index lags.</text>
+</svg>

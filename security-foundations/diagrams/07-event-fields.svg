@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" font-family="system-ui, sans-serif">
+  <title>The fields of one security log event and who decides each value</title>
+  <desc>A table of eleven fields. Fields whose value our code decides are outlined in the color for our own code. The method, the path and the file id are copied from the request, so an attacker chose their bytes, and they are outlined in the alert color.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Field</text>
+  <text x="232" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Example value</text>
+  <text x="500" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Answers</text>
+  <rect x="12" y="36" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="55" text-anchor="start" font-size="14" fill="currentColor">ts</text>
+  <text x="232" y="55" text-anchor="start" font-size="14" fill="currentColor">2026-11-24T16:00:00Z</text>
+  <text x="500" y="55" text-anchor="start" font-size="14" fill="var(--muted)">when</text>
+  <rect x="12" y="72" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="91" text-anchor="start" font-size="14" fill="currentColor">request_id</text>
+  <text x="232" y="91" text-anchor="start" font-size="14" fill="currentColor">r-5d1f</text>
+  <text x="500" y="91" text-anchor="start" font-size="14" fill="var(--muted)">which request</text>
+  <rect x="12" y="108" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="127" text-anchor="start" font-size="14" fill="currentColor">actor</text>
+  <text x="232" y="127" text-anchor="start" font-size="14" fill="currentColor">u-2</text>
+  <text x="500" y="127" text-anchor="start" font-size="14" fill="var(--muted)">who</text>
+  <rect x="12" y="144" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="163" text-anchor="start" font-size="14" fill="currentColor">session_ref</text>
+  <text x="232" y="163" text-anchor="start" font-size="14" fill="currentColor">s-1043</text>
+  <text x="500" y="163" text-anchor="start" font-size="14" fill="var(--muted)">which session</text>
+  <rect x="12" y="180" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="199" text-anchor="start" font-size="14" fill="currentColor">src_ip</text>
+  <text x="232" y="199" text-anchor="start" font-size="14" fill="currentColor">203.0.113.9</text>
+  <text x="500" y="199" text-anchor="start" font-size="14" fill="var(--muted)">where from</text>
+  <rect x="12" y="216" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="235" text-anchor="start" font-size="14" fill="currentColor">event</text>
+  <text x="232" y="235" text-anchor="start" font-size="14" fill="currentColor">file.download</text>
+  <text x="500" y="235" text-anchor="start" font-size="14" fill="var(--muted)">what</text>
+  <rect x="12" y="252" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="24" y="271" text-anchor="start" font-size="14" fill="currentColor">method</text>
+  <text x="232" y="271" text-anchor="start" font-size="14" fill="currentColor">GET</text>
+  <text x="500" y="271" text-anchor="start" font-size="14" fill="var(--muted)">what was asked</text>
+  <rect x="12" y="288" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="24" y="307" text-anchor="start" font-size="14" fill="currentColor">path</text>
+  <text x="232" y="307" text-anchor="start" font-size="14" fill="currentColor">/files/17</text>
+  <text x="500" y="307" text-anchor="start" font-size="14" fill="var(--muted)">what was asked</text>
+  <rect x="12" y="324" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="24" y="343" text-anchor="start" font-size="14" fill="currentColor">file_id</text>
+  <text x="232" y="343" text-anchor="start" font-size="14" fill="currentColor">17</text>
+  <text x="500" y="343" text-anchor="start" font-size="14" fill="var(--muted)">which object</text>
+  <rect x="12" y="360" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="379" text-anchor="start" font-size="14" fill="currentColor">outcome, reason</text>
+  <text x="232" y="379" text-anchor="start" font-size="14" fill="currentColor">denied, not_owner</text>
+  <text x="500" y="379" text-anchor="start" font-size="14" fill="var(--muted)">the decision and why</text>
+  <rect x="12" y="396" width="200" height="28" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="24" y="415" text-anchor="start" font-size="14" fill="currentColor">status</text>
+  <text x="232" y="415" text-anchor="start" font-size="14" fill="currentColor">404</text>
+  <text x="500" y="415" text-anchor="start" font-size="14" fill="var(--muted)">what the client saw</text>
+  <rect x="12" y="446" width="24" height="14" rx="4" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="44" y="458" text-anchor="start" font-size="13" fill="currentColor">our code decides the value</text>
+  <rect x="330" y="446" width="24" height="14" rx="4" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="362" y="458" text-anchor="start" font-size="13" fill="currentColor">the requester chose the bytes</text>
+</svg>

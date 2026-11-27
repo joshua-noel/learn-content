@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Box Office data sizes on a log scale against the memory of one machine</title>
+<desc id="d">Horizontal bars on a log scale. The seat-map payload as one byte per seat is 20 kilobytes, as one JSON object per seat 1.2 megabytes. The whole seat inventory is 100 megabytes. Orders and payments for a year with three copies are 657 megabytes. Thirty days of request logs with three copies are 90 gigabytes. A dashed line marks 64 gigabytes, the memory of the machine used in the Google SRE Workbook example. Everything except the logs fits well inside it.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Bytes stored or sent (log scale)</text>
+<text x="20" y="86" font-size="14" text-anchor="start" style="fill:var(--fg)">Seat map, 1 byte/seat</text>
+<rect x="250" y="62" width="16.5566" height="32" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="274.557" y="84" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">20 KB</text>
+<text x="20" y="130" font-size="14" text-anchor="start" style="fill:var(--fg)">Seat map, JSON per seat</text>
+<rect x="250" y="106" width="113.728" height="32" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="371.728" y="128" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1.2 MB</text>
+<text x="20" y="174" font-size="14" text-anchor="start" style="fill:var(--fg)">Seat inventory, 1M rows</text>
+<rect x="250" y="150" width="220" height="32" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="478" y="172" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">100 MB</text>
+<text x="20" y="218" font-size="14" text-anchor="start" style="fill:var(--fg)">Orders, 1 year, 3 copies</text>
+<rect x="250" y="194" width="264.966" height="32" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="522.966" y="216" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">657 MB</text>
+<text x="20" y="262" font-size="14" text-anchor="start" style="fill:var(--fg)">Request logs, 30 days, 3 copies</text>
+<rect x="250" y="238" width="382.483" height="32" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="640.483" y="260" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">90 GB</text>
+<line x1="250" y1="52" x2="250" y2="285" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="250" y="305" font-size="13" text-anchor="middle" style="fill:var(--muted)">10 KB</text>
+<line x1="360" y1="52" x2="360" y2="285" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="360" y="305" font-size="13" text-anchor="middle" style="fill:var(--muted)">1 MB</text>
+<line x1="470" y1="52" x2="470" y2="285" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="470" y="305" font-size="13" text-anchor="middle" style="fill:var(--muted)">100 MB</text>
+<line x1="580" y1="52" x2="580" y2="285" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="580" y="305" font-size="13" text-anchor="middle" style="fill:var(--muted)">10 GB</text>
+<line x1="690" y1="52" x2="690" y2="285" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="690" y="305" font-size="13" text-anchor="middle" style="fill:var(--muted)">1 TB</text>
+<line x1="624.34" y1="46" x2="624.34" y2="285" style="stroke:var(--c6);stroke-width:2.5" stroke-dasharray="6 4"/>
+<text x="618.34" y="44" font-size="13" text-anchor="end" font-weight="bold" style="fill:var(--c6)">64 GB RAM</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">A worker dies: its running task and every map output on its disk must be run again, and reduce tasks wait</title>
+<desc id="d">A grid of four workers over 8 time steps. Each cell is the task a worker ran. A cell marked with an exclamation point is a task lost when its worker died. Worker 2 died twice. After the first death map tasks 2, 6 and 10 ran again, because their outputs were on its disk. After the second death reduce task 2 and map task 10 ran again, and the other workers idled until map task 10 finished. The run took 16 map executions for 12 map tasks and still produced exactly the sequential result.</desc>
+<defs></defs>
+<text x="82" y="36" font-size="13" text-anchor="end" style="fill:var(--muted)">time step</text>
+<text x="126" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">0</text>
+<text x="202" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">1</text>
+<text x="278" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">2</text>
+<text x="354" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">3</text>
+<text x="430" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">4</text>
+<text x="506" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">5</text>
+<text x="582" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">6</text>
+<text x="658" y="36" font-size="13" text-anchor="middle" style="fill:var(--muted)">7</text>
+<text x="76" y="83" font-size="13" text-anchor="end" font-weight="bold" style="fill:var(--fg)">worker 0</text>
+<rect x="92" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="126" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M0</text>
+<rect x="168" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="202" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M4</text>
+<rect x="244" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="278" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M8</text>
+<rect x="320" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<rect x="317" y="53" width="74" height="50" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="354" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M2</text>
+<rect x="396" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="430" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R0</text>
+<rect x="472" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<rect x="469" y="53" width="74" height="50" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="506" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M10</text>
+<rect x="548" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<rect x="545" y="53" width="74" height="50" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="582" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R2</text>
+<rect x="624" y="56" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="658" y="83" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R7</text>
+<text x="76" y="135" font-size="13" text-anchor="end" font-weight="bold" style="fill:var(--fg)">worker 1</text>
+<rect x="92" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="126" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M1</text>
+<rect x="168" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="202" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M5</text>
+<rect x="244" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="278" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M9</text>
+<rect x="320" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<rect x="317" y="105" width="74" height="50" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="354" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M6</text>
+<rect x="396" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="430" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R1</text>
+<rect x="472" y="108" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="548" y="108" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="582" y="135" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R4</text>
+<rect x="624" y="108" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="76" y="187" font-size="13" text-anchor="end" font-weight="bold" style="fill:var(--fg)">worker 2</text>
+<rect x="92" y="160" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="126" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M2</text>
+<rect x="168" y="160" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="202" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M6</text>
+<rect x="244" y="160" width="68" height="44" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="278" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M10  lost</text>
+<rect x="320" y="160" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<rect x="317" y="157" width="74" height="50" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="354" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M10</text>
+<rect x="396" y="160" width="68" height="44" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="430" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R2  lost</text>
+<rect x="472" y="160" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="548" y="160" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="582" y="187" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R5</text>
+<rect x="624" y="160" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="76" y="239" font-size="13" text-anchor="end" font-weight="bold" style="fill:var(--fg)">worker 3</text>
+<rect x="92" y="212" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="126" y="239" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M3</text>
+<rect x="168" y="212" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="202" y="239" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M7</text>
+<rect x="244" y="212" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="278" y="239" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">M11</text>
+<rect x="320" y="212" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="396" y="212" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="430" y="239" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R3</text>
+<rect x="472" y="212" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="548" y="212" width="68" height="44" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="582" y="239" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R6</text>
+<rect x="624" y="212" width="68" height="44" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="88" y="276" width="16" height="16" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="110" y="289" font-size="13" text-anchor="start" style="fill:var(--fg)">a task run (M = map, R = reduce)</text>
+<rect x="330" y="276" width="16" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="352" y="289" font-size="13" text-anchor="start" style="fill:var(--fg)">worker died: task lost</text>
+<rect x="540" y="274" width="20" height="20" rx="10" style="fill:none;stroke:var(--accent);stroke-width:1.5"/>
+<text x="566" y="289" font-size="13" text-anchor="start" style="fill:var(--fg)">run again</text>
+<text x="20" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">Every worker's finished map outputs die with it, so those tasks run again. No reduce starts</text>
+<text x="20" y="338" font-size="13" text-anchor="start" style="fill:var(--muted)">until all 12 map tasks are done. The final output equals the sequential result.</text>
+</svg>

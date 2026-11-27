@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">Retrying without remembering runs the work twice; remembering in memory loses the table at a crash</title>
+<desc id="d">For four call strategies over 200,000 simulated calls, two bars each. Sending once never runs the work twice but fails to run it in about 5.4 percent of calls. Retrying without a dedup table runs the work twice or more in about 5.4 percent. A dedup table in memory cuts that to about 0.5 percent, because a server restart empties the table. A table recorded atomically with the effect gives no double execution.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Per 100 calls: how often the work ran twice or more, and how often it never ran</text>
+<rect x="430" y="40" width="16" height="12" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="452" y="51" font-size="13" text-anchor="start" style="fill:var(--fg)">ran twice or more</text>
+<rect x="580" y="40" width="16" height="12" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="602" y="51" font-size="13" text-anchor="start" style="fill:var(--fg)">never ran</text>
+<text x="20" y="86" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">send once, never retry (at-most-once)</text>
+<rect x="20" y="96" width="2" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="109" font-size="13" text-anchor="start" style="fill:var(--fg)">0.00</text>
+<rect x="20" y="116" width="181.1" height="16" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="209.1" y="129" font-size="13" text-anchor="start" style="fill:var(--fg)">5.43</text>
+<text x="20" y="160" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">retry, no dedup (at-least-once)</text>
+<rect x="20" y="170" width="180.067" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="208.067" y="183" font-size="13" text-anchor="start" style="fill:var(--fg)">5.40</text>
+<rect x="20" y="190" width="2" height="16" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="203" font-size="13" text-anchor="start" style="fill:var(--fg)">0.01</text>
+<text x="20" y="234" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">retry + dedup table in memory</text>
+<rect x="20" y="244" width="17.1833" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="45.1833" y="257" font-size="13" text-anchor="start" style="fill:var(--fg)">0.52</text>
+<rect x="20" y="264" width="2" height="16" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="277" font-size="13" text-anchor="start" style="fill:var(--fg)">0.01</text>
+<text x="20" y="308" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">retry + dedup recorded with the effect</text>
+<rect x="20" y="318" width="2" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="331" font-size="13" text-anchor="start" style="fill:var(--fg)">0.00</text>
+<rect x="20" y="338" width="2" height="16" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="351" font-size="13" text-anchor="start" style="fill:var(--fg)">0.01</text>
+<text x="20" y="380" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: 200,000 calls per strategy, up to 3 attempts, seed 11.</text>
+<text x="20" y="400" font-size="13" text-anchor="start" style="fill:var(--muted)">Same loss and crash assumptions as the previous diagram.</text>
+</svg>

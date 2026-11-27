@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Confidence against accuracy for GPT-2 small</title>
+<desc id="d">Reliability diagram with a perfect-calibration diagonal. Each point is one of ten equal-count groups of questions: its mean confidence on the horizontal axis and the share it got right on the vertical axis. At temperature 1, six of the ten groups have mean confidence above 0.88, while the share right stays between 0.10 and 0.32, 0.24 overall. At a higher temperature the points move toward the diagonal.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="324" x2="400" y2="324" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="24" x2="70" y2="324" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="324" x2="400" y2="24" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="70" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">0</text>
+<text x="62" y="329" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0</text>
+<text x="235" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">0.5</text>
+<text x="62" y="179" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0.5</text>
+<text x="400" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="62" y="29" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1</text>
+<text x="235" y="368" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">mean confidence in the group</text>
+<text x="10" y="16" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">share right</text>
+<path d="M 207.758 294.732 L 259.37 272.78 L 301.393 247.171 L 333.643 250.829 L 362.283 243.512 L 383.88 232.537 L 394.904 236.195 L 398.744 261.037 L 399.871 227.704 L 399.998 253.63" stroke="var(--c5)" stroke-width="2" fill="none"/>
+<circle cx="207.758" cy="294.732" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="259.37" cy="272.78" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="301.393" cy="247.171" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="333.643" cy="250.829" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="362.283" cy="243.512" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="383.88" cy="232.537" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="394.904" cy="236.195" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="398.744" cy="261.037" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="399.871" cy="227.704" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<circle cx="399.998" cy="253.63" r="5" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="424" y="54" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c5)" font-weight="600">T = 1</text>
+<text x="424" y="76" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c5)">ECE 0.590</text>
+<path d="M 119.497 265.463 L 134.806 261.805 L 145.715 272.78 L 154.565 250.829 L 162.997 254.488 L 171.248 258.146 L 180.345 225.22 L 192.183 242.519 L 209.337 227.704 L 264.288 261.037" stroke="var(--accent)" stroke-width="2" fill="none"/>
+<circle cx="119.497" cy="265.463" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="134.806" cy="261.805" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="145.715" cy="272.78" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="154.565" cy="250.829" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="162.997" cy="254.488" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="171.248" cy="258.146" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="180.345" cy="225.22" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="192.183" cy="242.519" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="209.337" cy="227.704" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<circle cx="264.288" cy="261.037" r="5" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="424" y="99" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--accent)" font-weight="600">T = 20</text>
+<text x="424" y="121" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--accent)">ECE 0.084</text>
+<text x="424" y="189" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">dashed: perfect</text>
+<text x="424" y="209" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">calibration</text>
+<text x="10" y="388" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Ten groups of about 82 questions, ordered by confidence. Prompt: Q:/A:, score: summed log probability.</text>
+</svg>

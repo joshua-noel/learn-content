@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Two workers, one run: a lease expires and the store rejects the stale write</title>
+<desc id="d">Worker A claims the run and gets fencing token 1, then pauses. Its lease expires. Worker B claims the run at time 31 and gets token 2, and its write is accepted. When A wakes at time 45 and writes with token 1, the store rejects it because it has already seen token 2.</desc>
+<defs><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c6)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="115" y="22" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">t = 0</text>
+<text x="360" y="22" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">t = 31</text>
+<text x="610" y="22" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">t = 45</text>
+<text x="10" y="52" font-size="13" text-anchor="start" style="fill:var(--muted)">Worker A</text>
+<rect x="10" y="60" width="210" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115" y="87.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Claims the run</text>
+<text x="115" y="105.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">gets token 1</text>
+<rect x="250" y="60" width="220" height="62" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.06"/>
+<text x="360" y="87.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Paused</text>
+<text x="360" y="105.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">lease ends at t = 30</text>
+<rect x="510" y="60" width="200" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="610" y="87.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Writes</text>
+<text x="610" y="105.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">with token 1</text>
+<text x="10" y="152" font-size="13" text-anchor="start" style="fill:var(--muted)">Worker B</text>
+<rect x="250" y="160" width="220" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="187.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Claims and writes</text>
+<text x="360" y="205.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">gets token 2</text>
+<text x="10" y="252" font-size="13" text-anchor="start" style="fill:var(--muted)">The store</text>
+<rect x="250" y="260" width="220" height="58" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="285.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Accepts token 2</text>
+<text x="360" y="303.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">highest seen: 2</text>
+<rect x="510" y="260" width="200" height="58" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="610" y="285.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Rejects token 1</text>
+<text x="610" y="303.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">older than 2</text>
+<line x1="360" y1="222" x2="360" y2="258" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="610" y1="122" x2="610" y2="258" style="stroke:var(--c6);stroke-width:2" marker-end="url(#ah-c6)"/>
+</svg>

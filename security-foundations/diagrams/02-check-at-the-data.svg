@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" font-family="system-ui, sans-serif">
+  <title>Where the access check lives decides who is stopped</title>
+  <desc>Two panels. In the first, the access check is only in the web page: the browser's path goes through it, but an attacker's script calls the API directly and reaches the file store with no check. In the second, the API calls an access check right in front of the file store, so the page and the script both pass through it, and the script's request for another user's file is refused with a 404.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">1. The check is in the page</text>
+  <rect x="12" y="40" width="130" height="52" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="77" y="62.45" text-anchor="middle" font-size="14" fill="currentColor">Browser page</text>
+  <text x="77" y="79.65" text-anchor="middle" font-size="13" fill="var(--muted)">hides a button</text>
+  <rect x="176" y="40" width="120" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="236" y="62.45" text-anchor="middle" font-size="14" fill="currentColor">Page check</text>
+  <text x="236" y="79.65" text-anchor="middle" font-size="13" fill="var(--muted)">button hidden</text>
+  <rect x="330" y="40" width="110" height="112" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="385" y="100.9" text-anchor="middle" font-size="14" fill="currentColor">API</text>
+  <rect x="590" y="40" width="118" height="112" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="649" y="92.45" text-anchor="middle" font-size="14" fill="currentColor">File store</text>
+  <text x="649" y="109.65" text-anchor="middle" font-size="13" fill="var(--muted)">all files</text>
+  <rect x="12" y="102" width="130" height="52" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="77" y="124.45" text-anchor="middle" font-size="14" fill="currentColor">Script</text>
+  <text x="77" y="141.65" text-anchor="middle" font-size="13" fill="var(--muted)">calls the API</text>
+  <line x1="142" y1="66" x2="176" y2="66" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="296" y1="66" x2="330" y2="66" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="142" y1="128" x2="330" y2="128" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="440" y1="94" x2="590" y2="94" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="180" y="148" text-anchor="start" font-size="13" fill="var(--muted)">no check on this path</text>
+  <line x1="12" y1="172" x2="708" y2="172" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="198" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2. The check is beside the data</text>
+  <rect x="12" y="218" width="130" height="52" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="77" y="240.45" text-anchor="middle" font-size="14" fill="currentColor">Browser page</text>
+  <text x="77" y="257.65" text-anchor="middle" font-size="13" fill="var(--muted)">any client</text>
+  <rect x="12" y="284" width="130" height="52" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="77" y="306.45" text-anchor="middle" font-size="14" fill="currentColor">Script</text>
+  <text x="77" y="323.65" text-anchor="middle" font-size="13" fill="var(--muted)">calls the API</text>
+  <rect x="214" y="218" width="110" height="118" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="269" y="281.9" text-anchor="middle" font-size="14" fill="currentColor">API</text>
+  <rect x="386" y="218" width="130" height="118" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="451" y="273.45" text-anchor="middle" font-size="14" fill="currentColor">Access check</text>
+  <text x="451" y="290.65" text-anchor="middle" font-size="13" fill="var(--muted)">owner or grant?</text>
+  <rect x="590" y="218" width="118" height="118" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="649" y="273.45" text-anchor="middle" font-size="14" fill="currentColor">File store</text>
+  <text x="649" y="290.65" text-anchor="middle" font-size="13" fill="var(--muted)">all files</text>
+  <line x1="142" y1="244" x2="214" y2="260" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="142" y1="310" x2="214" y2="290" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="324" y1="277" x2="386" y2="277" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="516" y1="277" x2="590" y2="277" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="451" y1="336" x2="451" y2="372" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="386" y="372" width="130" height="40" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="451" y="396.9" text-anchor="middle" font-size="14" fill="currentColor">404</text>
+  <text x="530" y="396" text-anchor="start" font-size="13" fill="var(--muted)">refused: not her file</text>
+</svg>

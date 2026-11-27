@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" role="img" aria-labelledby="t d">
+<title id="t">A Raft server is a follower, a candidate or a leader, and five transitions move it between them</title>
+<desc id="d">Three boxes: follower, candidate, leader. A follower that times out becomes a candidate. A candidate that gets votes from a majority becomes leader. A candidate that times out starts a new election. A candidate that discovers a current leader or a newer term goes back to follower. A leader that discovers a higher term goes back to follower. A server starts as a follower.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="30" y="110" width="170" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115" y="142" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Follower</text>
+<text x="115" y="160" font-size="13" text-anchor="middle" style="fill:var(--muted)">answers requests</text>
+<rect x="275" y="110" width="170" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="142" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Candidate</text>
+<text x="360" y="160" font-size="13" text-anchor="middle" style="fill:var(--muted)">asks for votes</text>
+<rect x="520" y="110" width="170" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="605" y="142" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Leader</text>
+<text x="605" y="160" font-size="13" text-anchor="middle" style="fill:var(--muted)">sends entries</text>
+<line x1="200" y1="132" x2="273" y2="132" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="237.5" cy="112" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="237.5" y="117" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<line x1="445" y1="132" x2="518" y2="132" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="482.5" cy="112" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="482.5" y="117" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<line x1="273" y1="160" x2="202" y2="160" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="237.5" cy="180" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="237.5" y="185" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<path d="M 315 108 C 315 58 405 58 405 106" style="fill:none;stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="360" cy="50" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="360" y="55" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<path d="M 605.0 182 C 605.0 250 115.0 250 115.0 184" style="fill:none;stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="360" cy="216" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="360" y="221" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<path d="M 4 80 L 4 104" style="fill:none;stroke:var(--muted);stroke-width:0.01"/>
+<line x1="50" y1="70" x2="50" y2="106" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="76" cy="80" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="76" y="85" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">0</text>
+<text x="20" y="262" font-size="13" text-anchor="start" style="fill:var(--fg)">0  A server starts as a follower.</text>
+<text x="20" y="282" font-size="13" text-anchor="start" style="fill:var(--fg)">1  A follower hears nothing for an election timeout: it starts an election.</text>
+<text x="20" y="302" font-size="13" text-anchor="start" style="fill:var(--fg)">2  A candidate hears nothing for a timeout (a split vote): it starts a new election.</text>
+<text x="20" y="322" font-size="13" text-anchor="start" style="fill:var(--fg)">3  A candidate gets votes from a majority of the cluster: it becomes leader.</text>
+<text x="20" y="342" font-size="13" text-anchor="start" style="fill:var(--fg)">4  A candidate sees a current leader or a newer term: it steps down.</text>
+<text x="20" y="362" font-size="13" text-anchor="start" style="fill:var(--fg)">5  A leader sees a higher term in any message: it steps down.</text>
+<text x="20" y="388" font-size="13" text-anchor="start" style="fill:var(--muted)">Follows Figure 4 of the Raft paper.</text>
+</svg>

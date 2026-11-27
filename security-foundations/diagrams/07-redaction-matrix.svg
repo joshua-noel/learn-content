@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui, sans-serif">
+  <title>Five ways a token reaches the logger, against each redaction layer</title>
+  <desc>A grid of five routes and five columns. Each cell says masked or leak. By key masks one route. By value masks four. By pattern masks one. All three together mask four, and the base64 copy leaks. With the unprintable-secret type and no redaction, four routes print redacted and the fifth raises an error in the code before it can leak. Leaks are outlined in the alert color, masked cells in the control color.</desc>
+  <text x="12" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Route</text>
+  <text x="244" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">By key</text>
+  <text x="344" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">By value</text>
+  <text x="444" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">By pattern</text>
+  <text x="544" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">All three</text>
+  <text x="644" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Secret type</text>
+  <text x="12" y="66" text-anchor="start" font-size="14" fill="currentColor">header dict</text>
+  <rect x="200" y="44" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="244" y="64.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="300" y="44" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="344" y="64.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="400" y="44" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="444" y="64.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="500" y="44" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="544" y="64.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="600" y="44" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="644" y="64.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <text x="12" y="110" text-anchor="start" font-size="14" fill="currentColor">f-string message</text>
+  <rect x="200" y="88" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="244" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="300" y="88" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="344" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="400" y="88" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="444" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="500" y="88" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="544" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="600" y="88" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="644" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <text x="12" y="154" text-anchor="start" font-size="14" fill="currentColor">URL query</text>
+  <rect x="200" y="132" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="244" y="152.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="300" y="132" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="344" y="152.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="400" y="132" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="444" y="152.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="500" y="132" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="544" y="152.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="600" y="132" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="644" y="152.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <text x="12" y="198" text-anchor="start" font-size="14" fill="currentColor">exception text</text>
+  <rect x="200" y="176" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="244" y="196.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="300" y="176" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="344" y="196.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="400" y="176" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="444" y="196.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="500" y="176" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="544" y="196.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <rect x="600" y="176" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="644" y="196.55" text-anchor="middle" font-size="13" fill="currentColor">masked</text>
+  <text x="12" y="242" text-anchor="start" font-size="14" fill="currentColor">encoded copy</text>
+  <rect x="200" y="220" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="244" y="240.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="300" y="220" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="344" y="240.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="400" y="220" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="444" y="240.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="500" y="220" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="544" y="240.55" text-anchor="middle" font-size="13" fill="currentColor">LEAK</text>
+  <rect x="600" y="220" width="88" height="32" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="644" y="240.55" text-anchor="middle" font-size="13" fill="currentColor">raises</text>
+  <text x="12" y="282" text-anchor="start" font-size="13" fill="var(--muted)">Outline meaning: control = masked or refused; alert = the token reached the log.</text>
+</svg>

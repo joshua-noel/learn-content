@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">An agent with no user present: three ways it can hold authority</title>
+<desc id="d">Three columns. The agent's own authority: a workload identity proves which software it is, and the client credentials grant gives it a token for its own resources. Acting for a user: a narrow stored grant from earlier consent, refreshed with rotation. A sensitive action: an out-of-band approval, where the authorization server asks the user on another device and the agent waits.</desc>
+<defs></defs>
+<text x="120" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Its own authority</text>
+<rect x="10" y="40" width="220" height="150" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120" y="84.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<text x="120" y="102.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Workload identity</text>
+<text x="120" y="120.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">proves which software</text>
+<text x="120" y="138.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Client credentials</text>
+<text x="120" y="156.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">token for its own data</text>
+<text x="360" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">For a user, earlier</text>
+<rect x="250" y="40" width="220" height="150" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="84.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<text x="360" y="102.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Stored narrow grant</text>
+<text x="360" y="120.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">from past consent</text>
+<text x="360" y="138.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Refresh with rotation</text>
+<text x="360" y="156.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">short access tokens</text>
+<text x="600" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">For a user, now</text>
+<rect x="490" y="40" width="220" height="150" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600" y="84.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<text x="600" y="102.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Out-of-band approval</text>
+<text x="600" y="120.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">user's other device</text>
+<text x="600" y="138.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Agent waits, then</text>
+<text x="600" y="156.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">gets one token</text>
+<rect x="10" y="214" width="700" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="247.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Never: a user's session token or password stored for the job</text>
+<text x="360" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">The less a headless run can spend, the less a fooled one can lose.</text>
+</svg>

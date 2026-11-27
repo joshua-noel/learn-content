@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Results are matched to calls by id, not by position</title>
+<desc id="d">Three tool calls with ids a, b and c leave the model in one turn. The tools finish in the order b, c, a. The three results go back in one message, each carrying the id of its call, so the model can pair them. The check at the bottom passes only when every call id appears exactly once.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<text x="95" y="24" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95">one assistant turn</tspan></text>
+<text x="360" y="24" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360">tools finish in this order</tspan></text>
+<text x="625" y="24" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625">one user message</tspan></text>
+<rect x="20" y="48" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="95.0" y="71.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">call a</tspan></text>
+<text x="95.0" y="91.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">toolu_a  reserve_table</tspan></text>
+<rect x="20" y="128" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="95.0" y="151.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">call b</tspan></text>
+<text x="95.0" y="171.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">toolu_b  reserve_table</tspan></text>
+<rect x="20" y="208" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="95.0" y="231.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">call c</tspan></text>
+<text x="95.0" y="251.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">toolu_c  reserve_table</tspan></text>
+<rect x="285" y="48" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="360.0" y="71.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">1. run b</tspan></text>
+<text x="360.0" y="91.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">tool executes</tspan></text>
+<rect x="285" y="128" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="360.0" y="151.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">2. run c</tspan></text>
+<text x="360.0" y="171.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">tool executes</tspan></text>
+<rect x="285" y="208" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="360.0" y="231.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">3. run a</tspan></text>
+<text x="360.0" y="251.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">tool executes</tspan></text>
+<rect x="550" y="48" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="625.0" y="71.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625.0">result b</tspan></text>
+<text x="625.0" y="91.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="625.0">tool_use_id: toolu_b</tspan></text>
+<polyline points="435,76 550,76" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<rect x="550" y="128" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="625.0" y="151.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625.0">result c</tspan></text>
+<text x="625.0" y="171.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="625.0">tool_use_id: toolu_c</tspan></text>
+<polyline points="435,156 550,156" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<rect x="550" y="208" width="150" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="625.0" y="231.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625.0">result a</tspan></text>
+<text x="625.0" y="251.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="625.0">tool_use_id: toolu_a</tspan></text>
+<polyline points="435,236 550,236" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<polyline points="170,76 285,236" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<polyline points="170,156 285,76" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<polyline points="170,236 285,156" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<rect x="20" y="290" width="680" height="1.5" fill="var(--border)"/>
+<rect x="20" y="300" width="680" height="26" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="360.0" y="318.25" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">check: every call id appears exactly once in the results  -&gt;  ok</tspan></text>
+</svg>

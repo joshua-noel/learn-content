@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" font-family="system-ui, sans-serif">
+  <title>Anatomy of a presigned URL: what the signature covers and what a holder can still do</title>
+  <desc>At the top, five signed parts of a presigned URL: the path, which names the object; the method; the date; the expiry of 60 seconds; and the signed headers. Below them, one signature covers all five, made with the signer's secret. At the bottom, six attempts from the program's output: a holder's GET after 30 seconds is accepted; a GET after 61 seconds is refused as expired; a PUT is refused; an edited key is refused; an edited expiry is refused; and another person holding the same URL is accepted, because the URL is a bearer token.</desc>
+  <rect x="10" y="12" width="134" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="77" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">Path</text>
+  <text x="77" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">/files/17</text>
+  <line x1="77" y1="64" x2="77" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="151.5" y="12" width="134" height="52" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="218.5" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">Method</text>
+  <text x="218.5" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">GET, signed</text>
+  <line x1="218.5" y1="64" x2="218.5" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="293" y="12" width="134" height="52" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="360" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">X-Amz-Date</text>
+  <text x="360" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">20261126T120000Z</text>
+  <line x1="360" y1="64" x2="360" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="434.5" y="12" width="134" height="52" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="501.5" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">X-Amz-Expires</text>
+  <text x="501.5" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">60 seconds</text>
+  <line x1="501.5" y1="64" x2="501.5" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="576" y="12" width="134" height="52" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="643" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">Signed headers</text>
+  <text x="643" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">host only</text>
+  <line x1="643" y1="64" x2="643" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="10" y="84" width="700" height="40" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360" y="108.55" text-anchor="middle" font-size="13" fill="currentColor">X-Amz-Signature: one signature over all five, made with the signer's secret</text>
+  <text x="10" y="154" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Six attempts with one URL (the program's output)</text>
+  <text x="14" y="190" text-anchor="start" font-size="13" fill="currentColor">holder, GET, 30 s later</text>
+  <rect x="380" y="170" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="540" y="188.55" text-anchor="middle" font-size="13" fill="currentColor">accepted</text>
+  <text x="14" y="224" text-anchor="start" font-size="13" fill="currentColor">holder, GET, 61 s later</text>
+  <rect x="380" y="204" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="540" y="222.55" text-anchor="middle" font-size="13" fill="currentColor">refused: expired</text>
+  <text x="14" y="258" text-anchor="start" font-size="13" fill="currentColor">holder, PUT with the same URL</text>
+  <rect x="380" y="238" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="540" y="256.55" text-anchor="middle" font-size="13" fill="currentColor">refused: signature does not match</text>
+  <text x="14" y="292" text-anchor="start" font-size="13" fill="currentColor">holder edits the key to files/18</text>
+  <rect x="380" y="272" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="540" y="290.55" text-anchor="middle" font-size="13" fill="currentColor">refused: signature does not match</text>
+  <text x="14" y="326" text-anchor="start" font-size="13" fill="currentColor">holder edits the expiry to 3600 s</text>
+  <rect x="380" y="306" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="540" y="324.55" text-anchor="middle" font-size="13" fill="currentColor">refused: signature does not match</text>
+  <text x="14" y="360" text-anchor="start" font-size="13" fill="currentColor">another person with the same URL</text>
+  <rect x="380" y="340" width="320" height="28" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="540" y="358.55" text-anchor="middle" font-size="13" fill="currentColor">accepted</text>
+</svg>

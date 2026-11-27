@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="t d">
+<title id="t">Two clients, two registers: each register alone has an order, but together they cannot</title>
+<desc id="d">Client 1 writes x equals 1 and then reads y, getting 0. Client 2 writes y equals 1 and then reads x, getting 0. Each client's own order puts its write before its read. For the reads to return 0, the read of y must come before the write of y, and the read of x before the write of x. Those four requirements form a cycle, so no single order of all four operations exists.</desc>
+<defs><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c5)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="30" y="30" width="200" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="130" y="57.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">write x = 1</text>
+<text x="130" y="75.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Client 1</text>
+<rect x="30" y="190" width="200" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="130" y="217.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">read y = 0</text>
+<text x="130" y="235.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Client 1</text>
+<rect x="400" y="30" width="200" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="500" y="57.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">write y = 1</text>
+<text x="500" y="75.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Client 2</text>
+<rect x="400" y="190" width="200" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="500" y="217.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">read x = 0</text>
+<text x="500" y="235.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Client 2</text>
+<line x1="130" y1="94" x2="130" y2="188" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="108" cy="142" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="108" y="147" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<line x1="500" y1="94" x2="500" y2="188" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<circle cx="478" cy="142" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="478" y="147" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<line x1="234" y1="200" x2="396" y2="86" style="stroke:var(--c5);stroke-width:2.5" marker-end="url(#ah-c5)"/>
+<circle cx="262" cy="218" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="262" y="223" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<line x1="396" y1="206" x2="234" y2="92" style="stroke:var(--c5);stroke-width:2.5" marker-end="url(#ah-c5)"/>
+<circle cx="368" cy="224" r="11" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="368" y="229" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="20" y="274" font-size="13" text-anchor="start" style="fill:var(--fg)">1  Client 1 wrote x before it read y (its own order).</text>
+<text x="20" y="294" font-size="13" text-anchor="start" style="fill:var(--fg)">2  Client 2 wrote y before it read x (its own order).</text>
+<text x="20" y="314" font-size="13" text-anchor="start" style="fill:var(--fg)">3  The read of y returned 0, so it must come before the write of y.</text>
+<text x="20" y="334" font-size="13" text-anchor="start" style="fill:var(--fg)">4  The read of x returned 0, so it must come before the write of x.</text>
+<rect x="20" y="344" width="680" height="36" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="360" y="367" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">The four arrows make a cycle: no single order of all four operations exists.</text>
+</svg>

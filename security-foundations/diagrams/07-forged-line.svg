@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" font-family="system-ui, sans-serif">
+  <title>The same hostile user name in a plain text log and in a JSON log</title>
+  <desc>Left: a plain text log. A user name that contains a line break produces two lines, and the second looks like a system entry that the administrator logged in; it is outlined in the alert color. Right: a JSON log. The same user name stays inside one string, the line break is written as an escape, and the log has one line.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Plain text log</text>
+  <text x="372" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">JSON log</text>
+  <rect x="12" y="40" width="340" height="44" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="182" y="58.45" text-anchor="middle" font-size="14" fill="currentColor">INFO login.failed user=alice</text>
+  <text x="182" y="75.65" text-anchor="middle" font-size="13" fill="var(--muted)">line 1: the real entry</text>
+  <rect x="12" y="92" width="340" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="182" y="110.45" text-anchor="middle" font-size="14" fill="currentColor">INFO login.ok user=admin</text>
+  <text x="182" y="127.65" text-anchor="middle" font-size="13" fill="var(--muted)">line 2: forged by the user name</text>
+  <text x="12" y="164" text-anchor="start" font-size="13" fill="var(--muted)">The user name was: alice, a line break, then</text>
+  <text x="12" y="184" text-anchor="start" font-size="13" fill="var(--muted)">the text of a second entry. One event, two lines.</text>
+  <rect x="372" y="40" width="336" height="96" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="540" y="75.65" text-anchor="middle" font-size="13" fill="currentColor">{"event":"login.failed",</text>
+  <text x="540" y="92.55" text-anchor="middle" font-size="13" fill="currentColor">"user":"alice\nINFO login.ok user=admin"}</text>
+  <text x="540" y="109.45" text-anchor="middle" font-size="13" fill="var(--muted)">one line: the break is escaped</text>
+  <text x="372" y="164" text-anchor="start" font-size="13" fill="var(--muted)">Control characters must be escaped in a</text>
+  <text x="372" y="184" text-anchor="start" font-size="13" fill="var(--muted)">JSON string, so one event is one line.</text>
+  <line x1="12" y1="214" x2="708" y2="214" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="242" text-anchor="start" font-size="13" fill="var(--muted)">A reader that splits on more than the line feed, such as splitlines, also breaks the plain log at</text>
+  <text x="12" y="262" text-anchor="start" font-size="13" fill="var(--muted)">the next-line control and the Unicode line separator. The JSON stays on one line for it too,</text>
+  <text x="12" y="282" text-anchor="start" font-size="13" fill="var(--muted)">because Python's encoder escapes every non-ASCII character by default (ensure_ascii).</text>
+</svg>

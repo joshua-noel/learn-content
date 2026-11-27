@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img">
+<title>A serving dashboard: six panels and what to alert on</title>
+<desc>A layout of six dashboard panels with the metric names to chart in each. Latency: time to first token and inter-token latency at the median and the 99th percentile. Load: requests running and waiting. Memory: KV cache usage and preemptions. Throughput: prompt and generation tokens per second. Cache efficiency: prefix cache hits against queries. Error budget: the good fraction against the SLO and its burn rate. The curves are schematic, not data.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="14" y="14" width="226" height="178" rx="6" style="fill:var(--muted);fill-opacity:0.1;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="26" y="38" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Latency</text>
+<path d="M28 88 L42 83 L56 80 L70 78 L84 79 L98 82 L112 87 L126 92 L140 96 L154 98 L168 98 L182 95 L196 91 L210 86 L224 81" style="fill:none;stroke:var(--muted);stroke-width:2.5;"/>
+<text x="26" y="122" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">time_to_first_token p99</text>
+<text x="26" y="140" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">inter_token_latency p99</text>
+<text x="26" y="174" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">alert: p99 over target</text>
+<rect x="250" y="14" width="226" height="178" rx="6" style="fill:var(--muted);fill-opacity:0.1;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="262" y="38" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Load</text>
+<path d="M264 84 L278 81 L292 81 L306 82 L320 86 L334 90 L348 92 L362 93 L376 92 L390 88 L404 83 L418 77 L432 71 L446 67 L460 65" style="fill:none;stroke:var(--muted);stroke-width:2.5;"/>
+<text x="262" y="122" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">num_requests_running</text>
+<text x="262" y="140" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">num_requests_waiting</text>
+<text x="262" y="174" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">alert: waiting climbs</text>
+<rect x="486" y="14" width="226" height="178" rx="6" style="fill:var(--c3);fill-opacity:0.1;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="498" y="38" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Memory</text>
+<path d="M500 83 L514 85 L528 88 L542 92 L556 95 L570 96 L584 94 L598 91 L612 85 L626 79 L640 73 L654 69 L668 68 L682 68 L696 71" style="fill:none;stroke:var(--c3);stroke-width:2.5;"/>
+<text x="498" y="122" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">kv_cache_usage_perc</text>
+<text x="498" y="140" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">num_preemptions (rate)</text>
+<text x="498" y="174" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">alert: usage near 1</text>
+<rect x="14" y="204" width="226" height="178" rx="6" style="fill:var(--muted);fill-opacity:0.1;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="26" y="228" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Throughput</text>
+<path d="M28 277 L42 282 L56 286 L70 288 L84 288 L98 285 L112 281 L126 276 L140 271 L154 269 L168 268 L182 270 L196 274 L210 279 L224 283" style="fill:none;stroke:var(--muted);stroke-width:2.5;"/>
+<text x="26" y="312" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">prompt_tokens (rate)</text>
+<text x="26" y="330" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">generation_tokens (rate)</text>
+<text x="26" y="364" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">watch: drop at same load</text>
+<rect x="250" y="204" width="226" height="178" rx="6" style="fill:var(--c3);fill-opacity:0.1;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="262" y="228" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Cache efficiency</text>
+<path d="M264 286 L278 288 L292 288 L306 285 L320 281 L334 276 L348 271 L362 269 L376 268 L390 270 L404 274 L418 279 L432 283 L446 287 L460 288" style="fill:none;stroke:var(--c3);stroke-width:2.5;"/>
+<text x="262" y="312" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">prefix_cache_hits / queries</text>
+<text x="262" y="330" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">spec accepted per position</text>
+<text x="262" y="364" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">watch: hit rate drops</text>
+<rect x="486" y="204" width="226" height="178" rx="6" style="fill:var(--muted);fill-opacity:0.1;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="498" y="228" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Error budget</text>
+<path d="M500 288 L514 285 L528 281 L542 276 L556 271 L570 269 L584 268 L598 270 L612 274 L626 279 L640 283 L654 287 L668 288 L682 287 L696 283" style="fill:none;stroke:var(--muted);stroke-width:2.5;"/>
+<text x="498" y="312" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">good requests / all requests</text>
+<text x="498" y="330" text-anchor="start" style="font-size:12.5px;fill:var(--fg);font-family:sans-serif;">burn rate over 1 h and 6 h</text>
+<text x="498" y="364" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">alert: burn above 1x</text>
+<text x="360" y="412" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Curves are schematic. Metric names follow vLLM's production metrics page.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" font-family="sans-serif">
+<title>Training mix share is not corpus share</title>
+<desc>For each GPT-3 data source two bars: its share of corpus tokens and its share of the training mix. Common Crawl is 82 percent of the tokens but 60 percent of the mix; WebText2, Books1 and Wikipedia are weighted up.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="20" y="22" font-size="14" text-anchor="start" fill="var(--c1)" font-weight="bold">Share of corpus tokens</text>
+<text x="260" y="22" font-size="14" text-anchor="start" fill="var(--accent)" font-weight="bold">vs. share of the training mix</text>
+<text x="20" y="58" font-size="15" text-anchor="start" fill="currentColor">Common Crawl</text>
+<rect x="150" y="40" width="410.822" height="16" rx="3" fill="var(--c1)" fill-opacity="0.5" stroke="var(--c1)" stroke-width="2"/>
+<text x="568.822" y="53" font-size="14" text-anchor="start" fill="currentColor">82.2%</text>
+<rect x="150" y="60" width="300" height="16" rx="3" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/>
+<text x="458" y="73" font-size="14" text-anchor="start" fill="currentColor">60%</text>
+<text x="20" y="108" font-size="15" text-anchor="start" fill="currentColor">WebText2</text>
+<rect x="150" y="90" width="19.0381" height="16" rx="3" fill="var(--c1)" fill-opacity="0.5" stroke="var(--c1)" stroke-width="2"/>
+<text x="177.038" y="103" font-size="14" text-anchor="start" fill="currentColor">3.8%</text>
+<rect x="150" y="110" width="110" height="16" rx="3" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/>
+<text x="268" y="123" font-size="14" text-anchor="start" fill="currentColor">22%</text>
+<text x="20" y="158" font-size="15" text-anchor="start" fill="currentColor">Books1</text>
+<rect x="150" y="140" width="12.024" height="16" rx="3" fill="var(--c1)" fill-opacity="0.5" stroke="var(--c1)" stroke-width="2"/>
+<text x="170.024" y="153" font-size="14" text-anchor="start" fill="currentColor">2.4%</text>
+<rect x="150" y="160" width="40" height="16" rx="3" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/>
+<text x="198" y="173" font-size="14" text-anchor="start" fill="currentColor">8%</text>
+<text x="20" y="208" font-size="15" text-anchor="start" fill="currentColor">Books2</text>
+<rect x="150" y="190" width="55.1102" height="16" rx="3" fill="var(--c1)" fill-opacity="0.5" stroke="var(--c1)" stroke-width="2"/>
+<text x="213.11" y="203" font-size="14" text-anchor="start" fill="currentColor">11.0%</text>
+<rect x="150" y="210" width="40" height="16" rx="3" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/>
+<text x="198" y="223" font-size="14" text-anchor="start" fill="currentColor">8%</text>
+<text x="20" y="258" font-size="15" text-anchor="start" fill="currentColor">Wikipedia</text>
+<rect x="150" y="240" width="3.00601" height="16" rx="3" fill="var(--c1)" fill-opacity="0.5" stroke="var(--c1)" stroke-width="2"/>
+<text x="161.006" y="253" font-size="14" text-anchor="start" fill="currentColor">0.6%</text>
+<rect x="150" y="260" width="15" height="16" rx="3" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/>
+<text x="173" y="273" font-size="14" text-anchor="start" fill="currentColor">3%</text>
+<text x="20" y="290" font-size="13" text-anchor="start" fill="var(--muted)">Corpus: 499B tokens in total. Mix weights are the published, rounded values.</text>
+</svg>

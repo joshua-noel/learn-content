@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" font-family="system-ui, sans-serif">
+  <title>Seven classic misuses, what an attacker gets from each, and the right tool</title>
+  <desc>A table with three columns and seven rows. Each row names a misuse, what an attacker gains, and the control that prevents it. A fast hash for passwords gives about a million guesses a second; use Argon2id. The random module for tokens lets the token be predicted; use secrets. Hash of key plus message as a MAC lets the attacker extend the message; use HMAC. Comparing tags with equals can leak the tag; use compare_digest. A repeated nonce leaks the XOR of the plaintexts; use a fresh nonce and a key per record. ECB or encryption with no tag leaks patterns and allows undetected edits; use an AEAD. Turning certificate checks off gives a channel that may end at the attacker; keep verification on.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Misuse</text>
+  <text x="262" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">What the attacker gets</text>
+  <text x="512" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Instead</text>
+  <rect x="12" y="36" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="65.9" text-anchor="middle" font-size="14" fill="currentColor">Fast hash for passwords</text>
+  <text x="262" y="57.1" text-anchor="start" font-size="13" fill="currentColor">about a million</text>
+  <text x="262" y="74" text-anchor="start" font-size="13" fill="currentColor">guesses a second</text>
+  <rect x="512" y="36" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="57.1" text-anchor="middle" font-size="13" fill="currentColor">Argon2id</text>
+  <text x="610" y="74" text-anchor="middle" font-size="13" fill="var(--muted)">salted, in a PHC string</text>
+  <rect x="12" y="94" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="123.9" text-anchor="middle" font-size="14" fill="currentColor">random for tokens</text>
+  <text x="262" y="115.1" text-anchor="start" font-size="13" fill="currentColor">the token, from the clock</text>
+  <text x="262" y="132" text-anchor="start" font-size="13" fill="currentColor">or from 624 outputs</text>
+  <rect x="512" y="94" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="115.1" text-anchor="middle" font-size="13" fill="currentColor">secrets</text>
+  <text x="610" y="132" text-anchor="middle" font-size="13" fill="var(--muted)">token_urlsafe(32)</text>
+  <rect x="12" y="152" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="181.9" text-anchor="middle" font-size="14" fill="currentColor">hash(key + message)</text>
+  <text x="262" y="173.1" text-anchor="start" font-size="13" fill="currentColor">a longer message that</text>
+  <text x="262" y="190" text-anchor="start" font-size="13" fill="currentColor">still carries a valid tag</text>
+  <rect x="512" y="152" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="173.1" text-anchor="middle" font-size="13" fill="currentColor">HMAC-SHA-256</text>
+  <text x="610" y="190" text-anchor="middle" font-size="13" fill="var(--muted)">tag checked first</text>
+  <rect x="12" y="210" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="239.9" text-anchor="middle" font-size="14" fill="currentColor">== on a tag</text>
+  <text x="262" y="231.1" text-anchor="start" font-size="13" fill="currentColor">the tag, one character</text>
+  <text x="262" y="248" text-anchor="start" font-size="13" fill="currentColor">at a time (my model)</text>
+  <rect x="512" y="210" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="231.1" text-anchor="middle" font-size="13" fill="currentColor">compare_digest</text>
+  <text x="610" y="248" text-anchor="middle" font-size="13" fill="var(--muted)">on bytes</text>
+  <rect x="12" y="268" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="297.9" text-anchor="middle" font-size="14" fill="currentColor">Same nonce twice</text>
+  <text x="262" y="289.1" text-anchor="start" font-size="13" fill="currentColor">the XOR of the</text>
+  <text x="262" y="306" text-anchor="start" font-size="13" fill="currentColor">two plaintexts</text>
+  <rect x="512" y="268" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="289.1" text-anchor="middle" font-size="13" fill="currentColor">Fresh nonce</text>
+  <text x="610" y="306" text-anchor="middle" font-size="13" fill="var(--muted)">and a key per record</text>
+  <rect x="12" y="326" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="355.9" text-anchor="middle" font-size="14" fill="currentColor">ECB, or no tag</text>
+  <text x="262" y="347.1" text-anchor="start" font-size="13" fill="currentColor">patterns, and edits that</text>
+  <text x="262" y="364" text-anchor="start" font-size="13" fill="currentColor">decrypt without complaint</text>
+  <rect x="512" y="326" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="347.1" text-anchor="middle" font-size="13" fill="currentColor">AEAD</text>
+  <text x="610" y="364" text-anchor="middle" font-size="13" fill="var(--muted)">AES-GCM, ChaCha20-Poly1305</text>
+  <rect x="12" y="384" width="230" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="127" y="413.9" text-anchor="middle" font-size="14" fill="currentColor">Certificate checks off</text>
+  <text x="262" y="405.1" text-anchor="start" font-size="13" fill="currentColor">a channel that may</text>
+  <text x="262" y="422" text-anchor="start" font-size="13" fill="currentColor">end at the attacker</text>
+  <rect x="512" y="384" width="196" height="50" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="610" y="405.1" text-anchor="middle" font-size="13" fill="currentColor">Default context</text>
+  <text x="610" y="422" text-anchor="middle" font-size="13" fill="var(--muted)">verify chain and name</text>
+</svg>

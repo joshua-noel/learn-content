@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Decode at batch 1 with and without splitting the cache</title>
+  <desc>Two rows of 108 small squares, one per streaming multiprocessor of an A100. With no split, 8 thread blocks (one per key-value head) keep 8 squares busy and 100 idle, 7 percent. With the cache split into 16 chunks there are 128 thread blocks, and every one of the 108 squares is busy. A small reduction then merges the partial results of the chunks with the online-softmax rule.</desc>
+  <text x="14.0" y="26.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">No split: 8 thread blocks (one per key-value head)</text>
+  <rect x="30.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="42.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="54.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="66.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="78.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="91.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="103.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="115.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="127.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="139.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="152.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="164.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="176.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="188.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="200.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="213.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="225.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="237.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="249.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="261.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="274.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="286.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="298.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="310.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="322.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="335.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="347.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="359.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="371.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="383.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="396.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="408.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="420.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="432.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="444.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="457.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="469.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="481.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="493.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="505.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="518.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="530.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="542.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="554.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="566.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="579.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="591.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="603.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="615.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="627.8" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="640.0" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="652.2" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="664.4" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="676.6" y="40.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="30.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="42.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="54.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="66.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="78.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="91.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="103.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="115.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="127.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="139.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="152.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="164.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="176.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="188.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="200.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="213.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="225.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="237.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="249.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="261.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="274.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="286.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="298.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="310.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="322.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="335.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="347.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="359.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="371.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="383.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="396.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="408.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="420.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="432.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="444.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="457.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="469.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="481.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="493.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="505.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="518.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="530.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="542.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="554.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="566.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="579.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="591.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="603.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="615.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="627.8" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="640.0" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="652.2" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="664.4" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="676.6" y="54.0" width="10.0" height="10.0" rx="2" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+  <text x="14.0" y="90.0" text-anchor="start" font-size="13" fill="currentColor">8 of 108 multiprocessors busy (7 percent)</text>
+  <text x="14.0" y="134.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">16 splits: 128 thread blocks (8 heads x 16 chunks of the cache)</text>
+  <rect x="30.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="42.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="54.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="66.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="78.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="91.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="103.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="115.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="127.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="139.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="152.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="164.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="176.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="188.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="200.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="213.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="225.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="237.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="249.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="261.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="274.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="286.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="298.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="310.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="322.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="335.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="347.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="359.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="371.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="383.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="396.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="408.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="420.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="432.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="444.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="457.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="469.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="481.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="493.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="505.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="518.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="530.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="542.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="554.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="566.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="579.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="591.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="603.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="615.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="627.8" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="640.0" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="652.2" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="664.4" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="676.6" y="148.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="30.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="42.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="54.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="66.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="78.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="91.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="103.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="115.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="127.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="139.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="152.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="164.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="176.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="188.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="200.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="213.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="225.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="237.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="249.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="261.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="274.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="286.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="298.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="310.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="322.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="335.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="347.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="359.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="371.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="383.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="396.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="408.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="420.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="432.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="444.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="457.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="469.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="481.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="493.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="505.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="518.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="530.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="542.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="554.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="566.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="579.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="591.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="603.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="615.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="627.8" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="640.0" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="652.2" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="664.4" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <rect x="676.6" y="162.0" width="10.0" height="10.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="1.5"/>
+  <text x="14.0" y="198.0" text-anchor="start" font-size="13" fill="currentColor">all 108 busy; a second, small kernel merges the 16 partial results per head</text>
+  <text x="14.0" y="244.0" text-anchor="start" font-size="13" fill="var(--muted)">cache of 100,000 keys, cut into 16 chunks of 6,250:</text>
+  <rect x="14.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="34.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">1</text>
+  <rect x="57.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="77.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">2</text>
+  <rect x="100.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="120.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">3</text>
+  <rect x="143.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="163.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">4</text>
+  <rect x="186.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="206.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">5</text>
+  <rect x="229.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="249.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">6</text>
+  <rect x="272.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="292.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">7</text>
+  <rect x="315.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="335.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">8</text>
+  <rect x="358.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="378.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">9</text>
+  <rect x="401.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="421.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">10</text>
+  <rect x="444.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="464.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">11</text>
+  <rect x="487.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="507.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">12</text>
+  <rect x="530.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="550.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">13</text>
+  <rect x="573.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="593.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">14</text>
+  <rect x="616.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="636.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">15</text>
+  <rect x="659.0" y="256.0" width="40.0" height="26.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="679.0" y="274.0" text-anchor="middle" font-size="12" fill="currentColor">16</text>
+  <text x="14.0" y="312.0" text-anchor="start" font-size="13" fill="var(--muted)">each chunk: partial maximum, sum of exponentials and output; merge rule as in the online softmax</text>
+</svg>

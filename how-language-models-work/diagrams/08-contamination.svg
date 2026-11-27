@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 418" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">Estimated gain from contamination, Llama 3 405B</title>
+<desc id="d">Horizontal bars of the estimated performance gain in points for the 405 billion parameter model, from the Llama 3 paper's Table 15, with the share of each evaluation set flagged. BIG-Bench Hard 41.0 points with 95 percent flagged; HellaSwag 14.3 with 85; AGIEval 16.3 with 98; PIQA 8.1 with 55; QuAC 6.4 with 99; Natural Questions 0.8 with 52; GSM8K 1.3 with 41.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10.0" y="26.0" font-size="15" font-weight="600" text-anchor="start" fill="currentColor">Estimated gain, points (405B)</text>
+<text x="710.0" y="26.0" font-size="15" font-weight="600" text-anchor="end" fill="currentColor">flagged</text>
+<text x="180.0" y="64.0" font-size="14" text-anchor="end" fill="currentColor">BIG-Bench Hard</text>
+<rect x="190.0" y="48.0" width="352.6" height="26.0" rx="4" fill="var(--accent)" fill-opacity="0.4" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="550.6" y="66.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">41</text>
+<text x="710.0" y="66.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">95%</text>
+<text x="180.0" y="108.0" font-size="14" text-anchor="end" fill="currentColor">HellaSwag</text>
+<rect x="190.0" y="92.0" width="123.0" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="321.0" y="110.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">14.3</text>
+<text x="710.0" y="110.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">85%</text>
+<text x="180.0" y="152.0" font-size="14" text-anchor="end" fill="currentColor">AGIEval</text>
+<rect x="190.0" y="136.0" width="140.2" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="338.2" y="154.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">16.3</text>
+<text x="710.0" y="154.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">98%</text>
+<text x="180.0" y="196.0" font-size="14" text-anchor="end" fill="currentColor">PIQA</text>
+<rect x="190.0" y="180.0" width="69.7" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="267.7" y="198.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">8.1</text>
+<text x="710.0" y="198.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">55%</text>
+<text x="180.0" y="240.0" font-size="14" text-anchor="end" fill="currentColor">QuAC</text>
+<rect x="190.0" y="224.0" width="55.0" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="253.0" y="242.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">6.4</text>
+<text x="710.0" y="242.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">99%</text>
+<text x="180.0" y="284.0" font-size="14" text-anchor="end" fill="currentColor">NaturalQuestions</text>
+<rect x="190.0" y="268.0" width="6.9" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="204.9" y="286.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">0.8</text>
+<text x="710.0" y="286.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">52%</text>
+<text x="180.0" y="328.0" font-size="14" text-anchor="end" fill="currentColor">GSM8K</text>
+<rect x="190.0" y="312.0" width="11.2" height="26.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="209.2" y="330.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1.3</text>
+<text x="710.0" y="330.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">41%</text>
+<line x1="190.0" y1="40.0" x2="190.0" y2="352.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="10.0" y="378.0" font-size="14" text-anchor="start" fill="var(--muted)">8-gram overlap; threshold chosen per set to maximize the estimated gain (Singh et al. method).</text>
+</svg>

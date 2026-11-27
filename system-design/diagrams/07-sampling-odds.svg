@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Chance a 1 percent sample keeps at least one slow trace</title>
+<desc id="d">Bars of the probability that a one percent random sample contains at least one of k slow requests: k=15 gives 14.0 percent, k=100 gives 63.4 percent, k=299 gives 95.0 percent, k=810 gives 99.97 percent.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">P(sample holds at least one of k slow requests), rate 1%</text>
+<text x="20" y="79" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">k = 15</text>
+<rect x="110" y="61" width="72.76965558653" height="30" rx="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="190.76965558653" y="82" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">14.0%</text>
+<text x="20" y="143" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">k = 100</text>
+<rect x="110" y="125" width="329.6631825379208" height="30" rx="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="447.6631825379208" y="146" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">63.4%</text>
+<text x="20" y="207" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">k = 299</text>
+<rect x="110" y="189" width="494.24114654841554" height="30" rx="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="612.2411465484156" y="210" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">95.0%</text>
+<text x="20" y="271" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">k = 810</text>
+<rect x="110" y="253" width="519.848465692839" height="30" rx="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="637.848465692839" y="274" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">99.97%</text>
+<text x="20" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">15 slow in 1,000 requests; 810 slow in one minute at 900 requests per second.</text>
+</svg>

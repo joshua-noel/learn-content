@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t d">
+<title id="t">Which changes are safe depends on the direction data flows</title>
+<desc id="d">Two columns. Requests flow from client to server: accepting more is safe, requiring more is breaking. Responses flow from server to client: adding optional fields is safe, removing, renaming, retyping, loosening, or adding enum values is breaking.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<text x="175" y="30" font-size="18" text-anchor="middle" font-weight="bold" style="fill:currentColor">Request</text>
+<text x="175" y="52" font-size="14" text-anchor="middle" style="fill:var(--muted)">client to server</text>
+<rect x="20" y="70" width="310" height="34" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="175" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Safe for existing callers</text>
+<rect x="20" y="112" width="310" height="36" rx="8" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="175.0" y="135.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Add an optional field</text>
+<rect x="20" y="156" width="310" height="36" rx="8" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="175.0" y="179.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Loosen a limit</text>
+<rect x="20" y="200" width="310" height="36" rx="8" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="175.0" y="223.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Accept more values</text>
+<rect x="20" y="264" width="310" height="34" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="175" y="287" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Breaking</text>
+<rect x="20" y="306" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="175.0" y="329.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Add a required field</text>
+<rect x="20" y="350" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="175.0" y="373.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Tighten a limit</text>
+<rect x="20" y="394" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="175.0" y="417.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Change a type</text>
+<text x="525" y="30" font-size="18" text-anchor="middle" font-weight="bold" style="fill:currentColor">Response</text>
+<text x="525" y="52" font-size="14" text-anchor="middle" style="fill:var(--muted)">server to client</text>
+<rect x="370" y="70" width="310" height="34" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="525" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Safe for existing callers</text>
+<rect x="370" y="112" width="310" height="36" rx="8" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="525.0" y="135.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Add an optional field</text>
+<rect x="370" y="176" width="310" height="34" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="525" y="199" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Breaking</text>
+<rect x="370" y="218" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="525.0" y="241.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Remove or rename a field</text>
+<rect x="370" y="262" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="525.0" y="285.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Change a type</text>
+<rect x="370" y="306" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="525.0" y="329.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Make a field optional</text>
+<rect x="370" y="350" width="310" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="525.0" y="373.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Add an enum value</text>
+<text x="360" y="462" font-size="14" text-anchor="middle" style="fill:var(--muted)">No schema check sees a change in meaning, such as a 10-minute hold becoming 5.</text>
+</svg>

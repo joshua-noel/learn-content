@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t d">
+<title id="t">Failure states of Box Office and the response to each</title>
+<desc id="d">Four states in a row. Normal: all dependencies healthy, full service. Slow dependency: deadlines and retry budget keep calls bounded, user sees a normal page. Overloaded: shed sheddable requests first, user sees errors for some low priority requests. Dependency dead: breaker open and degraded mode, user sees a simpler page or a clear payment unavailable message.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="15" y="20" width="152" height="380" rx="10" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="91.0" y="50" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Normal</text>
+<text x="25" y="82" font-size="13" text-anchor="start" style="fill:var(--muted)">Service does</text>
+<text x="25" y="104" font-size="14" text-anchor="start" style="fill:currentColor">All dependencies</text>
+<text x="25" y="122" font-size="14" text-anchor="start" style="fill:currentColor">up</text>
+<text x="25" y="150" font-size="14" text-anchor="start" style="fill:currentColor">Full page</text>
+<text x="25" y="178" font-size="14" text-anchor="start" style="fill:currentColor">Retries rare</text>
+<text x="25" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">User sees</text>
+<text x="25" y="342" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Full service</text>
+<line x1="169" y1="210" x2="183" y2="210" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="185" y="20" width="152" height="380" rx="10" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="261.0" y="50" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Dependency slow</text>
+<text x="195" y="82" font-size="13" text-anchor="start" style="fill:var(--muted)">Service does</text>
+<text x="195" y="104" font-size="14" text-anchor="start" style="fill:currentColor">Deadlines expire</text>
+<text x="195" y="122" font-size="14" text-anchor="start" style="fill:currentColor">calls</text>
+<text x="195" y="150" font-size="14" text-anchor="start" style="fill:currentColor">Retries within</text>
+<text x="195" y="168" font-size="14" text-anchor="start" style="fill:currentColor">budget</text>
+<text x="195" y="196" font-size="14" text-anchor="start" style="fill:currentColor">Hold worker pool</text>
+<text x="195" y="214" font-size="14" text-anchor="start" style="fill:currentColor">is capped</text>
+<text x="195" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">User sees</text>
+<text x="195" y="342" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Normal page, a</text>
+<text x="195" y="360" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">little slower</text>
+<line x1="339" y1="210" x2="353" y2="210" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="355" y="20" width="152" height="380" rx="10" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="431.0" y="50" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Overloaded</text>
+<text x="365" y="82" font-size="13" text-anchor="start" style="fill:var(--muted)">Service does</text>
+<text x="365" y="104" font-size="14" text-anchor="start" style="fill:currentColor">Limit admits what</text>
+<text x="365" y="122" font-size="14" text-anchor="start" style="fill:currentColor">fits</text>
+<text x="365" y="150" font-size="14" text-anchor="start" style="fill:currentColor">Shed low</text>
+<text x="365" y="168" font-size="14" text-anchor="start" style="fill:currentColor">criticality first</text>
+<text x="365" y="196" font-size="14" text-anchor="start" style="fill:currentColor">Reject early with</text>
+<text x="365" y="214" font-size="14" text-anchor="start" style="fill:currentColor">503</text>
+<text x="365" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">User sees</text>
+<text x="365" y="342" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Some requests</text>
+<text x="365" y="360" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">refused fast</text>
+<line x1="509" y1="210" x2="523" y2="210" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="525" y="20" width="152" height="380" rx="10" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="601.0" y="50" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Dependency dead</text>
+<text x="535" y="82" font-size="13" text-anchor="start" style="fill:var(--muted)">Service does</text>
+<text x="535" y="104" font-size="14" text-anchor="start" style="fill:currentColor">Breaker open:</text>
+<text x="535" y="122" font-size="14" text-anchor="start" style="fill:currentColor">fail fast</text>
+<text x="535" y="150" font-size="14" text-anchor="start" style="fill:currentColor">Soft deps dropped</text>
+<text x="535" y="168" font-size="14" text-anchor="start" style="fill:currentColor">or stale</text>
+<text x="535" y="196" font-size="14" text-anchor="start" style="fill:currentColor">Payment: clear</text>
+<text x="535" y="214" font-size="14" text-anchor="start" style="fill:currentColor">error</text>
+<text x="535" y="320" font-size="13" text-anchor="start" style="fill:var(--muted)">User sees</text>
+<text x="535" y="342" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Simpler page,</text>
+<text x="535" y="360" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">payment says</text>
+<text x="535" y="378" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">unavailable</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Three ways to tell attention where tokens are</title>
+<desc id="d">Three columns. Add: a position vector is added to each token vector before the block, as in the original Transformer and GPT-2. Rotate: the query and key of each token are rotated by an angle that grows with position, as in rotary embeddings. Bias: the attention score is reduced in proportion to the distance between the two tokens, as in ALiBi.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="20" width="226" height="330" rx="8" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="1.5"/>
+<text x="123" y="52" font-size="17" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Add a vector</text>
+<rect x="22" y="76" width="202" height="58" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+<text x="123" y="111" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">x + p</text>
+<text x="123" y="170" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Where position enters</text>
+<text x="123" y="194" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">the input, once</text>
+<text x="123" y="240" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Used by</text>
+<text x="123" y="264" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">original Transformer, GPT-2</text>
+<text x="123" y="306" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Relative distance is not</text>
+<text x="123" y="326" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">built in; it must be learned.</text>
+<rect x="248" y="20" width="226" height="330" rx="8" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="1.5"/>
+<text x="361" y="52" font-size="17" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Rotate q and k</text>
+<rect x="260" y="76" width="202" height="58" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+<text x="361" y="111" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">R(m) q · R(n) k</text>
+<text x="361" y="170" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Where position enters</text>
+<text x="361" y="194" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">every attention layer</text>
+<text x="361" y="240" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Used by</text>
+<text x="361" y="264" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">Llama 3 (RoPE)</text>
+<text x="361" y="306" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Position enters scores</text>
+<text x="361" y="326" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">only as m − n.</text>
+<rect x="486" y="20" width="226" height="330" rx="8" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="1.5"/>
+<text x="599" y="52" font-size="17" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Bias the score</text>
+<rect x="498" y="76" width="202" height="58" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+<text x="599" y="111" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">q · k − slope × (m − n)</text>
+<text x="599" y="170" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Where position enters</text>
+<text x="599" y="194" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">every attention layer</text>
+<text x="599" y="240" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Used by</text>
+<text x="599" y="264" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">ALiBi</text>
+<text x="599" y="306" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">Nearer tokens score</text>
+<text x="599" y="326" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">higher by construction.</text>
+</svg>

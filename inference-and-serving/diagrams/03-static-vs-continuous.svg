@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img">
+<title>Static batching versus continuous batching</title>
+<desc>Two timelines of four batch slots running the same eight requests, measured in decode passes. With static batching a batch of four runs until its longest request ends, so the whole workload takes 380 passes and short requests leave their slots idle. With continuous batching a finished request's slot is refilled at once, so the workload takes 250 passes.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="50" y="26" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Static: each batch waits for its slowest request (380 passes)</text>
+<rect x="50" y="34" width="640.0" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="62" width="640.0" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="90" width="640.0" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="118" width="640.0" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50.0" y="34" width="33.68421052631579" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="66.84210526315789" y="51.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R1</text>
+<rect x="50.0" y="62" width="336.84210526315786" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="218.42105263157893" y="79.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R2</text>
+<rect x="50.0" y="90" width="67.36842105263158" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="83.68421052631578" y="107.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R3</text>
+<rect x="50.0" y="118" width="168.42105263157893" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="134.21052631578948" y="135.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R4</text>
+<rect x="386.84210526315786" y="34" width="101.05263157894737" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="437.36842105263156" y="51.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R5</text>
+<rect x="386.84210526315786" y="62" width="50.526315789473685" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="412.10526315789474" y="79.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R6</text>
+<rect x="386.84210526315786" y="90" width="303.1578947368421" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="538.421052631579" y="107.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R7</text>
+<rect x="386.84210526315786" y="118" width="84.21052631578947" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="428.9473684210526" y="135.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R8</text>
+<text x="42" y="51.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S1</text>
+<text x="42" y="79.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S2</text>
+<text x="42" y="107.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S3</text>
+<text x="42" y="135.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S4</text>
+<text x="50" y="182" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Continuous: a freed slot is refilled at once (250 passes)</text>
+<rect x="50" y="190" width="421.05263157894734" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="218" width="421.05263157894734" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="246" width="421.05263157894734" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50" y="274" width="421.05263157894734" height="24" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:none;stroke-width:1.5;"/>
+<rect x="50.0" y="190" width="33.68421052631579" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="66.84210526315789" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R1</text>
+<rect x="50.0" y="246" width="67.36842105263158" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="83.68421052631578" y="263.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R3</text>
+<rect x="117.36842105263158" y="246" width="50.526315789473685" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="142.6315789473684" y="263.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R6</text>
+<rect x="83.68421052631578" y="190" width="101.05263157894737" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="134.21052631578948" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R5</text>
+<rect x="50.0" y="274" width="168.42105263157893" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="134.21052631578948" y="291.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R4</text>
+<rect x="184.73684210526315" y="190" width="84.21052631578947" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="226.8421052631579" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R8</text>
+<rect x="50.0" y="218" width="336.84210526315786" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="218.42105263157893" y="235.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R2</text>
+<rect x="167.89473684210526" y="246" width="303.1578947368421" height="24" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="319.4736842105263" y="263.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">R7</text>
+<text x="42" y="207.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S1</text>
+<text x="42" y="235.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S2</text>
+<text x="42" y="263.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S3</text>
+<text x="42" y="291.0" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">S4</text>
+<rect x="50" y="310" width="14" height="14" rx="2" style="fill:var(--c2);fill-opacity:0.2;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="70" y="322" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">decoding</text>
+<rect x="170" y="310" width="14" height="14" rx="2" style="fill:var(--c6);fill-opacity:0.16;stroke:var(--c6);stroke-width:1.5;"/>
+<text x="190" y="322" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">idle slot</text>
+<text x="690" y="322" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">x axis: decode passes</text>
+</svg>

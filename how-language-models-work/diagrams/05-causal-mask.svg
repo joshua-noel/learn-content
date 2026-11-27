@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 426" role="img" aria-labelledby="t d">
+<title id="t">The causal mask and next-token targets</title>
+<desc id="d">A six by six grid for the sentence The cat sat on the mat. Row i may look at columns 1 to i only, the lower triangle. At the right, each row lists the token it must predict, which is the next token of the sentence. All six predictions are trained in one pass.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="131" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">The</text>
+<text x="175" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">cat</text>
+<text x="219" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">sat</text>
+<text x="263" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">on</text>
+<text x="307" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">the</text>
+<text x="351" y="84" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--c2)">mat</text>
+<text x="102" y="123" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">The</text>
+<text x="102" y="167" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">cat</text>
+<text x="102" y="211" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">sat</text>
+<text x="102" y="255" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">on</text>
+<text x="102" y="299" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">the</text>
+<text x="102" y="343" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">mat</text>
+<rect x="110" y="96" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="96" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="198" y="96" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="242" y="96" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="286" y="96" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="330" y="96" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="110" y="140" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="140" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="198" y="140" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="242" y="140" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="286" y="140" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="330" y="140" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="110" y="184" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="184" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="198" y="184" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="242" y="184" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="286" y="184" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="330" y="184" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="110" y="228" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="228" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="198" y="228" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="242" y="228" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="286" y="228" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="330" y="228" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="110" y="272" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="272" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="198" y="272" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="242" y="272" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="286" y="272" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="330" y="272" width="42" height="42" rx="3" fill="none" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="2 3"/>
+<rect x="110" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="154" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="198" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="242" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="286" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="330" y="316" width="42" height="42" rx="3" fill="var(--c2)" fill-opacity="0.35" stroke="var(--border)" stroke-width="0.8"/>
+<text x="242" y="30" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c2)" font-weight="600">Keys: what may be looked at</text>
+<text x="10" y="62" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c1)" font-weight="600">Query</text>
+<text x="398" y="84" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">predicts</text>
+<line x1="152" y1="118" x2="394" y2="118" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="100" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="122.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">cat</text>
+<line x1="196" y1="162" x2="394" y2="162" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="144" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="166.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">sat</text>
+<line x1="240" y1="206" x2="394" y2="206" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="188" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="210.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">on</text>
+<line x1="284" y1="250" x2="394" y2="250" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="232" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="254.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">the</text>
+<line x1="328" y1="294" x2="394" y2="294" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="276" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="298.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">mat</text>
+<line x1="372" y1="338" x2="394" y2="338" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="398" y="320" width="70" height="34" rx="4" fill="var(--c5)" fill-opacity="0.3" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="433" y="342.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">.</text>
+<text x="10" y="394" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Dotted cells are hidden. The upper triangle of the real GPT-2 attention matrix was exactly 0.0.</text>
+<text x="10" y="416" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">One pass over the sentence trains all six predictions.</text>
+</svg>

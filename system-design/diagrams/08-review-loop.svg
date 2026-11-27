@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">The design review loop</title>
+<desc id="d">Six steps in a cycle: write workload and objectives, list alternatives, walk the failures, compute cost, decide and record, then test the decision. A revisit trigger feeds back to the start.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<rect x="20" y="30" width="200" height="110" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120.0" y="80.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">1 Numbers</text>
+<text x="120.0" y="100.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">workload, burst, SLOs</text>
+<rect x="260" y="30" width="200" height="110" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360.0" y="80.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">2 Alternatives</text>
+<text x="360.0" y="100.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">include the simplest</text>
+<rect x="500" y="30" width="200" height="110" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600.0" y="80.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">3 Failures</text>
+<text x="600.0" y="100.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">slow, dead, wrong</text>
+<rect x="500" y="200" width="200" height="110" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600.0" y="250.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">4 Cost</text>
+<text x="600.0" y="270.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">servers, people</text>
+<rect x="260" y="200" width="200" height="110" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360.0" y="250.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">5 Decide</text>
+<text x="360.0" y="270.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">trade and revisit</text>
+<rect x="20" y="200" width="200" height="110" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120.0" y="250.0" font-size="17" text-anchor="middle" font-weight="bold" style="fill:currentColor">6 Test</text>
+<text x="120.0" y="270.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">load test, drills</text>
+<line x1="220" y1="85" x2="258" y2="85" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<line x1="460" y1="85" x2="498" y2="85" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<line x1="600" y1="140" x2="600" y2="198" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<line x1="498" y1="255" x2="462" y2="255" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<line x1="258" y1="255" x2="222" y2="255" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<path d="M120 200 L120 160 L120 142" style="fill:none;stroke:var(--fg);stroke-width:2"/>
+<path d="M120 200 C 120 170, 120 150, 120 142" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="355" font-size="14" text-anchor="middle" style="fill:var(--muted)">A revisit trigger sends the decision back to step 1 when a number changes.</text>
+</svg>

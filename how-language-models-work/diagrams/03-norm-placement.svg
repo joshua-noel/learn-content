@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Where the normalization sits</title>
+<desc id="d">Two small flow charts. Original post-norm: input x goes through the sub-layer, is added to x, and the sum is normalized. Pre-norm: x is normalized, goes through the sub-layer, and the result is added to the untouched x.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="180" y="30" font-size="17" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Post-norm (original)</text>
+<rect x="100" y="58" width="160" height="40" rx="6" fill="var(--c3)" fill-opacity="0.25" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="180" y="84" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">x</text>
+<rect x="100" y="128" width="160" height="40" rx="6" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="180" y="154" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">sub-layer</text>
+<circle cx="180" cy="214" r="15" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="180" y="220" font-size="20" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">+</text>
+<rect x="100" y="246" width="160" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+<text x="180" y="272" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">norm</text>
+<line x1="180" y1="98" x2="180" y2="126" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="180" y1="168" x2="180" y2="197" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="180" y1="229" x2="180" y2="244" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 260,78 L 295,78 L 295,214 L 197,214" stroke="var(--c3)" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<text x="180" y="312" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--muted)">norm(x + sub-layer(x))</text>
+<text x="540" y="30" font-size="17" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Pre-norm (common now)</text>
+<rect x="460" y="58" width="160" height="40" rx="6" fill="var(--c3)" fill-opacity="0.25" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="540" y="84" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">x</text>
+<rect x="460" y="118" width="160" height="34" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+<text x="540" y="141" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">norm</text>
+<rect x="460" y="172" width="160" height="40" rx="6" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="540" y="198" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">sub-layer</text>
+<circle cx="540" cy="254" r="15" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="540" y="260" font-size="20" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">+</text>
+<line x1="540" y1="98" x2="540" y2="116" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="540" y1="152" x2="540" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="540" y1="212" x2="540" y2="237" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 620,78 L 655,78 L 655,254 L 557,254" stroke="var(--c3)" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<text x="540" y="312" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="var(--muted)">x + sub-layer(norm(x))</text>
+<text x="360" y="160" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">vs</text>
+</svg>

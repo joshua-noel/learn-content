@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img">
+<title>Time to first token at 14 requests per second, with bucket-based p99 estimates</title>
+<desc>A histogram of time to first token in 50 millisecond bins from a simulation. Most requests are under 250 milliseconds with a long right tail. The mean is 224 ms, the median 179 ms, and the exact 99th percentile 781 ms. Estimates of the 99th percentile from bucket counts are 793 ms with fine buckets, 924 ms with typical buckets, and 4,314 ms with two coarse buckets.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="94.15789473684211" y="50.0" width="31.157894736842103" height="200.0" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="127.3157894736842" y="110.40609137055836" width="31.157894736842103" height="139.59390862944164" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="160.4736842105263" y="124.11167512690355" width="31.157894736842103" height="125.88832487309645" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="193.6315789473684" y="155.07614213197968" width="31.157894736842103" height="94.9238578680203" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="226.78947368421052" y="175.88832487309645" width="31.157894736842103" height="74.11167512690355" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="259.9473684210526" y="192.13197969543148" width="31.157894736842103" height="57.868020304568525" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="293.1052631578947" y="209.89847715736042" width="31.157894736842103" height="40.10152284263959" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="326.2631578947368" y="219.5431472081218" width="31.157894736842103" height="30.456852791878177" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="359.4210526315789" y="232.23350253807106" width="31.157894736842103" height="17.766497461928935" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="392.57894736842104" y="237.30964467005077" width="31.157894736842103" height="12.690355329949238" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="425.7368421052632" y="234.7715736040609" width="31.157894736842103" height="15.228426395939088" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="458.89473684210526" y="242.89340101522842" width="31.157894736842103" height="7.1065989847715745" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="492.0526315789474" y="244.41624365482232" width="31.157894736842103" height="5.583756345177665" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="525.2105263157894" y="246.44670050761422" width="31.157894736842103" height="3.5532994923857872" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="558.3684210526316" y="245.93908629441626" width="31.157894736842103" height="4.060913705583756" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="591.5263157894736" y="246.44670050761422" width="31.157894736842103" height="3.5532994923857872" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="624.6842105263158" y="247.46192893401016" width="31.157894736842103" height="2.5380710659898478" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="657.8421052631578" y="249.49238578680203" width="31.157894736842103" height="0.5076142131979695" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="61.0" y="250.0" width="31.157894736842103" height="0.0" rx="0" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<line x1="60" y1="250" x2="690" y2="250" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="60.0" y1="250" x2="60.0" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="60.0" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<line x1="192.6315789473684" y1="250" x2="192.6315789473684" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="192.6315789473684" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">200</text>
+<line x1="325.2631578947368" y1="250" x2="325.2631578947368" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="325.2631578947368" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">400</text>
+<line x1="457.89473684210526" y1="250" x2="457.89473684210526" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="457.89473684210526" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">600</text>
+<line x1="590.5263157894736" y1="250" x2="590.5263157894736" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="590.5263157894736" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">800</text>
+<text x="375.0" y="296" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">Time to first token (ms)</text>
+<line x1="178.70526315789473" y1="32" x2="178.70526315789473" y2="250" style="stroke:var(--fg);stroke-width:2;"/>
+<text x="183.70526315789473" y="42" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">median 179</text>
+<line x1="208.54736842105262" y1="54" x2="208.54736842105262" y2="250" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:5 4;"/>
+<text x="213.54736842105262" y="64" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">mean 224</text>
+<line x1="577.9263157894737" y1="32" x2="577.9263157894737" y2="250" style="stroke:var(--accent);stroke-width:2;"/>
+<text x="582.9263157894737" y="42" text-anchor="start" style="font-size:13px;fill:var(--accent);font-family:sans-serif;font-weight:bold;">exact p99 781</text>
+<text x="569.9263157894737" y="86" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">p99 from fine buckets: 793</text>
+<text x="569.9263157894737" y="104" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">from typical buckets: 924</text>
+<text x="569.9263157894737" y="122" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">from two buckets: 4,314 (off chart)</text>
+</svg>

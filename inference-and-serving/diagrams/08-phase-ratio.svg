@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Prefill replicas per decode replica for four traffic shapes</title>
+  <desc>Horizontal bars on a logarithmic scale around a one-to-one line. Chat needs about 1.9 prefill replicas per decode replica, summarization 2.2, long documents with short answers 4.8, and long reasoning outputs 0.04, which is 25 decode replicas per prefill replica. Prefill-heavy shapes extend to the right, decode-heavy to the left.</desc>
+  <text x="14.0" y="24.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Replicas needed to keep both pools equally busy (TP4 replicas, model of this lecture)</text>
+  <line x1="401.4" y1="40.0" x2="401.4" y2="262.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <line x1="182.8" y1="262.0" x2="182.8" y2="268.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <text x="182.8" y="286.0" text-anchor="middle" font-size="13" fill="currentColor">10 decode : 1 prefill</text>
+  <line x1="401.4" y1="262.0" x2="401.4" y2="268.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <text x="401.4" y="286.0" text-anchor="middle" font-size="13" fill="currentColor">1 : 1</text>
+  <line x1="620.0" y1="262.0" x2="620.0" y2="268.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <text x="620.0" y="286.0" text-anchor="middle" font-size="13" fill="currentColor">10 prefill : 1 decode</text>
+  <text x="14.0" y="62.0" text-anchor="start" font-size="13" fill="var(--muted)">chat, 1,000 in and 200 out</text>
+  <rect x="401.4" y="70.0" width="59.2" height="22.0" rx="2" fill="var(--c1)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="468.6" y="87.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">1.9 : 1</text>
+  <text x="14.0" y="115.0" text-anchor="start" font-size="13" fill="var(--muted)">summarize, 4,000 in and 500 out</text>
+  <rect x="401.4" y="123.0" width="73.6" height="22.0" rx="2" fill="var(--c1)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="483.0" y="140.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">2.2 : 1</text>
+  <text x="14.0" y="168.0" text-anchor="start" font-size="13" fill="var(--muted)">long documents, 8,000 in and 300 out</text>
+  <rect x="401.4" y="176.0" width="149.1" height="22.0" rx="2" fill="var(--c1)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="558.5" y="193.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">4.8 : 1</text>
+  <text x="14.0" y="221.0" text-anchor="start" font-size="13" fill="var(--muted)">long reasoning, 500 in and 4,000 out</text>
+  <rect x="97.0" y="229.0" width="304.4" height="22.0" rx="2" fill="var(--c2)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="89.0" y="246.0" text-anchor="end" font-size="14" font-weight="600" fill="currentColor">1 : 25</text>
+</svg>

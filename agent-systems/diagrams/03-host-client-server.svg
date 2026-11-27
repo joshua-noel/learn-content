@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">Host, clients and servers in MCP</title>
+<desc id="d">A host application contains a model, host logic and three clients. Each client connects to exactly one server. Two servers run on the same machine and use stdio. One server is on the internet and uses HTTP. Servers do not see each other or the whole conversation.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="10" y="10" width="372" height="332" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="20" y="27" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="20">Host application</tspan></text>
+<rect x="30" y="50" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="95.0" y="73.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">Model</tspan></text>
+<text x="95.0" y="93.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">reads, writes text</tspan></text>
+<rect x="30" y="150" width="130" height="110" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="95.0" y="200.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">Host</tspan></text>
+<text x="95.0" y="220.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">consent</tspan><tspan x="95.0" dy="16.25">routing</tspan><tspan x="95.0" dy="16.25">context</tspan></text>
+<polyline points="95,106 95,150" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<rect x="232" y="44" width="130" height="60" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="297.0" y="69.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="297.0">Client A</tspan></text>
+<text x="297.0" y="89.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="297.0">1 server</tspan></text>
+<polyline points="160,205 196,205 196,74 232,74" fill="none" stroke="var(--accent)" stroke-width="2" marker-end="url(#ah-accent)"/>
+<rect x="232" y="132" width="130" height="60" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="297.0" y="157.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="297.0">Client B</tspan></text>
+<text x="297.0" y="177.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="297.0">1 server</tspan></text>
+<polyline points="160,205 196,205 196,162 232,162" fill="none" stroke="var(--accent)" stroke-width="2" marker-end="url(#ah-accent)"/>
+<rect x="232" y="220" width="130" height="60" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="297.0" y="245.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="297.0">Client C</tspan></text>
+<text x="297.0" y="265.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="297.0">1 server</tspan></text>
+<polyline points="160,205 196,205 196,250 232,250" fill="none" stroke="var(--accent)" stroke-width="2" marker-end="url(#ah-accent)"/>
+<rect x="450" y="10" width="260" height="200" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="460" y="27" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="460">your machine</tspan></text>
+<rect x="450" y="218" width="260" height="124" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="460" y="235" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="460">internet</tspan></text>
+<rect x="470" y="40" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="580.0" y="65.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="580.0">Files and Git</tspan></text>
+<text x="580.0" y="85.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="580.0">tools, resources</tspan></text>
+<rect x="470" y="120" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="580.0" y="145.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="580.0">Database</tspan></text>
+<text x="580.0" y="165.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="580.0">tools, resources</tspan></text>
+<rect x="470" y="248" width="220" height="70" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="580.0" y="278.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="580.0">Web API</tspan></text>
+<text x="580.0" y="298.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="580.0">tools, prompts</tspan></text>
+<polyline points="362,74 470,70" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="416" y="56" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="416">stdio</tspan></text>
+<polyline points="362,162 470,150" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="416" y="146" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="416">stdio</tspan></text>
+<polyline points="362,250 470,283" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="416" y="258" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="416">HTTP</tspan></text>
+</svg>

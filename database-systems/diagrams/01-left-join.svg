@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">A left join keeps a customer who has no orders</title>
+<desc id="d">Customers and orders go into a left join on customer_id. The result has five rows: Ada twice, Bo, Cy, and Di with empty order columns. An inner join would drop the Di row.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="20" y="20" width="170" height="146" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="32" y="43" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">customers</text>
+<line x1="28" y1="53" x2="182" y2="53" style="stroke:var(--border);stroke-width:1"/>
+<text x="32" y="73" font-size="13" text-anchor="start" style="fill:var(--fg)">1  Ada</text>
+<text x="32" y="99" font-size="13" text-anchor="start" style="fill:var(--fg)">2  Bo</text>
+<text x="32" y="125" font-size="13" text-anchor="start" style="fill:var(--fg)">3  Cy</text>
+<text x="32" y="151" font-size="13" text-anchor="start" style="fill:var(--fg)">4  Di</text>
+<rect x="20" y="210" width="170" height="146" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="32" y="233" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">orders</text>
+<line x1="28" y1="243" x2="182" y2="243" style="stroke:var(--border);stroke-width:1"/>
+<text x="32" y="263" font-size="13" text-anchor="start" style="fill:var(--fg)">100  customer 1</text>
+<text x="32" y="289" font-size="13" text-anchor="start" style="fill:var(--fg)">101  customer 1</text>
+<text x="32" y="315" font-size="13" text-anchor="start" style="fill:var(--fg)">102  customer 2</text>
+<text x="32" y="341" font-size="13" text-anchor="start" style="fill:var(--fg)">103  customer 3</text>
+<rect x="235" y="150" width="150" height="110" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="310" y="192.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">LEFT JOIN</text>
+<text x="310" y="210.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">ON o.customer_id</text>
+<text x="310" y="228.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">= c.customer_id</text>
+<line x1="192" y1="110" x2="233" y2="190" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="192" y1="300" x2="233" y2="225" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="387" y1="205" x2="428" y2="205" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="430" y="40" width="270" height="194" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="442" y="63" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">result: 5 rows</text>
+<text x="580" y="63" font-size="13" text-anchor="start" style="fill:var(--muted)">order_id</text>
+<line x1="438" y1="73" x2="692" y2="73" style="stroke:var(--border);stroke-width:1"/>
+<text x="444" y="95" font-size="14" text-anchor="start" style="fill:var(--fg)">Ada</text>
+<text x="580" y="95" font-size="14" text-anchor="start" style="fill:var(--fg)">100</text>
+<text x="444" y="125" font-size="14" text-anchor="start" style="fill:var(--fg)">Ada</text>
+<text x="580" y="125" font-size="14" text-anchor="start" style="fill:var(--fg)">101</text>
+<text x="444" y="155" font-size="14" text-anchor="start" style="fill:var(--fg)">Bo</text>
+<text x="580" y="155" font-size="14" text-anchor="start" style="fill:var(--fg)">102</text>
+<text x="444" y="185" font-size="14" text-anchor="start" style="fill:var(--fg)">Cy</text>
+<text x="580" y="185" font-size="14" text-anchor="start" style="fill:var(--fg)">103</text>
+<rect x="436" y="196" width="258" height="26" rx="6" style="fill:none;stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="444" y="215" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Di</text>
+<text x="580" y="215" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">NULL</text>
+<text x="565" y="260" font-size="13" text-anchor="middle" style="fill:var(--muted)">Di has no order: NULL columns.</text>
+<text x="565" y="280" font-size="13" text-anchor="middle" style="fill:var(--muted)">An inner join drops this row.</text>
+</svg>

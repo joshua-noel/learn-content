@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Bytes per token as the vocabulary grows</title>
+<desc id="d">Line chart from a BPE tokenizer trained on 516 thousand characters of English technical text (the topic texts that ship with Python 3.12). Bytes per token on held-out text rise from 1.0 at 256 symbols to 2.49 at 506 symbols, 3.51 at 1256, 4.02 at 2256 and 4.44 at 4256. Each doubling adds less than the one before.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="80" y1="310" x2="690" y2="310" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="80" y1="40" x2="80" y2="310" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="80" y1="310" x2="80" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">256</text>
+<line x1="222.267" y1="310" x2="222.267" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="222.267" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">512</text>
+<line x1="364.534" y1="310" x2="364.534" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="364.534" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1,024</text>
+<line x1="506.801" y1="310" x2="506.801" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="506.801" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">2,048</text>
+<line x1="649.068" y1="310" x2="649.068" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="649.068" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">4,096</text>
+<line x1="74" y1="310" x2="80" y2="310" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="315" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1</text>
+<line x1="74" y1="242.5" x2="80" y2="242.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="247.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2</text>
+<line x1="74" y1="175" x2="80" y2="175" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="180" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">3</text>
+<line x1="74" y1="107.5" x2="80" y2="107.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="112.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">4</text>
+<line x1="74" y1="40" x2="80" y2="40" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="45" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">5</text>
+<text x="690" y="360" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">vocabulary size (256 bytes plus merges, log scale)</text>
+<text x="10" y="26" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Bytes per token on held-out text</text>
+<path d="M80.0,310.0 L116.6,261.5 L147.7,244.1 L219.8,209.4 L302.3,176.3 L406.4,140.3 L526.7,105.9 L656.9,77.5" stroke="var(--c3)" stroke-width="2.5" fill="none"/>
+<circle cx="80" cy="310" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="116.618" cy="261.491" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="147.681" cy="244.133" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="219.848" cy="209.368" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="302.256" cy="176.322" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="406.449" cy="140.301" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="526.655" cy="105.885" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="656.933" cy="77.5184" r="6" fill="var(--c3)" fill-opacity="0.7" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="116.618" y="247.491" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">1.72</text>
+<text x="147.681" y="230.133" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">1.98</text>
+<text x="219.848" y="195.368" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.49</text>
+<text x="302.256" y="162.322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.98</text>
+<text x="406.449" y="126.301" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">3.51</text>
+<text x="526.655" y="91.8852" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">4.02</text>
+<text x="656.933" y="63.5184" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">4.44</text>
+<text x="90" y="298" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1.00</text>
+</svg>

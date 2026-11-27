@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Row versions after two updates</title>
+<desc id="d">Three versions of the same seat row. Version 1 at ctid (0,1) with no holder_id. Version 2, created by the first update, at ctid (0,2) with holder_id 1. Version 3, created by the second update, at ctid (0,3) with holder_id 2. A reader whose snapshot predates the first update sees version 1.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<rect x="30" y="60" width="170" height="100" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115.0" y="105.0" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">holder_id = NULL</text>
+<text x="115.0" y="125.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">new xmin, ctid (0,1)</text>
+<line x1="200" y1="110" x2="258" y2="110" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="229" y="100" font-size="13" text-anchor="middle" style="fill:var(--muted)">update</text>
+<rect x="260" y="60" width="170" height="100" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="345.0" y="105.0" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">holder_id = 1</text>
+<text x="345.0" y="125.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">new xmin, ctid (0,2)</text>
+<line x1="430" y1="110" x2="488" y2="110" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="459" y="100" font-size="13" text-anchor="middle" style="fill:var(--muted)">update</text>
+<rect x="490" y="60" width="170" height="100" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="575.0" y="105.0" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">holder_id = 2</text>
+<text x="575.0" y="125.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">new xmin, ctid (0,3)</text>
+<text x="115" y="190" font-size="13" text-anchor="middle" style="fill:var(--muted)">old, dead after update 1</text>
+<text x="345" y="190" font-size="13" text-anchor="middle" style="fill:var(--muted)">old, dead after update 2</text>
+<text x="575" y="190" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--muted)">current</text>
+<rect x="10" y="215" width="210" height="50" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="115" y="245" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Snapshot before update 1</text>
+<rect x="470" y="215" width="210" height="50" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="575" y="245" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">New snapshots</text>
+<path d="M115 215 L115 200" style="fill:none;stroke:var(--c1);stroke-width:2" marker-end="url(#ah)"/>
+<path d="M575 215 L575 200" style="fill:none;stroke:var(--c1);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="305" font-size="14" text-anchor="middle" style="fill:var(--muted)">VACUUM later reclaims versions no snapshot can still see.</text>
+</svg>

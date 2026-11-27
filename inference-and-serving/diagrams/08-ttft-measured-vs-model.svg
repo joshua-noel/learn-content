@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" font-family="system-ui, sans-serif">
+  <title>Time to first token for a 512-token prompt, 70B model</title>
+  <desc>Four horizontal bars. Measured by Databricks on A100-40GB GPUs: 154 ms on 4 GPUs and 114 ms on 8 GPUs. Halving the 4-GPU time would give 77 ms on 8 GPUs. The lecture's model, which adds communication to a fitted arithmetic efficiency, gives 82 ms. Communication alone does not explain the measured 114 ms.</desc>
+  <text x="14.0" y="26.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Time to first token, 512-token prompt, Llama 2 70B (A100-40GB)</text>
+  <text x="14.0" y="75.0" text-anchor="start" font-size="14" fill="currentColor">4 GPUs, measured</text>
+  <rect x="250.0" y="54.0" width="354.2" height="30.0" rx="2" fill="var(--c1)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="614.2" y="75.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">154 ms</text>
+  <text x="14.0" y="125.0" text-anchor="start" font-size="14" fill="currentColor">8 GPUs, if the time halved</text>
+  <rect x="250.0" y="104.0" width="177.1" height="30.0" rx="2" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="437.1" y="125.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">77 ms</text>
+  <text x="14.0" y="175.0" text-anchor="start" font-size="14" fill="currentColor">8 GPUs, this lecture's model</text>
+  <rect x="250.0" y="154.0" width="188.9" height="30.0" rx="2" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="448.9" y="175.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">82 ms</text>
+  <text x="14.0" y="225.0" text-anchor="start" font-size="14" fill="currentColor">8 GPUs, measured</text>
+  <rect x="250.0" y="204.0" width="262.2" height="30.0" rx="2" fill="var(--c1)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="522.2" y="225.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">114 ms</text>
+  <text x="14.0" y="256.0" text-anchor="start" font-size="13" fill="var(--muted)">Model: one arithmetic efficiency fitted to the 4-GPU point, plus the all-reduces of block 3.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 294" font-family="system-ui, sans-serif">
+  <title>Retention of each class of Parcel's logs, in days</title>
+  <desc>Horizontal bars on a scale of days. Security events are kept 90 days online and 275 more in cold storage. The access log is kept 30 days online. Two vertical marks show the median days to detect an intrusion in a vendor report: 11 days overall and 26 days when an outside party notified the victim. The debug log is off in production and has no bar.</desc>
+  <line x1="214.466" y1="30" x2="214.466" y2="176" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="234.192" y1="30" x2="234.192" y2="176" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="208.466" y="22" text-anchor="end" font-size="13" fill="var(--muted)">median, all cases: 11 days</text>
+  <text x="240.192" y="22" text-anchor="start" font-size="13" fill="var(--muted)">median, outside party told: 26 days</text>
+  <text x="12" y="66" text-anchor="start" font-size="14" fill="currentColor">security events</text>
+  <rect x="200" y="50" width="118.356" height="26" rx="3" fill="var(--c3)"/>
+  <rect x="318.356" y="50" width="361.644" height="26" rx="3" fill="none" stroke="var(--c3)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="265.753" y="100" text-anchor="start" font-size="13" fill="var(--muted)">90 days online + 275 cold</text>
+  <text x="12" y="136" text-anchor="start" font-size="14" fill="currentColor">access log</text>
+  <rect x="200" y="120" width="39.4521" height="26" rx="3" fill="var(--c3)"/>
+  <text x="265.753" y="170" text-anchor="start" font-size="13" fill="var(--muted)">30 days online</text>
+  <text x="12" y="204" text-anchor="start" font-size="13" fill="var(--muted)">bars: filled = online, dashed = cold storage</text>
+  <text x="12" y="224" text-anchor="start" font-size="13" fill="var(--muted)">dotted lines: M-Trends 2025 medians (Mandiant's 2024 cases)</text>
+  <text x="12" y="244" text-anchor="start" font-size="13" fill="var(--muted)">debug log: off in production, no bar</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">One client write seen from three replicas, and three reads that disagree</title>
+<desc id="d">Three replica timelines after a client's write of version k at time 0. The leader has the write at once. The first follower applies it later and the second follower later still. The client reads three times. At 50 milliseconds it reads the first follower, which does not have its own write yet, so read-your-writes is broken. At 100 milliseconds it reads the leader and sees the write. At 140 milliseconds it reads the second follower, which still lacks the write, so the client's reads went backwards and monotonic reads is broken.</desc>
+<defs></defs>
+<text x="20" y="62" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Leader</text>
+<rect x="150" y="46" width="520" height="24" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="158" y="63" font-size="13" text-anchor="start" style="fill:var(--fg)">has the write</text>
+<text x="20" y="124" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Follower 1</text>
+<rect x="150" y="108" width="163.952" height="24" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="313.952" y="108" width="356.048" height="24" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="321.952" y="125" font-size="13" text-anchor="start" style="fill:var(--fg)">has the write</text>
+<text x="158" y="125" font-size="13" text-anchor="start" style="fill:var(--muted)">without it</text>
+<text x="20" y="186" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Follower 2</text>
+<rect x="150" y="170" width="368.17" height="24" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="518.17" y="170" width="151.83" height="24" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="526.17" y="187" font-size="13" text-anchor="start" style="fill:var(--fg)">has the write</text>
+<text x="158" y="187" font-size="13" text-anchor="start" style="fill:var(--muted)">without it</text>
+<line x1="150" y1="28" x2="150" y2="226" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="150" y="20" font-size="13" text-anchor="start" style="fill:var(--fg)">client writes</text>
+<circle cx="250" cy="120" r="11" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="250" y="155" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r1</text>
+<circle cx="350" cy="58" r="11" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="350" y="93" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r2</text>
+<circle cx="430" cy="182" r="11" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="430" y="217" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r3</text>
+<text x="250" y="214" font-size="13" text-anchor="middle" style="fill:var(--fg)"></text>
+<text x="20" y="248" font-size="13" text-anchor="start" style="fill:var(--fg)">r1 at 50 ms, Follower 1: misses the client's own write. Read-your-writes is broken.</text>
+<text x="20" y="270" font-size="13" text-anchor="start" style="fill:var(--fg)">r2 at 100 ms, Leader: sees the write.</text>
+<text x="20" y="292" font-size="13" text-anchor="start" style="fill:var(--fg)">r3 at 140 ms, Follower 2: misses it again. Reads went backwards: monotonic reads is broken.</text>
+<text x="20" y="318" font-size="13" text-anchor="start" style="fill:var(--muted)">One run of my replica model (seed 5): this write reached Follower 1</text>
+<text x="20" y="336" font-size="13" text-anchor="start" style="fill:var(--muted)">after 82 ms and Follower 2 after 184 ms.</text>
+</svg>

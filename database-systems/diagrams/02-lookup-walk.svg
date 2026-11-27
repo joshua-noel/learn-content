@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t d">
+<title id="t">A lookup walks one page per level, then reads the row</title>
+<desc id="d">A B-tree index on one million ids. The search for id 777,777 reads the root page, one internal page and one leaf page, then one page of the table. Four pages in all, out of 10,310 table pages and 2,745 index pages.</desc>
+<defs><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--accent)"/></marker></defs>
+<text x="20" y="24" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Search for id = 777,777 in a 1,000,000-row table</text>
+<rect x="260" y="44" width="200" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="72.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">root page</text>
+<text x="360" y="90.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">1 page, about 10 downlinks</text>
+<rect x="30" y="158" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="115" y="186.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">internal page</text>
+<text x="115" y="204.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 10</text>
+<rect x="275" y="158" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="186.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">internal page</text>
+<text x="360" y="204.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 10</text>
+<rect x="520" y="158" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="605" y="186.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">internal page</text>
+<text x="605" y="204.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 10</text>
+<rect x="30" y="272" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="115" y="300.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">leaf page</text>
+<text x="115" y="318.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 2,733</text>
+<rect x="275" y="272" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="300.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">leaf page</text>
+<text x="360" y="318.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 2,733</text>
+<rect x="520" y="272" width="170" height="64" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="605" y="300.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">leaf page</text>
+<text x="605" y="318.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of about 2,733</text>
+<rect x="235" y="386" width="250" height="64" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="414.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">table page</text>
+<text x="360" y="432.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one of 10,310; holds the row</text>
+<line x1="360" y1="108" x2="360" y2="158" style="stroke:var(--accent);stroke-width:3" marker-end="url(#ah-accent)"/>
+<line x1="360" y1="222" x2="360" y2="272" style="stroke:var(--accent);stroke-width:3" marker-end="url(#ah-accent)"/>
+<line x1="360" y1="336" x2="360" y2="386" style="stroke:var(--accent);stroke-width:3" marker-end="url(#ah-accent)"/>
+<line x1="330" y1="108" x2="115" y2="158" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="115" y1="222" x2="115" y2="272" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="330" y1="108" x2="605" y2="158" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="605" y1="222" x2="605" y2="272" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<circle cx="250" cy="76" r="12" style="fill:var(--surface);stroke:var(--accent);stroke-width:2"/>
+<text x="250" y="81" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<circle cx="250" cy="190" r="12" style="fill:var(--surface);stroke:var(--accent);stroke-width:2"/>
+<text x="250" y="195" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<circle cx="250" cy="304" r="12" style="fill:var(--surface);stroke:var(--accent);stroke-width:2"/>
+<text x="250" y="309" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<circle cx="235" cy="418" r="12" style="fill:var(--surface);stroke:var(--accent);stroke-width:2"/>
+<text x="235" y="423" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="360" y="474" font-size="13" text-anchor="middle" style="fill:var(--muted)">Dashed pages are not read. The index has 2,745 pages; the lookup read 4 pages.</text>
+<text x="360" y="492" font-size="13" text-anchor="middle" style="fill:var(--muted)">Circled numbers: the order of reads. Measured on PostgreSQL 16.2.</text>
+</svg>

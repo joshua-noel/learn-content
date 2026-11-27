@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" font-family="system-ui, sans-serif">
+  <title>Pasted into the query versus bound as a value</title>
+  <desc>Two panels. In the first, the fixed start of the query, the attacker's text and the fixed end are pasted into one string; the database reads all of it as SQL, and the attacker's text closes the quote and adds a condition, so every file comes back. In the second, the query text with a placeholder and the attacker's text travel separately; the database parses the query first and uses the text only as a value, so nothing matches.</desc>
+  <defs><marker id="m-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">1. Pasted: one string, parsed as one query</text>
+  <rect x="12" y="40" width="190" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="107" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Our text</text>
+  <text x="107" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">... LIKE '%</text>
+  <rect x="210" y="40" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="315" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Attacker's text</text>
+  <text x="315" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">zzz' OR 1=1 --</text>
+  <rect x="428" y="40" width="100" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="478" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Our text</text>
+  <text x="478" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">%'</text>
+  <line x1="528" y1="68" x2="566" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="566" y="40" width="142" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="637" y="64.45" text-anchor="middle" font-size="14" fill="currentColor">Database</text>
+  <text x="637" y="81.65" text-anchor="middle" font-size="13" fill="var(--muted)">reads all as SQL</text>
+  <line x1="637" y1="96" x2="637" y2="128" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="566" y="128" width="142" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="637" y="154.9" text-anchor="middle" font-size="14" fill="currentColor">201 rows</text>
+  <text x="12" y="128" text-anchor="start" font-size="13" fill="var(--muted)">The quote in the attacker's text ends our string,</text>
+  <text x="12" y="148" text-anchor="start" font-size="13" fill="var(--muted)">and the rest becomes a condition that is always true.</text>
+  <line x1="12" y1="196" x2="708" y2="196" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="222" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2. Bound: the query and the value travel separately</text>
+  <rect x="12" y="240" width="250" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="137" y="264.45" text-anchor="middle" font-size="14" fill="currentColor">Query, fixed</text>
+  <text x="137" y="281.65" text-anchor="middle" font-size="13" fill="var(--muted)">... LIKE ?</text>
+  <rect x="12" y="304" width="250" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="137" y="328.45" text-anchor="middle" font-size="14" fill="currentColor">Value, as data</text>
+  <text x="137" y="345.65" text-anchor="middle" font-size="13" fill="var(--muted)">zzz' OR 1=1 --</text>
+  <line x1="262" y1="268" x2="566" y2="268" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="262" y1="332" x2="566" y2="332" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="566" y="240" width="142" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="637" y="264.45" text-anchor="middle" font-size="14" fill="currentColor">Database</text>
+  <text x="637" y="281.65" text-anchor="middle" font-size="13" fill="var(--muted)">parses the query</text>
+  <rect x="566" y="304" width="142" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="637" y="328.45" text-anchor="middle" font-size="14" fill="currentColor">Same database</text>
+  <text x="637" y="345.65" text-anchor="middle" font-size="13" fill="var(--muted)">value is text only</text>
+  <text x="280" y="262" text-anchor="start" font-size="13" fill="var(--muted)">parsed first</text>
+  <text x="280" y="326" text-anchor="start" font-size="13" fill="var(--muted)">used as a value</text>
+  <line x1="637" y1="360" x2="637" y2="380" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <rect x="566" y="380" width="142" height="40" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="637" y="404.9" text-anchor="middle" font-size="14" fill="currentColor">0 rows</text>
+</svg>

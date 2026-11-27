@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(18.56 151.6) scale(0.97538)" stroke-width="3.2807600000000003">
+    <path d="M0 0L0 130L120 130" fill="none" stroke="#db989b"/>
+    <path d="M14 14C30 100 56 118 112 120" fill="none" stroke="#f7edeb"/>
+    <circle cx="14" cy="14" r="6" fill="#c14c53" stroke="#f7edeb"/>
+    <circle cx="24.96" cy="57.86" r="6" fill="#c14c53" stroke="#f7edeb"/>
+    <circle cx="40.93" cy="90.23" r="6" fill="#c14c53" stroke="#f7edeb"/>
+    <circle cx="66.8" cy="111.46" r="6" fill="#c14c53" stroke="#f7edeb"/>
+    <circle cx="112" cy="120" r="6" fill="#f6b8c6" stroke="#f6b8c6"/>
+    <rect x="152" y="0" width="56" height="56" rx="8" fill="#c14c53" stroke="#db989b" stroke-dasharray="6.15 4.1"/>
+    <line x1="180" y1="70" x2="180" y2="82" fill="none" stroke="#f6b8c6"/>
+    <line x1="174" y1="76" x2="186" y2="76" fill="none" stroke="#f6b8c6"/>
+    <rect x="152" y="96" width="14" height="34" rx="4" fill="#f6b8c6" stroke="#f6b8c6"/>
+    <rect x="174" y="96" width="34" height="14" rx="4" fill="#f6b8c6" stroke="#f6b8c6"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Who decides when each MCP feature is used</title>
+<desc id="d">Three columns. Tools are model-controlled and perform actions. Resources are application-driven and supply data by URI. Prompts are user-controlled templates, such as slash commands.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="14" y="20" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="124.0" y="45.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="124.0">Tools</tspan></text>
+<text x="124.0" y="65.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="124.0">act</tspan></text>
+<text x="124" y="116" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="124">example</tspan></text>
+<text x="124" y="136" font-size="13" text-anchor="middle" fill="currentColor"><tspan x="124">get_weather(location)</tspan></text>
+<text x="124" y="176" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="124">decides when to use it</tspan></text>
+<rect x="14" y="188" width="220" height="52" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="124.0" y="219.25" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="124.0">the model</tspan></text>
+<rect x="254" y="20" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="364.0" y="45.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="364.0">Resources</tspan></text>
+<text x="364.0" y="65.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="364.0">read</tspan></text>
+<text x="364" y="116" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="364">example</tspan></text>
+<text x="364" y="136" font-size="13" text-anchor="middle" fill="currentColor"><tspan x="364">file:///project/src/main.rs</tspan></text>
+<text x="364" y="176" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="364">decides when to use it</tspan></text>
+<rect x="254" y="188" width="220" height="52" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="364.0" y="219.25" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="364.0">the application</tspan></text>
+<rect x="494" y="20" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+<text x="604.0" y="45.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="604.0">Prompts</tspan></text>
+<text x="604.0" y="65.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="604.0">template</tspan></text>
+<text x="604" y="116" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="604">example</tspan></text>
+<text x="604" y="136" font-size="13" text-anchor="middle" fill="currentColor"><tspan x="604">/code_review</tspan></text>
+<text x="604" y="176" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="604">decides when to use it</tspan></text>
+<rect x="494" y="188" width="220" height="52" rx="8" fill="var(--surface)" stroke="var(--muted)" stroke-width="2"/>
+<text x="604.0" y="219.25" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="604.0">the user</tspan></text>
+<text x="360" y="276" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">The server offers all three. The host decides how each one is shown and approved.</tspan></text>
+</svg>

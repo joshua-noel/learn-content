@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" font-family="sans-serif">
+<title>Pass at k for a base model and a sharpened model</title>
+<desc>Toy example with ten prompts. The base model solves five easy prompts with probability 0.6 and five hard ones with probability 0.02. The sharpened model solves the easy ones with probability 0.95 and the hard ones never. At k equal to 1 the sharpened model is better, 0.475 against 0.31. At k equal to 64 the base model is better, 0.86 against 0.50.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="260" x2="690" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<line x1="70" y1="20" x2="70" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<line x1="70" y1="260" x2="70" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="70" y="282" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<line x1="70" y1="20" x2="70" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="173.333" y1="260" x2="173.333" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="173.333" y="282" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<line x1="173.333" y1="20" x2="173.333" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="276.667" y1="260" x2="276.667" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="276.667" y="282" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<line x1="276.667" y1="20" x2="276.667" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="380" y1="260" x2="380" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="380" y="282" font-size="14" text-anchor="middle" fill="currentColor">8</text>
+<line x1="380" y1="20" x2="380" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="483.333" y1="260" x2="483.333" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="483.333" y="282" font-size="14" text-anchor="middle" fill="currentColor">16</text>
+<line x1="483.333" y1="20" x2="483.333" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="586.667" y1="260" x2="586.667" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="586.667" y="282" font-size="14" text-anchor="middle" fill="currentColor">32</text>
+<line x1="586.667" y1="20" x2="586.667" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="690" y1="260" x2="690" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="690" y="282" font-size="14" text-anchor="middle" fill="currentColor">64</text>
+<line x1="690" y1="20" x2="690" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="260" x2="70" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="265" font-size="14" text-anchor="end" fill="currentColor">0</text>
+<line x1="70" y1="260" x2="690" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="140" x2="70" y2="140" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="145" font-size="14" text-anchor="end" fill="currentColor">0.5</text>
+<line x1="70" y1="140" x2="690" y2="140" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="20" x2="70" y2="20" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="25" font-size="14" text-anchor="end" fill="currentColor">1</text>
+<line x1="70" y1="20" x2="690" y2="20" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="380" y="306" font-size="15" text-anchor="middle" fill="currentColor">k, samples per prompt (log scale)</text>
+<text x="18" y="140" font-size="15" text-anchor="middle" fill="currentColor" transform="rotate(-90 18 140)">pass@k</text>
+<path d="M70.0,185.6 L80.3,182.4 L90.7,179.1 L101.0,175.9 L111.3,172.7 L121.7,169.5 L132.0,166.3 L142.3,163.2 L152.7,160.2 L163.0,157.3 L173.3,154.4 L183.7,151.7 L194.0,149.2 L204.3,146.7 L214.7,144.5 L225.0,142.3 L235.3,140.3 L245.7,138.5 L256.0,136.8 L266.3,135.2 L276.7,133.8 L287.0,132.4 L297.3,131.1 L307.7,130.0 L318.0,128.8 L328.3,127.7 L338.7,126.6 L349.0,125.5 L359.3,124.5 L369.7,123.3 L380.0,122.2 L390.3,121.0 L400.7,119.7 L411.0,118.4 L421.3,117.0 L431.7,115.5 L442.0,113.9 L452.3,112.3 L462.7,110.6 L473.0,108.8 L483.3,106.9 L493.7,104.9 L504.0,102.8 L514.3,100.6 L524.7,98.3 L535.0,96.0 L545.3,93.5 L555.7,91.0 L566.0,88.4 L576.3,85.6 L586.7,82.9 L597.0,80.0 L607.3,77.1 L617.7,74.1 L628.0,71.1 L638.3,68.1 L648.7,65.0 L659.0,62.0 L669.3,58.9 L679.7,55.9 L690.0,52.9" fill="none" stroke="var(--c2)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70.0,146.0 L80.3,144.8 L90.7,143.8 L101.0,143.0 L111.3,142.3 L121.7,141.7 L132.0,141.3 L142.3,140.9 L152.7,140.7 L163.0,140.4 L173.3,140.3 L183.7,140.2 L194.0,140.1 L204.3,140.1 L214.7,140.0 L225.0,140.0 L235.3,140.0 L245.7,140.0 L256.0,140.0 L266.3,140.0 L276.7,140.0 L287.0,140.0 L297.3,140.0 L307.7,140.0 L318.0,140.0 L328.3,140.0 L338.7,140.0 L349.0,140.0 L359.3,140.0 L369.7,140.0 L380.0,140.0 L390.3,140.0 L400.7,140.0 L411.0,140.0 L421.3,140.0 L431.7,140.0 L442.0,140.0 L452.3,140.0 L462.7,140.0 L473.0,140.0 L483.3,140.0 L493.7,140.0 L504.0,140.0 L514.3,140.0 L524.7,140.0 L535.0,140.0 L545.3,140.0 L555.7,140.0 L566.0,140.0 L576.3,140.0 L586.7,140.0 L597.0,140.0 L607.3,140.0 L617.7,140.0 L628.0,140.0 L638.3,140.0 L648.7,140.0 L659.0,140.0 L669.3,140.0 L679.7,140.0 L690.0,140.0" fill="none" stroke="var(--c3)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="586.667" y="24" font-size="15" text-anchor="middle" fill="var(--fg)" font-weight="bold">base</text>
+<text x="586.667" y="132" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">sharpened</text>
+<text x="80" y="205.6" font-size="14" text-anchor="start" fill="currentColor">k=1: 0.31 vs 0.475</text>
+</svg>

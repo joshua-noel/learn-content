@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" role="img" aria-labelledby="t d">
+<title id="t">One slow hold request as a trace</title>
+<desc id="d">A waterfall of five spans for the trace behind the slowest histogram bucket. The gateway span lasts 1227.7 milliseconds. The hold service span lasts 1217.7. The validate span lasts 3.5 milliseconds. The UPDATE seats database span lasts 1211.9 milliseconds and holds almost all of the time.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="14" text-anchor="start" style="fill:var(--muted)">Time since the request started (ms)</text>
+<line x1="230" y1="40" x2="230" y2="265" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="230" y="285" font-size="13" text-anchor="middle" style="fill:var(--muted)">0</text>
+<line x1="336.154" y1="40" x2="336.154" y2="265" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="336.154" y="285" font-size="13" text-anchor="middle" style="fill:var(--muted)">300</text>
+<line x1="442.308" y1="40" x2="442.308" y2="265" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="442.308" y="285" font-size="13" text-anchor="middle" style="fill:var(--muted)">600</text>
+<line x1="548.462" y1="40" x2="548.462" y2="265" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="548.462" y="285" font-size="13" text-anchor="middle" style="fill:var(--muted)">900</text>
+<line x1="654.615" y1="40" x2="654.615" y2="265" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="654.615" y="285" font-size="13" text-anchor="middle" style="fill:var(--muted)">1200</text>
+<text x="20" y="68" font-size="14" text-anchor="start" style="fill:var(--fg)">POST /holds</text>
+<rect x="230.0" y="52" width="434.4" height="26" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="238" y="70" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1227.7 ms</text>
+<text x="34" y="112" font-size="14" text-anchor="start" style="fill:var(--fg)">POST hold-service</text>
+<rect x="231.0" y="96" width="432.9" height="26" rx="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="239.023" y="114" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1223.3 ms</text>
+<text x="48" y="156" font-size="14" text-anchor="start" style="fill:var(--fg)">hold_seat</text>
+<rect x="232.0" y="140" width="430.9" height="26" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="240.014" y="158" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1217.7 ms</text>
+<text x="62" y="200" font-size="14" text-anchor="start" style="fill:var(--fg)">validate</text>
+<rect x="232.4" y="184" width="4.0" height="26" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="244.368" y="202" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3.5 ms</text>
+<text x="62" y="244" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">UPDATE seats</text>
+<rect x="233.7" y="228" width="428.8" height="26" rx="4" style="fill:var(--c3);stroke:var(--accent);stroke-width:3" fill-opacity="0.4"/>
+<text x="241.658" y="246" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1211.9 ms</text>
+<text x="20" y="306" font-size="13" text-anchor="start" style="fill:var(--muted)">Outgoing calls use the request color, our service its own, the database call the data color.</text>
+<text x="20" y="324" font-size="13" text-anchor="start" style="fill:var(--muted)">The accent outline marks where the time went.</text>
+</svg>

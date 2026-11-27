@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="system-ui, sans-serif">
+  <title>Root's power split into 41 capabilities</title>
+  <desc>A grid of 41 small squares, numbered 0 to 40, one for each Linux capability on the author's kernel. Root holds all 41. Three are named: 0 is chown, which changes file owners, 10 is net_bind_service, which binds ports below 1024, and 21 is sys_admin, which covers a very wide range of powers. Only number 10 is drawn in the control color, as it is the single capability Parcel's web server keeps.</desc>
+  <text x="20" y="16" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Capabilities a root process holds (41 on this kernel), numbered</text>
+  <rect x="20" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">0</text>
+  <rect x="68" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">1</text>
+  <rect x="116" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">2</text>
+  <rect x="164" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="184" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">3</text>
+  <rect x="212" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">4</text>
+  <rect x="260" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">5</text>
+  <rect x="308" y="36" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="328" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">6</text>
+  <rect x="20" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">7</text>
+  <rect x="68" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">8</text>
+  <rect x="116" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">9</text>
+  <rect x="164" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="184" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">10</text>
+  <rect x="212" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">11</text>
+  <rect x="260" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">12</text>
+  <rect x="308" y="84" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="328" y="109" text-anchor="middle" font-size="13" fill="var(--muted)">13</text>
+  <rect x="20" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">14</text>
+  <rect x="68" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">15</text>
+  <rect x="116" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">16</text>
+  <rect x="164" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="184" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">17</text>
+  <rect x="212" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">18</text>
+  <rect x="260" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">19</text>
+  <rect x="308" y="132" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="328" y="157" text-anchor="middle" font-size="13" fill="var(--muted)">20</text>
+  <rect x="20" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">21</text>
+  <rect x="68" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">22</text>
+  <rect x="116" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">23</text>
+  <rect x="164" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="184" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">24</text>
+  <rect x="212" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">25</text>
+  <rect x="260" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">26</text>
+  <rect x="308" y="180" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="328" y="205" text-anchor="middle" font-size="13" fill="var(--muted)">27</text>
+  <rect x="20" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">28</text>
+  <rect x="68" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">29</text>
+  <rect x="116" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">30</text>
+  <rect x="164" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="184" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">31</text>
+  <rect x="212" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">32</text>
+  <rect x="260" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">33</text>
+  <rect x="308" y="228" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="328" y="253" text-anchor="middle" font-size="13" fill="var(--muted)">34</text>
+  <rect x="20" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="40" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">35</text>
+  <rect x="68" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="88" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">36</text>
+  <rect x="116" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="136" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">37</text>
+  <rect x="164" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="184" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">38</text>
+  <rect x="212" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="232" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">39</text>
+  <rect x="260" y="276" width="40" height="40" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="280" y="301" text-anchor="middle" font-size="13" fill="var(--muted)">40</text>
+  <rect x="420" y="46" width="22" height="22" rx="4" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="456" y="62" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">0  chown</text>
+  <text x="456" y="81" text-anchor="start" font-size="13" fill="var(--muted)">change any file's owner</text>
+  <rect x="420" y="116" width="22" height="22" rx="4" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="456" y="132" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">10  net_bind_service</text>
+  <text x="456" y="151" text-anchor="start" font-size="13" fill="var(--muted)">bind ports below 1024</text>
+  <rect x="420" y="186" width="22" height="22" rx="4" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+  <text x="456" y="202" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">21  sys_admin</text>
+  <text x="456" y="221" text-anchor="start" font-size="13" fill="var(--muted)">a very wide range of powers</text>
+  <text x="420" y="262" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">Parcel's web server keeps only number 10</text>
+  <text x="420" y="281" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">and drops the other 40.</text>
+</svg>

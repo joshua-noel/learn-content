@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t d">
+<title id="t">Two attention heads on one sentence</title>
+<desc id="d">Two heatmaps of real attention weights from GPT-2 small on the sentence The cat sat on the mat because it was tired. Rows are the token doing the looking and columns are the token looked at, and the upper triangle is empty because tokens cannot look ahead. In layer 4 head 11 every token puts almost all its weight on the token just before it. In layer 4 head 3 the token it puts 87 percent of its weight on cat.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="90" y="133" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">&lt;eot&gt;</text>
+<text x="90" y="155" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">The</text>
+<text x="90" y="177" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣cat</text>
+<text x="90" y="199" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣sat</text>
+<text x="90" y="221" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣on</text>
+<text x="90" y="243" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣the</text>
+<text x="90" y="265" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣mat</text>
+<text x="90" y="287" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣because</text>
+<text x="90" y="309" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣it</text>
+<text x="90" y="331" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣was</text>
+<text x="90" y="353" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">␣tired</text>
+<text x="90" y="375" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--c1)">.</text>
+<text x="228" y="24" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Layer 4, head 11</text>
+<text x="111" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 111 110)">&lt;eot&gt;</text>
+<text x="133" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 133 110)">The</text>
+<text x="155" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 155 110)">␣cat</text>
+<text x="177" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 177 110)">␣sat</text>
+<text x="199" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 199 110)">␣on</text>
+<text x="221" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 221 110)">␣the</text>
+<text x="243" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 243 110)">␣mat</text>
+<text x="265" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 265 110)">␣because</text>
+<text x="287" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 287 110)">␣it</text>
+<text x="309" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 309 110)">␣was</text>
+<text x="331" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 331 110)">␣tired</text>
+<text x="353" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 353 110)">.</text>
+<rect x="96" y="118" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="140" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="140" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.998" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.062" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="316" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="316" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="338" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="96" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="118" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="140" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="162" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="184" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="206" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="228" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="250" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="272" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="294" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="316" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1.0" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="338" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.06" stroke="var(--border)" stroke-width="0.5"/>
+<text x="542" y="24" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Layer 4, head 3</text>
+<text x="425" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 425 110)">&lt;eot&gt;</text>
+<text x="447" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 447 110)">The</text>
+<text x="469" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 469 110)">␣cat</text>
+<text x="491" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 491 110)">␣sat</text>
+<text x="513" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 513 110)">␣on</text>
+<text x="535" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 535 110)">␣the</text>
+<text x="557" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 557 110)">␣mat</text>
+<text x="579" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 579 110)">␣because</text>
+<text x="601" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 601 110)">␣it</text>
+<text x="623" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 623 110)">␣was</text>
+<text x="645" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 645 110)">␣tired</text>
+<text x="667" y="110" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--c2)" transform="rotate(-90 667 110)">.</text>
+<rect x="410" y="118" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="1" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="118" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="140" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.983" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="140" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.077" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="140" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.835" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.115" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="162" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.17" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="162" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.077" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.07" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.956" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="184" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.077" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="184" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.086" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.066" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.908" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.114" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="206" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.066" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="206" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.178" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.073" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.64" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.243" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.096" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="228" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.07" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="228" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.38" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.194" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.262" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.17" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.121" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.157" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="250" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.077" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="250" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.151" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.121" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.456" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.225" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.18" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.098" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.102" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="272" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.088" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="272" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.096" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.069" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.881" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.08" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.068" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.064" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.08" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.07" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="294" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.072" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="294" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.172" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.064" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.581" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.088" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.08" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.063" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.131" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.097" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.174" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="316" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.089" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="316" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="316" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.125" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.065" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.489" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.064" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.063" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.061" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.076" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.068" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.388" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.119" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="338" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.081" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="338" width="20" height="20" rx="2" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="410" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.201" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="432" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.089" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="454" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.284" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="476" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.098" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="498" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.072" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="520" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.07" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="542" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.085" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="564" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.075" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="586" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.229" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="608" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.113" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="630" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.271" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="652" y="360" width="20" height="20" rx="2" fill="var(--c5)" fill-opacity="0.073" stroke="var(--border)" stroke-width="0.5"/>
+<text x="10" y="418" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Rows: the token doing the looking (query). Columns: the token looked at (key).</text>
+<text x="10" y="440" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Darker means more weight. Empty cells are positions the mask hides.</text>
+</svg>

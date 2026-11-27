@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Clients, a nemesis, a history and a checker</title>
+<desc id="d">Three clients read and write a real three-member etcd cluster and record every call with its start and end time. A nemesis kills, pauses or destroys members at the same time. The history goes to the checker. With a killed and restarted leader and a paused member the verdict was True; after losing two of three members and forcing the stale survivor it was False.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="20" y="40" width="170" height="70" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="105" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Three clients</text>
+<text x="105" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">put and get, 2 keys</text>
+<rect x="275" y="40" width="170" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="360" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">etcd, 3 members</text>
+<text x="360" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">v3.7.4, one machine</text>
+<rect x="530" y="40" width="170" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="615" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Nemesis</text>
+<text x="615" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">kill, pause, wipe</text>
+<line x1="192" y1="75" x2="273" y2="75" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="528" y1="75" x2="447" y2="75" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="20" y="160" width="280" height="64" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="160" y="188.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">History</text>
+<text x="160" y="206.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">client, key, start, end, kind, value</text>
+<rect x="420" y="160" width="280" height="64" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="560" y="188.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Checker</text>
+<text x="560" y="206.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">is there one order that fits?</text>
+<line x1="105" y1="112" x2="105" y2="158" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="302" y1="192" x2="418" y2="192" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="20" y="262" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Results of my two runs</text>
+<rect x="20" y="276" width="330" height="54" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="185" y="299" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Kill the leader, pause a member</text>
+<text x="185" y="317" font-size="13" text-anchor="middle" style="fill:var(--muted)">linearizable: True</text>
+<rect x="370" y="276" width="330" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="535" y="299" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Lose two of three, force the survivor</text>
+<text x="535" y="317" font-size="13" text-anchor="middle" style="fill:var(--muted)">linearizable: False</text>
+<text x="20" y="360" font-size="13" text-anchor="start" style="fill:var(--muted)">A pass means this run, these faults, this workload. It does not mean the system is correct.</text>
+</svg>

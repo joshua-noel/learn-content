@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">From a slow server to the node that explains it</title>
+<desc id="d">Four steps left to right, with an arrow between each. Step 1: the slow-statement log or statement statistics name the statements that cost the most. Step 2: table counters show which tables are read in full; in the lecture's block 20 sequential scans read 4,000,000 rows. Step 3: EXPLAIN ANALYZE on the chosen statement shows the first node where estimated and actual rows differ. Step 4: fix the cause, an index, a rewrite or fresh or richer statistics, and read the plan again. A dashed outline marks the two tools that were not available in the build I ran.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="8" y="40" width="156" height="78" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="86" y="75.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1  find it</text>
+<text x="86" y="93.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">log, statistics view</text>
+<rect x="192" y="40" width="156" height="78" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="75.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2  locate it</text>
+<text x="270" y="93.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">table scan counters</text>
+<line x1="166" y1="79" x2="190" y2="79" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="376" y="40" width="156" height="78" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="454" y="75.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3  explain it</text>
+<text x="454" y="93.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">EXPLAIN ANALYZE</text>
+<line x1="350" y1="79" x2="374" y2="79" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="560" y="40" width="156" height="78" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="638" y="75.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4  fix it</text>
+<text x="638" y="93.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">index or statistics</text>
+<line x1="534" y1="79" x2="558" y2="79" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="8" y="170" width="336" height="70" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="176" y="201" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">What each step gives you</text>
+<text x="176" y="219" font-size="13" text-anchor="middle" style="fill:var(--muted)">a statement, then a table, then a node</text>
+<rect x="376" y="170" width="336" height="70" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="544" y="201" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Then read the plan again</text>
+<text x="544" y="219" font-size="13" text-anchor="middle" style="fill:var(--muted)">did the estimate and the time move?</text>
+<path d="M 638 118 L 638 170" style="fill:none;stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="360" y="276" font-size="13" text-anchor="middle" style="fill:var(--muted)">Dashed: pg_stat_statements and auto_explain, described from the manual and not run.</text>
+<text x="360" y="298" font-size="13" text-anchor="middle" style="fill:var(--muted)">The log and the counters are in the core server; the counters ran here.</text>
+</svg>

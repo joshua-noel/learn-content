@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">The four parts of a tool contract</title>
+<desc id="d">A left to right flow. The definition is sent with each request. The model writes a call with an id, a name and arguments. The harness validates the arguments. A tool runs. A result carrying the same id comes back. If validation or execution fails, an error result with a message the model can act on takes the same path back.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="10" y="70" width="118" height="92" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+<text x="69.0" y="111.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="69.0">Definition</tspan></text>
+<text x="69.0" y="131.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="69.0">name, description,</tspan><tspan x="69.0" dy="16.25">input schema</tspan></text>
+<rect x="150" y="70" width="118" height="92" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="209.0" y="111.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="209.0">Call</tspan></text>
+<text x="209.0" y="131.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="209.0">id, name,</tspan><tspan x="209.0" dy="16.25">arguments</tspan></text>
+<rect x="290" y="70" width="118" height="92" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="349.0" y="111.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="349.0">Validate</tspan></text>
+<text x="349.0" y="131.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="349.0">schema,</tspan><tspan x="349.0" dy="16.25">business rules</tspan></text>
+<rect x="430" y="70" width="118" height="92" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="489.0" y="111.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="489.0">Execute</tspan></text>
+<text x="489.0" y="131.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="489.0">your code or</tspan><tspan x="489.0" dy="16.25">a server</tspan></text>
+<rect x="570" y="70" width="118" height="92" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="629.0" y="111.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="629.0">Result</tspan></text>
+<text x="629.0" y="131.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="629.0">same id, content,</tspan><tspan x="629.0" dy="16.25">is_error</tspan></text>
+<polyline points="128,116.0 150,116.0" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<polyline points="268,116.0 290,116.0" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<polyline points="408,116.0 430,116.0" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<polyline points="548,116.0 570,116.0" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<polyline points="209.0,70 209.0,34 629.0,34 629.0,70" fill="none" stroke="var(--c1)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah-c1)"/>
+<text x="360" y="26" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">the id is copied from the call into the result</tspan></text>
+<rect x="290" y="215" width="258" height="62" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+<text x="419.0" y="241.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="419.0">Error result</tspan></text>
+<text x="419.0" y="261.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="419.0">is_error true + a message to act on</tspan></text>
+<polyline points="349.0,162 349.0,215" fill="none" stroke="var(--c6)" stroke-width="2" marker-end="url(#ah-c6)"/>
+<text x="357.0" y="196" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="357.0">fails</tspan></text>
+<polyline points="548,246 629.0,246 629.0,162" fill="none" stroke="var(--c6)" stroke-width="2" marker-end="url(#ah-c6)"/>
+<text x="360" y="306" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">The definition travels with every request. The call, the result and any error travel as messages.</tspan></text>
+</svg>

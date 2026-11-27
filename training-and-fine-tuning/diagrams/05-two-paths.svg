@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" font-family="sans-serif">
+<title>Two paths from ranked answers to a better policy</title>
+<desc>Both paths start from human rankings of answers. The RLHF path first trains a reward model, then runs a loop in which the policy samples answers, the reward model scores them, and a KL penalty ties the policy to the starting model. The DPO path skips the reward model and the sampling loop and trains the policy directly on the ranked pairs.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="250" y="16" width="220" height="56" rx="6" fill="var(--c5)" fill-opacity="0.18" stroke="var(--c5)" stroke-width="2"/>
+<text x="360" y="40" font-size="15" text-anchor="middle" fill="currentColor">Ranked answers</text>
+<text x="360" y="59" font-size="13" text-anchor="middle" fill="var(--muted)">A &gt; B &gt; C &gt; D</text>
+<line x1="290" y1="72" x2="200" y2="114" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="430" y1="72" x2="520" y2="114" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<text x="30" y="100" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">path 1: RLHF</text>
+<text x="690" y="100" font-size="15" text-anchor="end" fill="currentColor" font-weight="bold">path 2: DPO</text>
+<rect x="40" y="116" width="220" height="52" rx="6" fill="var(--c5)" fill-opacity="0.18" stroke="var(--c5)" stroke-width="2"/>
+<text x="150" y="138" font-size="15" text-anchor="middle" fill="currentColor">Reward model</text>
+<text x="150" y="157" font-size="13" text-anchor="middle" fill="var(--muted)">learns −ln σ(r_win − r_lose)</text>
+<line x1="150" y1="168" x2="150" y2="194" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="196" width="220" height="76" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="150" y="230" font-size="15" text-anchor="middle" fill="currentColor">Policy loop (PPO)</text>
+<text x="150" y="249" font-size="13" text-anchor="middle" fill="var(--muted)">sample → score → update</text>
+<text x="150" y="296" font-size="14" text-anchor="middle" fill="var(--muted)">reward − β·KL to the SFT model</text>
+<line x1="150" y1="272" x2="150" y2="282" stroke="var(--muted)" stroke-width="2"/>
+<line x1="150" y1="304" x2="150" y2="314" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="316" width="220" height="48" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="150" y="345.25" font-size="15" text-anchor="middle" fill="currentColor">Tuned policy</text>
+<rect x="460" y="116" width="220" height="52" rx="6" fill="var(--c3)" fill-opacity="0.18" stroke="var(--c3)" stroke-width="2"/>
+<text x="570" y="138" font-size="15" text-anchor="middle" fill="currentColor">Direct loss on pairs</text>
+<text x="570" y="157" font-size="13" text-anchor="middle" fill="var(--muted)">−ln σ(β·margin)</text>
+<line x1="570" y1="168" x2="570" y2="194" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="460" y="196" width="220" height="76" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="570" y="230" font-size="15" text-anchor="middle" fill="currentColor">Policy + frozen copy</text>
+<text x="570" y="249" font-size="13" text-anchor="middle" fill="var(--muted)">compare log-probabilities</text>
+<text x="570" y="296" font-size="14" text-anchor="middle" fill="var(--muted)">frozen copy = the KL anchor</text>
+<line x1="570" y1="272" x2="570" y2="282" stroke="var(--muted)" stroke-width="2"/>
+<line x1="570" y1="304" x2="570" y2="314" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="460" y="316" width="220" height="48" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="570" y="345.25" font-size="15" text-anchor="middle" fill="currentColor">Tuned policy</text>
+<text x="360" y="222" font-size="14" text-anchor="middle" fill="var(--muted)">same goal</text>
+<line x1="280" y1="234" x2="440" y2="234" stroke="var(--accent)" stroke-width="3" marker-end="url(#arr)" marker-start="url(#arr)"/>
+</svg>

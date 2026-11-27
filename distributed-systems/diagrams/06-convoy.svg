@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">One stuck transaction stalls the system until its coordinator returns</title>
+<desc id="d">Two charts over 60 seconds. Left: transactions finished per second in three runs. With no crash it stays near 500. With a coordinator crash at 20 seconds and a 30 second repair, it falls to about 130 by 45 seconds and jumps back after repair. With a 2 second repair there is no visible dip. Right: the number of transactions waiting for a lock in the 30 second run, which grows to about 7,100 before the coordinator returns.</desc>
+<defs></defs>
+<text x="20" y="24" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Transactions finished per second</text>
+<line x1="60" y1="300" x2="330" y2="300" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="60" y1="70" x2="60" y2="300" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="54" y="304" font-size="13" text-anchor="end" style="fill:var(--muted)">0</text>
+<text x="54" y="199.455" font-size="13" text-anchor="end" style="fill:var(--muted)">500</text>
+<text x="54" y="94.9091" font-size="13" text-anchor="end" style="fill:var(--muted)">1000</text>
+<text x="60" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">10</text>
+<text x="120" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">20</text>
+<text x="180" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">30</text>
+<text x="240" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">40</text>
+<text x="300" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">50</text>
+<text x="195" y="338" font-size="13" text-anchor="middle" style="fill:var(--muted)">second of the run</text>
+<path d="M 60.0 198.4 L 114.0 190.4 L 120.0 195.0 L 132.0 189.6 L 150.0 191.7 L 180.0 184.8 L 210.0 194.2 L 240.0 195.5 L 270.0 198.6 L 294.0 202.1 L 300.0 192.7 L 312.0 199.8 L 330.0 192.9" style="fill:none;stroke:var(--muted);stroke-width:2.5"/>
+<path d="M 60.0 198.4 L 114.0 190.4 L 120.0 195.5 L 132.0 198.8 L 150.0 207.0 L 180.0 229.3 L 210.0 258.6 L 240.0 268.6 L 270.0 272.6 L 294.0 272.4 L 300.0 80.9 L 312.0 115.0 L 330.0 113.5" style="fill:none;stroke:var(--c5);stroke-width:2.5"/>
+<path d="M 60.0 198.4 L 114.0 190.4 L 120.0 195.5 L 132.0 185.4 L 150.0 191.7 L 180.0 184.8 L 210.0 194.2 L 240.0 195.5 L 270.0 198.6 L 294.0 202.1 L 300.0 192.7 L 312.0 199.8 L 330.0 192.9" style="fill:none;stroke:var(--c6);stroke-width:2.5" stroke-dasharray="6 4"/>
+<line x1="120" y1="70" x2="120" y2="300" style="stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="126" y="84" font-size="13" text-anchor="start" style="fill:var(--fg)">crash</text>
+<line x1="40" y1="356" x2="66" y2="356" style="stroke:var(--muted);stroke-width:3"/>
+<text x="72" y="361" font-size="13" text-anchor="start" style="fill:var(--fg)">no crash</text>
+<line x1="150" y1="356" x2="176" y2="356" style="stroke:var(--c5);stroke-width:3"/>
+<text x="182" y="361" font-size="13" text-anchor="start" style="fill:var(--fg)">repair 30 s</text>
+<line x1="270" y1="356" x2="296" y2="356" style="stroke:var(--c6);stroke-width:3" stroke-dasharray="6 4"/>
+<text x="302" y="361" font-size="13" text-anchor="start" style="fill:var(--fg)">repair 2 s</text>
+<text x="380" y="24" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Transactions waiting for a lock</text>
+<line x1="410" y1="300" x2="700" y2="300" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="410" y1="70" x2="410" y2="300" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="404" y="304" font-size="13" text-anchor="end" style="fill:var(--muted)">0</text>
+<text x="404" y="189" font-size="13" text-anchor="end" style="fill:var(--muted)">4,000</text>
+<text x="404" y="74" font-size="13" text-anchor="end" style="fill:var(--muted)">8,000</text>
+<text x="410" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">10</text>
+<text x="470" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">20</text>
+<text x="530" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">30</text>
+<text x="590" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">40</text>
+<text x="650" y="320" font-size="13" text-anchor="middle" style="fill:var(--muted)">50</text>
+<path d="M 410.0 300.0 L 464.0 300.0 L 470.0 299.9 L 482.0 298.2 L 500.0 292.7 L 530.0 272.0 L 560.0 233.6 L 590.0 186.4 L 620.0 136.0 L 644.0 95.9 L 650.0 111.8 L 662.0 135.7 L 680.0 179.9" style="fill:none;stroke:var(--c5);stroke-width:2.5"/>
+<line x1="470" y1="70" x2="470" y2="300" style="stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="545" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">second of the run</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 496" font-family="system-ui, sans-serif">
+  <title>An attack tree for reading another user's file, and how the cheapest attack moves</title>
+  <desc>At the top, an attack tree with the goal read another user's file. Four alternatives: guess a share link costing 2, get a link from its holder costing 5, break out of the thumbnailer costing 61 as the sum of 1 and 60, and steal a session costing 21 as the sum of 20 and 1. The goal costs the cheapest alternative. Below, a bar chart of the cheapest attack after four rounds of fixes: 2, 5, 21, then 61. These costs are the author's illustrative guesses.</desc>
+  <rect x="210" y="8" width="300" height="52" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="360" y="29.8" text-anchor="middle" font-size="14" fill="currentColor">Goal: read another user's file</text>
+  <text x="360" y="48" text-anchor="middle" font-size="14" fill="currentColor">costs its cheapest child: 2</text>
+  <line x1="360" y1="60" x2="90" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="10" y="84" width="160" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="90" y="104.8" text-anchor="middle" font-size="14" fill="currentColor">Guess a</text>
+  <text x="90" y="123" text-anchor="middle" font-size="14" fill="currentColor">share link</text>
+  <text x="90" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">cost 2</text>
+  <line x1="360" y1="60" x2="270" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="190" y="84" width="160" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="270" y="104.8" text-anchor="middle" font-size="14" fill="currentColor">Get a link from</text>
+  <text x="270" y="123" text-anchor="middle" font-size="14" fill="currentColor">its holder</text>
+  <text x="270" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">cost 5</text>
+  <line x1="360" y1="60" x2="450" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="370" y="84" width="160" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="450" y="104.8" text-anchor="middle" font-size="14" fill="currentColor">Break out of</text>
+  <text x="450" y="123" text-anchor="middle" font-size="14" fill="currentColor">the thumbnailer</text>
+  <text x="450" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">cost 1 + 60 = 61</text>
+  <line x1="360" y1="60" x2="630" y2="84" stroke="var(--muted)" stroke-width="2"/>
+  <rect x="550" y="84" width="160" height="50" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="630" y="104.8" text-anchor="middle" font-size="14" fill="currentColor">Steal a</text>
+  <text x="630" y="123" text-anchor="middle" font-size="14" fill="currentColor">session</text>
+  <text x="630" y="158" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">cost 20 + 1 = 21</text>
+  <text x="20" y="196" text-anchor="start" font-size="13" fill="var(--muted)">OR node: costs its cheapest child.  AND node: costs the sum of its children.</text>
+  <text x="20" y="232" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Cheapest attack after each round of fixes (attacker-days, my own guesses)</text>
+  <text x="20" y="270" text-anchor="start" font-size="14" fill="currentColor">1  sequential ids</text>
+  <rect x="190" y="254" width="12.459" height="24" rx="3" fill="var(--c6)"/>
+  <text x="210.459" y="272" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2</text>
+  <text x="190" y="296" text-anchor="start" font-size="13" fill="var(--muted)">guess a share link</text>
+  <text x="20" y="328" text-anchor="start" font-size="14" fill="currentColor">2  random ids</text>
+  <rect x="190" y="312" width="31.1475" height="24" rx="3" fill="var(--c6)"/>
+  <text x="229.148" y="330" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">5</text>
+  <text x="190" y="354" text-anchor="start" font-size="13" fill="var(--muted)">get a link from its holder</text>
+  <text x="20" y="386" text-anchor="start" font-size="14" fill="currentColor">3  links need login</text>
+  <rect x="190" y="370" width="130.82" height="24" rx="3" fill="var(--c6)"/>
+  <text x="328.82" y="388" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">21</text>
+  <text x="190" y="412" text-anchor="start" font-size="13" fill="var(--muted)">inject script + victim opens page</text>
+  <text x="20" y="444" text-anchor="start" font-size="14" fill="currentColor">4  escape output</text>
+  <rect x="190" y="428" width="380" height="24" rx="3" fill="var(--c6)"/>
+  <text x="578" y="446" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">61</text>
+  <text x="190" y="470" text-anchor="start" font-size="13" fill="var(--muted)">crafted file + parser bug</text>
+</svg>

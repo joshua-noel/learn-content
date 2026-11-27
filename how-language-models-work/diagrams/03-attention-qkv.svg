@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Attention for the third token in the worked example</title>
+<desc id="d">The third token has a query. It is compared with the keys of tokens 1, 2 and 3 to give scores 3.79, 3.79 and 5.66. Softmax turns them into weights 0.12, 0.12 and 0.76. The output is the weighted sum of the three value vectors, which is 1.84, 1.84.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="32" width="170" height="64" rx="6" fill="var(--c1)" fill-opacity="0.25" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="95" y="58" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Query of token 3</text>
+<text x="95" y="82" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">q = [2.00, 2.00]</text>
+<text x="150" y="118" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Key k</text>
+<text x="290" y="118" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Score q·k/√2</text>
+<text x="460" y="118" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Weight</text>
+<text x="600" y="118" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Value v</text>
+<text x="10" y="164" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">token 1</text>
+<rect x="100" y="134" width="150" height="44" rx="6" fill="var(--c2)" fill-opacity="0.25" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="175" y="162" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.89, 1.79</text>
+<text x="290" y="162" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">3.79</text>
+<rect x="390" y="140" width="19.85" height="32" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="417.85" y="162" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">0.12</text>
+<rect x="585" y="134" width="125" height="44" rx="6" fill="var(--c3)" fill-opacity="0.25" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="647" y="162" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.68, 1.79</text>
+<text x="10" y="230" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">token 2</text>
+<rect x="100" y="200" width="150" height="44" rx="6" fill="var(--c2)" fill-opacity="0.25" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="175" y="228" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">1.79, 0.89</text>
+<text x="290" y="228" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">3.79</text>
+<rect x="390" y="206" width="19.85" height="32" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="417.85" y="228" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">0.12</text>
+<rect x="585" y="200" width="125" height="44" rx="6" fill="var(--c3)" fill-opacity="0.25" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="647" y="228" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.00, 0.89</text>
+<text x="10" y="296" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">token 3</text>
+<rect x="100" y="266" width="150" height="44" rx="6" fill="var(--c2)" fill-opacity="0.25" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="175" y="294" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.00, 2.00</text>
+<text x="290" y="294" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">5.66</text>
+<rect x="390" y="272" width="116.45" height="32" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="514.45" y="294" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">0.76</text>
+<rect x="585" y="266" width="125" height="44" rx="6" fill="var(--c3)" fill-opacity="0.25" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="647" y="294" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.00, 2.00</text>
+<line x1="10" y1="340" x2="710" y2="340" stroke="var(--border)" stroke-width="1.5"/>
+<text x="10" y="372" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">Output = 0.12·v1 + 0.12·v2 + 0.76·v3 = [1.84, 1.84]</text>
+</svg>

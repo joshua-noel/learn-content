@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t d">
+<title id="t">Table locks taken by schema changes, strongest first</title>
+<desc id="d">Four rows, strongest lock first. ACCESS EXCLUSIVE stops reads and writes and is taken by ADD COLUMN, no default, ADD COLUMN, constant default, ADD COLUMN, volatile default, ALTER COLUMN TYPE int to bigint, ALTER COLUMN TYPE varchar(20) to (40) and others. SHARE ROW EXCLUSIVE stops writes and other schema changes and is taken by adding a foreign key. SHARE stops writes but not reads and is taken by CREATE INDEX. SHARE UPDATE EXCLUSIVE stops only other schema changes and vacuum and is taken by VALIDATE CONSTRAINT.</desc>
+<defs></defs>
+<rect x="14" y="14" width="250" height="174" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="139" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ACCESS EXCLUSIVE</text>
+<text x="139" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">stops reads and writes</text>
+<text x="284" y="44" font-size="13" text-anchor="start" style="fill:var(--fg)">ADD COLUMN, no default</text>
+<text x="284" y="64" font-size="13" text-anchor="start" style="fill:var(--fg)">ADD COLUMN, constant default</text>
+<text x="284" y="84" font-size="13" text-anchor="start" style="fill:var(--fg)">ADD COLUMN, volatile default</text>
+<text x="284" y="104" font-size="13" text-anchor="start" style="fill:var(--fg)">ALTER COLUMN TYPE int to bigint</text>
+<text x="284" y="124" font-size="13" text-anchor="start" style="fill:var(--fg)">ALTER COLUMN TYPE varchar(20) to (40)</text>
+<text x="284" y="144" font-size="13" text-anchor="start" style="fill:var(--fg)">SET NOT NULL, ADD CHECK, ADD CHECK ... NOT VALID</text>
+<text x="284" y="164" font-size="13" text-anchor="start" style="fill:var(--fg)">DROP COLUMN, RENAME COLUMN, SET DEFAULT</text>
+<rect x="14" y="200" width="250" height="78" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="139" y="226.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">SHARE ROW EXCLUSIVE</text>
+<text x="139" y="244.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">stops writes and</text>
+<text x="139" y="262.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">other schema changes</text>
+<text x="284" y="230" font-size="13" text-anchor="start" style="fill:var(--fg)">ADD FOREIGN KEY, ADD FOREIGN KEY ... NOT VALID</text>
+<rect x="14" y="290" width="250" height="78" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="139" y="325.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">SHARE</text>
+<text x="139" y="343.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">stops writes, not reads</text>
+<text x="284" y="320" font-size="13" text-anchor="start" style="fill:var(--fg)">CREATE INDEX</text>
+<rect x="14" y="380" width="250" height="78" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="139" y="406.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">SHARE UPDATE EXCLUSIVE</text>
+<text x="139" y="424.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">stops only other schema</text>
+<text x="139" y="442.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">changes and vacuum</text>
+<text x="284" y="410" font-size="13" text-anchor="start" style="fill:var(--fg)">VALIDATE CONSTRAINT</text>
+<text x="360" y="478" font-size="13" text-anchor="middle" style="fill:var(--muted)">Each statement is listed under the strongest lock it held on orders.</text>
+</svg>

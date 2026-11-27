@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Rotation wavelength for each pair of dimensions</title>
+<desc id="d">Two lines on a log scale. Each pair of dimensions in a 128-dimensional head rotates with its own wavelength, measured in token positions. With base 10,000 the wavelengths run from 6 to 54,410 positions. With base 500,000 they run from 6 to 2,559,196 positions.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="80" y1="320" x2="690" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="80" y1="40" x2="80" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="74" y1="305.721" x2="80" y2="305.721" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="310.721" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">10</text>
+<line x1="74" y1="258.289" x2="80" y2="258.289" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="263.289" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">100</text>
+<line x1="74" y1="210.856" x2="80" y2="210.856" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="215.856" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1K</text>
+<line x1="74" y1="163.423" x2="80" y2="163.423" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="168.423" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">10K</text>
+<line x1="74" y1="115.99" x2="80" y2="115.99" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="120.99" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">100K</text>
+<line x1="74" y1="68.5574" x2="80" y2="68.5574" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="73.5574" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1M</text>
+<line x1="80" y1="320" x2="80" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1</text>
+<line x1="234.921" y1="320" x2="234.921" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="234.921" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">17</text>
+<line x1="389.841" y1="320" x2="389.841" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="389.841" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">33</text>
+<line x1="544.762" y1="320" x2="544.762" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="544.762" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">49</text>
+<line x1="690" y1="320" x2="690" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="690" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">64</text>
+<text x="690" y="370" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">pair of dimensions (1 = fastest rotation)</text>
+<text x="10" y="28" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Wavelength in token positions (log)</text>
+<path d="M80.0,315.3 L89.7,312.3 L99.4,309.4 L109.0,306.4 L118.7,303.4 L128.4,300.5 L138.1,297.5 L147.8,294.5 L157.5,291.6 L167.1,288.6 L176.8,285.6 L186.5,282.7 L196.2,279.7 L205.9,276.8 L215.6,273.8 L225.2,270.8 L234.9,267.9 L244.6,264.9 L254.3,261.9 L264.0,259.0 L273.7,256.0 L283.3,253.0 L293.0,250.1 L302.7,247.1 L312.4,244.1 L322.1,241.2 L331.7,238.2 L341.4,235.3 L351.1,232.3 L360.8,229.3 L370.5,226.4 L380.2,223.4 L389.8,220.4 L399.5,217.5 L409.2,214.5 L418.9,211.5 L428.6,208.6 L438.3,205.6 L447.9,202.6 L457.6,199.7 L467.3,196.7 L477.0,193.7 L486.7,190.8 L496.3,187.8 L506.0,184.9 L515.7,181.9 L525.4,178.9 L535.1,176.0 L544.8,173.0 L554.4,170.0 L564.1,167.1 L573.8,164.1 L583.5,161.1 L593.2,158.2 L602.9,155.2 L612.5,152.2 L622.2,149.3 L631.9,146.3 L641.6,143.4 L651.3,140.4 L661.0,137.4 L670.6,134.5 L680.3,131.5 L690.0,128.5" stroke="var(--c6)" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<path d="M80.0,315.3 L89.7,311.1 L99.4,306.8 L109.0,302.6 L118.7,298.4 L128.4,294.2 L138.1,290.0 L147.8,285.7 L157.5,281.5 L167.1,277.3 L176.8,273.1 L186.5,268.8 L196.2,264.6 L205.9,260.4 L215.6,256.2 L225.2,251.9 L234.9,247.7 L244.6,243.5 L254.3,239.3 L264.0,235.0 L273.7,230.8 L283.3,226.6 L293.0,222.4 L302.7,218.1 L312.4,213.9 L322.1,209.7 L331.7,205.5 L341.4,201.3 L351.1,197.0 L360.8,192.8 L370.5,188.6 L380.2,184.4 L389.8,180.1 L399.5,175.9 L409.2,171.7 L418.9,167.5 L428.6,163.2 L438.3,159.0 L447.9,154.8 L457.6,150.6 L467.3,146.3 L477.0,142.1 L486.7,137.9 L496.3,133.7 L506.0,129.5 L515.7,125.2 L525.4,121.0 L535.1,116.8 L544.8,112.6 L554.4,108.3 L564.1,104.1 L573.8,99.9 L583.5,95.7 L593.2,91.4 L602.9,87.2 L612.5,83.0 L622.2,78.8 L631.9,74.5 L641.6,70.3 L651.3,66.1 L661.0,61.9 L670.6,57.6 L680.3,53.4 L690.0,49.2" stroke="var(--c6)" stroke-width="3" fill="none"/>
+<text x="688" y="222" font-size="15" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor" font-weight="600">base 10,000 (dashed)</text>
+<text x="525.397" y="103.003" font-size="15" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor" font-weight="600">base 500,000</text>
+<line x1="80" y1="110.416" x2="690" y2="110.416" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="88" y="104.416" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--accent)" font-weight="600">131,072 positions (128K)</text>
+</svg>

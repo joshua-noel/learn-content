@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 592" font-family="system-ui, sans-serif">
+  <title>Which abilities each layer of isolation closes</title>
+  <desc>A grid of 9 abilities of a compromised thumbnail worker against five layers, from one run on Ubuntu under WSL2 as an ordinary user. Layer A, the same user and environment, leaves 9 open. Layer B, a scrubbed environment, leaves 8. Layer C adds user, process, network, IPC, hostname and mount namespaces and leaves 4. Layer D adds a Landlock file rule and leaves 2. Layer E adds a cgroup limit of 32 tasks and leaves 1: asking the kernel its version, because every layer runs on the host's kernel.</desc>
+  <text x="12" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">What the compromised part tries</text>
+  <text x="408" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">A</text>
+  <text x="476" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">B</text>
+  <text x="544" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">C</text>
+  <text x="612" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">D</text>
+  <text x="680" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">E</text>
+  <line x1="12" y1="40" x2="708" y2="40" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="64" text-anchor="start" font-size="14" fill="currentColor">Read the secret in the environment</text>
+  <circle cx="408" cy="59" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="59" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="544" cy="59" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="612" cy="59" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="59" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="78" x2="708" y2="78" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="102" text-anchor="start" font-size="14" fill="currentColor">Read the parent's environment through /proc</text>
+  <circle cx="408" cy="97" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="97" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="97" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="612" cy="97" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="97" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="116" x2="708" y2="116" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="140" text-anchor="start" font-size="14" fill="currentColor">Read the service's private file</text>
+  <circle cx="408" cy="135" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="135" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="135" r="9" fill="var(--c6)"/>
+  <circle cx="612" cy="135" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="135" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="154" x2="708" y2="154" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="178" text-anchor="start" font-size="14" fill="currentColor">Read a shared file outside its folder</text>
+  <circle cx="408" cy="173" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="173" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="173" r="9" fill="var(--c6)"/>
+  <circle cx="612" cy="173" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="173" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="192" x2="708" y2="192" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="216" text-anchor="start" font-size="14" fill="currentColor">Connect to a service on the loopback network</text>
+  <circle cx="408" cy="211" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="211" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="211" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="612" cy="211" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="211" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="230" x2="708" y2="230" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="254" text-anchor="start" font-size="14" fill="currentColor">See other processes</text>
+  <circle cx="408" cy="249" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="249" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="249" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="612" cy="249" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="249" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="268" x2="708" y2="268" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="292" text-anchor="start" font-size="14" fill="currentColor">Signal a process of the service's user</text>
+  <circle cx="408" cy="287" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="287" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="287" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="612" cy="287" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <circle cx="680" cy="287" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="306" x2="708" y2="306" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="330" text-anchor="start" font-size="14" fill="currentColor">Start more than 32 processes</text>
+  <circle cx="408" cy="325" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="325" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="325" r="9" fill="var(--c6)"/>
+  <circle cx="612" cy="325" r="9" fill="var(--c6)"/>
+  <circle cx="680" cy="325" r="7" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <line x1="12" y1="344" x2="708" y2="344" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="368" text-anchor="start" font-size="14" fill="currentColor">Ask the kernel its version (a system call)</text>
+  <circle cx="408" cy="363" r="9" fill="var(--c6)"/>
+  <circle cx="476" cy="363" r="9" fill="var(--c6)"/>
+  <circle cx="544" cy="363" r="9" fill="var(--c6)"/>
+  <circle cx="612" cy="363" r="9" fill="var(--c6)"/>
+  <circle cx="680" cy="363" r="9" fill="var(--c6)"/>
+  <line x1="12" y1="382" x2="708" y2="382" stroke="var(--border)" stroke-width="2"/>
+  <text x="12" y="408" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Abilities still open</text>
+  <text x="408" y="408" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">9</text>
+  <text x="476" y="408" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">8</text>
+  <text x="544" y="408" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">4</text>
+  <text x="612" y="408" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">2</text>
+  <text x="680" y="408" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">1</text>
+  <circle cx="21" cy="434" r="8" fill="var(--c6)"/>
+  <text x="38" y="438" text-anchor="start" font-size="13" fill="currentColor">open: the ability works</text>
+  <circle cx="261" cy="434" r="6" fill="none" stroke="var(--c5)" stroke-width="3"/>
+  <text x="278" y="438" text-anchor="start" font-size="13" fill="currentColor">closed by this layer or an earlier one</text>
+  <text x="12" y="468" text-anchor="start" font-size="13" fill="var(--muted)">A: same user, same environment</text>
+  <text x="12" y="488" text-anchor="start" font-size="13" fill="var(--muted)">B: A plus a scrubbed environment</text>
+  <text x="12" y="508" text-anchor="start" font-size="13" fill="var(--muted)">C: B plus user, pid, net, ipc, uts and mount namespaces</text>
+  <text x="12" y="528" text-anchor="start" font-size="13" fill="var(--muted)">D: C plus a Landlock rule: read only /usr and its folder</text>
+  <text x="12" y="548" text-anchor="start" font-size="13" fill="var(--muted)">E: D plus a cgroup limit of 32 tasks</text>
+</svg>

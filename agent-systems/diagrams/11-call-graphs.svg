@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Call graphs of a chain, parallel work and a lead with two workers</title>
+<desc id="d">Three small graphs of model calls. In the chain, three calls run one after the other and all of them are on the critical path. In parallel work, three branches start together and the time is that of the slowest branch: 3.2 seconds in parallel against 9.6 in sequence for the same cost. In the lead with two workers, the critical path is the lead's plan, the slower worker, and the lead's synthesis. In every graph the cost is the sum of all calls and the time is the sum along the thick path.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="10" y="24" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Chain</text>
+<text x="250" y="24" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Parallel work</text>
+<text x="490" y="24" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Lead and workers</text>
+<rect x="10" y="90" width="66" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="43" y="117.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">extract</text>
+<line x1="76" y1="113" x2="92" y2="113" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<rect x="92" y="90" width="66" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="117.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">decide</text>
+<line x1="158" y1="113" x2="174" y2="113" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<rect x="174" y="90" width="66" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="207" y="117.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">draft</text>
+<text x="10" y="170" font-size="13" text-anchor="start" style="fill:var(--muted)">time: all three in a row</text>
+<circle cx="262" cy="113" r="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.9"/>
+<rect x="300" y="50" width="80" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="340" y="74.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">policy</text>
+<line x1="268" y1="113" x2="300" y2="70" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<line x1="380" y1="70" x2="412" y2="113" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<rect x="300" y="100" width="80" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="340" y="124.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">fraud</text>
+<line x1="268" y1="113" x2="300" y2="120" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<line x1="380" y1="120" x2="412" y2="113" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<rect x="300" y="150" width="80" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="340" y="174.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">tone</text>
+<line x1="268" y1="113" x2="300" y2="170" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<line x1="380" y1="170" x2="412" y2="113" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<circle cx="418" cy="113" r="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="250" y="218" font-size="13" text-anchor="start" style="fill:var(--muted)">time: the slowest branch</text>
+<rect x="490" y="100" width="56" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="518" y="124.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">plan</text>
+<rect x="556" y="50" width="80" height="36" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="596" y="72.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">worker A</text>
+<rect x="556" y="154" width="80" height="36" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="596" y="176.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">worker B</text>
+<rect x="648" y="100" width="62" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="679" y="124.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">synth</text>
+<line x1="546" y1="112" x2="556" y2="74" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<line x1="546" y1="128" x2="556" y2="166" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<line x1="636" y1="74" x2="648" y2="112" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4" marker-end="url(#ah-muted)"/>
+<line x1="636" y1="166" x2="648" y2="128" style="stroke:var(--fg);stroke-width:3.5" marker-end="url(#ah-fg)"/>
+<text x="490" y="218" font-size="13" text-anchor="start" style="fill:var(--muted)">time: plan, one worker, synth</text>
+<line x1="10" y1="262" x2="60" y2="262" style="stroke:var(--fg);stroke-width:3.5"/>
+<text x="70" y="267" font-size="13" text-anchor="start" style="fill:var(--fg)">critical path: its length is the time</text>
+<line x1="380" y1="262" x2="430" y2="262" style="stroke:var(--muted);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="440" y="267" font-size="13" text-anchor="start" style="fill:var(--fg)">off the path: costs, adds no time</text>
+<text x="10" y="296" font-size="13" text-anchor="start" style="fill:var(--muted)">Cost is the sum of every box.</text>
+<text x="10" y="316" font-size="13" text-anchor="start" style="fill:var(--muted)">Three reviews of one ticket: 9.6 s in sequence, 3.2 s in parallel, 0.0136 USD either way.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Two orders for the same incident</title>
+<desc id="d">Two lanes on a time axis that is illustrative, not measured. Diagnose first: assess, diagnose, fix, postmortem, and users are hurt until the fix. Mitigate first: assess, roll back the last change, then diagnose, fix and write the postmortem; users stop being hurt at the rollback.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Diagnose first</text>
+<rect x="20" y="40" width="520" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="548" y="53" font-size="13" text-anchor="start" style="fill:var(--fg)">users hurt</text>
+<rect x="20" y="66" width="90" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="65" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Assess</text>
+<rect x="110" y="66" width="320" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="270" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Diagnose</text>
+<rect x="430" y="66" width="110" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="485" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Fix</text>
+<rect x="540" y="66" width="160" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="620" y="93" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Postmortem</text>
+<text x="20" y="150" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Mitigate first</text>
+<rect x="20" y="162" width="195" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="223" y="175" font-size="13" text-anchor="start" style="fill:var(--fg)">users hurt</text>
+<rect x="20" y="188" width="90" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="65" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Assess</text>
+<rect x="110" y="188" width="105" height="44" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="162.5" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Roll back</text>
+<rect x="215" y="188" width="235" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="332.5" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Diagnose</text>
+<rect x="450" y="188" width="90" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="495" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Fix</text>
+<rect x="540" y="188" width="160" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="620" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Postmortem</text>
+<text x="20" y="262" font-size="13" text-anchor="start" style="fill:var(--muted)">Time runs left to right and is not to scale.</text>
+<text x="20" y="282" font-size="13" text-anchor="start" style="fill:var(--muted)">Rolling back works only when something changed that can be undone safely.</text>
+</svg>

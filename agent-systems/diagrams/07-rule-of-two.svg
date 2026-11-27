@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui, sans-serif">
+  <title>The Rule of Two: which leg you give up</title>
+  <desc>Four cards. Holding any two of the three properties (untrusted input, sensitive access, outward action) cuts the chain from hostile text to data theft, and each pair names the control that removes the third property. Holding all three needs a human or another reliable check on each consequential step. A one-way switch lets a session start with untrusted input and outward action, drop outward action for good, and only then read private data. Holding two is not a guarantee of safety.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="8.0" y="14.0" width="166.0" height="128.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="91.0" y="44.0" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">A + B</text>
+  <text x="91.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">no outward action,</text>
+  <text x="91.0" y="92.0" text-anchor="middle" font-size="14" fill="currentColor">or a human confirms</text>
+  <text x="91.0" y="112.0" text-anchor="middle" font-size="14" fill="currentColor">each one</text>
+  <rect x="186.0" y="14.0" width="166.0" height="128.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="269.0" y="44.0" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">A + C</text>
+  <text x="269.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">no private data:</text>
+  <text x="269.0" y="92.0" text-anchor="middle" font-size="14" fill="currentColor">sandbox with no</text>
+  <text x="269.0" y="112.0" text-anchor="middle" font-size="14" fill="currentColor">session or secrets</text>
+  <rect x="364.0" y="14.0" width="166.0" height="128.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="447.0" y="44.0" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">B + C</text>
+  <text x="447.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">no untrusted input:</text>
+  <text x="447.0" y="92.0" text-anchor="middle" font-size="14" fill="currentColor">trusted authors</text>
+  <text x="447.0" y="112.0" text-anchor="middle" font-size="14" fill="currentColor">only</text>
+  <rect x="542.0" y="14.0" width="166.0" height="128.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="625.0" y="44.0" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">A + B + C</text>
+  <text x="625.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">not unattended:</text>
+  <text x="625.0" y="92.0" text-anchor="middle" font-size="14" fill="currentColor">a human checks each</text>
+  <text x="625.0" y="112.0" text-anchor="middle" font-size="14" fill="currentColor">consequential step</text>
+  <text x="8.0" y="166.0" text-anchor="start" font-size="14" fill="var(--muted)">A = untrusted input</text>
+  <text x="200.0" y="166.0" text-anchor="start" font-size="14" fill="var(--muted)">B = sensitive data or systems</text>
+  <text x="440.0" y="166.0" text-anchor="start" font-size="14" fill="var(--muted)">C = changes state or communicates</text>
+  <text x="360.0" y="194.0" text-anchor="middle" font-size="14" fill="currentColor">Two of three cuts the theft chain only; each pair can still do harm within its permissions.</text>
+  <rect x="8.0" y="214.0" width="704.0" height="108.0" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="24.0" y="240.0" text-anchor="start" font-size="15" font-weight="700" fill="currentColor">One-way switch inside a session</text>
+  <rect x="24.0" y="258.0" width="150.0" height="48.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="99.0" y="277.9" text-anchor="middle" font-size="14" fill="currentColor">start: A + C</text>
+  <text x="99.0" y="295.9" text-anchor="middle" font-size="14" fill="currentColor">browse, act</text>
+  <line x1="176.0" y1="282.0" x2="262.0" y2="282.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="264.0" y="258.0" width="190.0" height="48.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="359.0" y="277.9" text-anchor="middle" font-size="14" fill="currentColor">drop C for good</text>
+  <text x="359.0" y="295.9" text-anchor="middle" font-size="14" fill="currentColor">no way back on</text>
+  <line x1="456.0" y1="282.0" x2="542.0" y2="282.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="544.0" y="258.0" width="156.0" height="48.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="622.0" y="277.9" text-anchor="middle" font-size="14" fill="currentColor">now A + B</text>
+  <text x="622.0" y="295.9" text-anchor="middle" font-size="14" fill="currentColor">read private data</text>
+</svg>

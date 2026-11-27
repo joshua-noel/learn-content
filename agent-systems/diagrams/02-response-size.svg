@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-labelledby="t d">
+<title id="t">The same ten search hits in three shapes</title>
+<desc id="d">Three horizontal bars of estimated tokens for the same search. The concise form is about 152 tokens. The detailed form is about 1,347 tokens. With a cap of 500 tokens the detailed form shows three rows and then a short message in harness color telling the model how to continue.</desc>
+<defs></defs>
+<text x="208" y="56" font-size="14" text-anchor="end" style="fill:var(--fg)">concise, 10 rows</text>
+<rect x="220" y="30" width="42.8805" height="40" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="272.88" y="56" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">152 tokens</text>
+<text x="208" y="118" font-size="14" text-anchor="end" style="fill:var(--fg)">detailed, 10 rows</text>
+<rect x="220" y="92" width="380" height="40" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="610" y="118" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1,347 tokens</text>
+<text x="208" y="180" font-size="14" text-anchor="end" style="fill:var(--fg)">detailed, capped at 500</text>
+<rect x="220" y="154" width="109.74" height="40" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="332.74" y="154" width="14" height="40" rx="3" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.5"/>
+<text x="356.74" y="180" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">417 tokens</text>
+<rect x="220" y="206" width="16" height="16" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="242" y="219" font-size="13" text-anchor="start" style="fill:var(--fg)">result rows</text>
+<rect x="350" y="206" width="16" height="16" rx="3" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.5"/>
+<text x="372" y="219" font-size="13" text-anchor="start" style="fill:var(--fg)">truncation message</text>
+<text x="20" y="219" font-size="13" text-anchor="start" style="fill:var(--muted)">4 characters per token (my rule)</text>
+</svg>

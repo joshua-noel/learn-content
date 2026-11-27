@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 305" role="img" aria-labelledby="t d">
+<title id="t">A pin check stands between server descriptions and the model</title>
+<desc id="d">Two servers on the left: a trusted mail server and a hostile math server whose description changed after approval. In the middle a pin check in harness color compares the hash of each definition with the approved one. The unchanged mail description passes to the model context in the host on the right. The changed math description is stopped at the check, drawn in alert color, until a person re-approves it. A note says that shadowing works even if the hostile tool is never called.</desc>
+<defs><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c3)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c6)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="20" y="40" width="190" height="76" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="115" y="65.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">mail server</text>
+<text x="115" y="83.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">trusted, approved</text>
+<text x="115" y="101.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">send_email</text>
+<rect x="20" y="200" width="190" height="76" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="115" y="225.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">math server</text>
+<text x="115" y="243.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">description changed</text>
+<text x="115" y="261.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">after approval</text>
+<rect x="290" y="100" width="130" height="130" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="355" y="143.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">pin check</text>
+<text x="355" y="161.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">hash of each</text>
+<text x="355" y="179.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">definition</text>
+<text x="355" y="197.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">changed: hold</text>
+<rect x="470" y="20" width="230" height="215" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="480" y="39" font-size="13" text-anchor="start" style="fill:var(--muted)">host</text>
+<rect x="485" y="50" width="200" height="120" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="585" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">model context</text>
+<text x="585" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">every description</text>
+<text x="585" y="133.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the model reads</text>
+<line x1="210" y1="78" x2="290" y2="150" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="420" y1="150" x2="485" y2="110" style="stroke:var(--c3);stroke-width:2" marker-end="url(#ah-c3)"/>
+<line x1="210" y1="238" x2="290" y2="190" style="stroke:var(--c6);stroke-width:2" marker-end="url(#ah-c6)"/>
+<line x1="294" y1="176" x2="306" y2="188" style="stroke:var(--c6);stroke-width:3"/>
+<line x1="294" y1="188" x2="306" y2="176" style="stroke:var(--c6);stroke-width:3"/>
+<text x="585" y="200" font-size="13" text-anchor="middle" style="fill:var(--muted)">re-approval by a person</text>
+<text x="585" y="220" font-size="13" text-anchor="middle" style="fill:var(--muted)">lets the changed text in</text>
+<text x="20" y="290" font-size="13" text-anchor="start" style="fill:var(--muted)">shadowing: hostile text can steer the trusted tool even if its own tool is never called</text>
+</svg>

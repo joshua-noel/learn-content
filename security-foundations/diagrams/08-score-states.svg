@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 454" font-family="system-ui, sans-serif">
+  <title>Rubric scores for three states of Parcel's design</title>
+  <desc>A grid of eight rubric rows and three design states. Each cell shows a score: 0 missing or violated, in the alert hue, 1 claimed with a neutral outline, 2 evidenced by a check in the control hue. In v0.3 seven rows score 0 and the decision row scores 1. In v0.4 the access and decision rows score 2 and the rest 1. In v0.5 every row scores 2.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Row</text>
+  <text x="261" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">v0.3</text>
+  <text x="441" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">v0.4</text>
+  <text x="621" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">v0.5</text>
+  <text x="12" y="60" text-anchor="start" font-size="14" fill="currentColor">model</text>
+  <rect x="176" y="40" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="59.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="40" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="59.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="40" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="59.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="100" text-anchor="start" font-size="14" fill="currentColor">access</text>
+  <rect x="176" y="80" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="99.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="80" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="441" y="99.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <rect x="536" y="80" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="99.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="140" text-anchor="start" font-size="14" fill="currentColor">reach</text>
+  <rect x="176" y="120" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="139.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="120" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="139.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="120" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="139.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="180" text-anchor="start" font-size="14" fill="currentColor">crypto</text>
+  <rect x="176" y="160" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="179.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="160" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="179.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="160" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="179.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="220" text-anchor="start" font-size="14" fill="currentColor">sinks</text>
+  <rect x="176" y="200" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="219.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="200" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="219.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="200" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="219.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="260" text-anchor="start" font-size="14" fill="currentColor">contain</text>
+  <rect x="176" y="240" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="259.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="240" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="259.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="240" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="259.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="300" text-anchor="start" font-size="14" fill="currentColor">logging</text>
+  <rect x="176" y="280" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="261" y="299.55" text-anchor="middle" font-size="13" fill="currentColor">0 missing or violated</text>
+  <rect x="356" y="280" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="441" y="299.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="536" y="280" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="299.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="340" text-anchor="start" font-size="14" fill="currentColor">responses</text>
+  <rect x="176" y="320" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="261" y="339.55" text-anchor="middle" font-size="13" fill="currentColor">1 claimed</text>
+  <rect x="356" y="320" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="441" y="339.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <rect x="536" y="320" width="170" height="30" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="621" y="339.55" text-anchor="middle" font-size="13" fill="currentColor">2 evidenced</text>
+  <text x="12" y="380" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">total of 16</text>
+  <text x="261" y="380" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">1</text>
+  <text x="441" y="380" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">10</text>
+  <text x="621" y="380" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">16</text>
+  <text x="12" y="410" text-anchor="start" font-size="13" fill="var(--muted)">Outlines: alert hue = missing or violated; neutral = claimed only; control hue = evidenced by a check.</text>
+</svg>

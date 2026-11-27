@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">What each synchronous_commit level waits for, and what it cost</title>
+<desc id="d">A table of five levels with a horizontal bar for the median commit time on loopback with no apply delay: off 0.07 milliseconds, local 0.17, on 0.31, remote write 0.33, remote apply 0.41. Below, a callout says that with a 200 millisecond apply delay on the standby only remote apply changes, to 202 milliseconds.</desc>
+<defs></defs>
+<text x="20" y="46" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">off</text>
+<text x="20" y="66" font-size="13" text-anchor="start" style="fill:var(--muted)">nothing: returns before the WAL is flushed</text>
+<rect x="380" y="32" width="50" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="440" y="51" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.09 ms</text>
+<text x="20" y="102" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">local</text>
+<text x="20" y="122" font-size="13" text-anchor="start" style="fill:var(--muted)">WAL flushed on the primary</text>
+<rect x="380" y="88" width="111.111" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="501.111" y="107" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.20 ms</text>
+<text x="20" y="158" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">remote_write</text>
+<text x="20" y="178" font-size="13" text-anchor="start" style="fill:var(--muted)">also written by the standby, not flushed</text>
+<rect x="380" y="144" width="194.444" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="584.444" y="163" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.35 ms</text>
+<text x="20" y="214" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">on</text>
+<text x="20" y="234" font-size="13" text-anchor="start" style="fill:var(--muted)">also flushed on the standby</text>
+<rect x="380" y="200" width="194.444" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="584.444" y="219" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.35 ms</text>
+<text x="20" y="270" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">remote_apply</text>
+<text x="20" y="290" font-size="13" text-anchor="start" style="fill:var(--muted)">also replayed: visible to readers there</text>
+<rect x="380" y="256" width="222.222" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="612.222" y="275" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.40 ms</text>
+<rect x="20" y="316" width="680" height="62" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="360" y="343" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">With a 200 ms apply delay on the standby</text>
+<text x="360" y="362" font-size="14" text-anchor="middle" style="fill:var(--muted)">remote_apply: 203.05 ms. The other four levels: 0.09, 0.19, 0.37, 0.35 ms.</text>
+</svg>

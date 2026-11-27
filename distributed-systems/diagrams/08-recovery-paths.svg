@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">After losing two of three members, every recovery gives back less than was acknowledged</title>
+<desc id="d">Ten writes, 10 of them acknowledged. A snapshot was taken after the fifth. The surviving member was down for the last writes. Recovery A, forcing the survivor to become a one-member cluster, keeps what the survivor had. Recovery B, restoring the snapshot, keeps only what the snapshot had. Acknowledged writes that neither recovery has are lost, and the lecture's checker reports both histories as not linearizable.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Acknowledged writes</text>
+<rect x="150" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="174" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k01</text>
+<rect x="204" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="228" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k02</text>
+<rect x="258" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="282" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k03</text>
+<rect x="312" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="336" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k04</text>
+<rect x="366" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="390" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k05</text>
+<rect x="420" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="444" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k06</text>
+<rect x="474" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="498" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k07</text>
+<rect x="528" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="552" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k08</text>
+<rect x="582" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="606" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k09</text>
+<rect x="636" y="38" width="48" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="660" y="59.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k10</text>
+<line x1="417" y1="30" x2="417" y2="84" style="stroke:var(--accent);stroke-width:2.5" stroke-dasharray="6 4"/>
+<text x="423" y="94" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">snapshot after k05</text>
+<text x="20" y="148" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Survivor holds</text>
+<rect x="150" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="174" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k01</text>
+<rect x="204" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="228" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k02</text>
+<rect x="258" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="282" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k03</text>
+<rect x="312" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="336" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k04</text>
+<rect x="366" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="390" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k05</text>
+<rect x="420" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="444" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k06</text>
+<rect x="474" y="128" width="48" height="28" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="498" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k07</text>
+<rect x="528" y="128" width="48" height="28" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.0"/>
+<text x="552" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="582" y="128" width="48" height="28" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.0"/>
+<text x="606" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="636" y="128" width="48" height="28" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.0"/>
+<text x="660" y="146.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<text x="20" y="218" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Recovery A</text>
+<text x="20" y="236" font-size="13" text-anchor="start" style="fill:var(--muted)">force the survivor</text>
+<text x="20" y="308" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Recovery B</text>
+<text x="20" y="326" font-size="13" text-anchor="start" style="fill:var(--muted)">restore the snapshot</text>
+<rect x="150" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="174" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k01</text>
+<rect x="204" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="228" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k02</text>
+<rect x="258" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="282" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k03</text>
+<rect x="312" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="336" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k04</text>
+<rect x="366" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="390" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k05</text>
+<rect x="420" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="444" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k06</text>
+<rect x="474" y="200" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="498" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k07</text>
+<rect x="528" y="200" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="552" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k08</text>
+<rect x="582" y="200" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="606" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k09</text>
+<rect x="636" y="200" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="660" y="221.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k10</text>
+<rect x="150" y="290" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="174" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k01</text>
+<rect x="204" y="290" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="228" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k02</text>
+<rect x="258" y="290" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="282" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k03</text>
+<rect x="312" y="290" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="336" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k04</text>
+<rect x="366" y="290" width="48" height="34" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="390" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k05</text>
+<rect x="420" y="290" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="444" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k06</text>
+<rect x="474" y="290" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="498" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k07</text>
+<rect x="528" y="290" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="552" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k08</text>
+<rect x="582" y="290" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="606" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k09</text>
+<rect x="636" y="290" width="48" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.16"/>
+<text x="660" y="311.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k10</text>
+<text x="150" y="262" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">lost: k08, k09, k10</text>
+<text x="150" y="352" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">lost: k06, k07, k08, k09, k10</text>
+<text x="20" y="388" font-size="13" text-anchor="start" style="fill:var(--muted)">Acknowledged keys a recovered cluster lacks are dashed. Real etcd 3.7.4 run.</text>
+</svg>

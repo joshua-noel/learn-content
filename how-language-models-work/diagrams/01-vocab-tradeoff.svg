@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Sequence length against vocabulary size</title>
+<desc id="d">Three ways to split a 100-million-word German corpus: characters give 550 million tokens with 3,000 symbols; BPE gives 112 million tokens with 63,000 symbols; whole words give 100 million tokens with 1,750,000 symbols. Horizontal axis: vocabulary size on a log scale. Vertical axis: millions of tokens.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="90" y1="320" x2="690" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="90" y1="50" x2="90" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="90" y1="320" x2="90" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="90" y="344" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1K</text>
+<line x1="262.557" y1="320" x2="262.557" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="262.557" y="344" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">10K</text>
+<line x1="435.113" y1="320" x2="435.113" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="435.113" y="344" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">100K</text>
+<line x1="607.67" y1="320" x2="607.67" y2="326" stroke="var(--border)" stroke-width="1.5"/>
+<text x="607.67" y="344" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1M</text>
+<line x1="84" y1="320" x2="90" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="325" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="84" y1="230" x2="90" y2="230" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="235" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">200</text>
+<line x1="84" y1="140" x2="90" y2="140" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="145" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">400</text>
+<line x1="84" y1="50" x2="90" y2="50" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="55" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">600</text>
+<text x="690" y="364" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">distinct symbols in the vocabulary (log scale)</text>
+<text x="10" y="32" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Millions of tokens for the same text</text>
+<circle cx="172.33" cy="72.5" r="9" fill="var(--c3)" fill-opacity="0.55" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="186.33" y="58.5" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">characters: 550M tokens, 3,000 symbols</text>
+<circle cx="400.488" cy="269.6" r="9" fill="var(--accent)" fill-opacity="0.55" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="414.488" y="251.6" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">BPE: 112M tokens, 63,000 symbols</text>
+<circle cx="649.607" cy="275" r="9" fill="var(--c3)" fill-opacity="0.55" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="649.607" y="309" font-size="15" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor">words: 100M tokens, 1,750,000 symbols</text>
+</svg>

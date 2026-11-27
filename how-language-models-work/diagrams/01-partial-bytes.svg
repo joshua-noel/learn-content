@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="t d">
+<title id="t">One character, three byte tokens</title>
+<desc id="d">The Japanese character for cat is one character, three UTF-8 bytes, and in the cl100k_base vocabulary three separate tokens, so a single token can be a fragment of a character.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10" y="40" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Character</text>
+<rect x="190" y="18" width="60" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="220" y="45.48" font-size="22" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">猫</text>
+<text x="10" y="110" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">UTF-8 bytes</text>
+<rect x="190" y="88" width="76" height="40" rx="4" fill="var(--c4)" fill-opacity="0.2" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="228" y="113.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0xE7</text>
+<rect x="270" y="88" width="76" height="40" rx="4" fill="var(--c4)" fill-opacity="0.2" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="308" y="113.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0x8C</text>
+<rect x="350" y="88" width="76" height="40" rx="4" fill="var(--c4)" fill-opacity="0.2" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="388" y="113.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0xAB</text>
+<text x="10" y="180" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Token ids</text>
+<rect x="190" y="158" width="76" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="228" y="183.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">163</text>
+<rect x="270" y="158" width="76" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="308" y="183.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">234</text>
+<rect x="350" y="158" width="76" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="388" y="183.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">104</text>
+<line x1="220" y1="58" x2="228" y2="86" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="228" y1="128" x2="228" y2="156" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="220" y1="58" x2="308" y2="86" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="308" y1="128" x2="308" y2="156" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="220" y1="58" x2="388" y2="86" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="388" y1="128" x2="388" y2="156" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="10" y="232" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Decoding one of these tokens alone gives bytes that are not valid text.</text>
+</svg>

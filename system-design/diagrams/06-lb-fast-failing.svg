@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">Share of requests sent to one broken backend</title>
+<desc id="d">One backend of ten answers every request with an error after 1 millisecond. Fair share is 10 percent. Random sends 9.7 percent, round robin 10.0, least connections 40.5, power of two choices 17.5, and the two policies with an error penalty send none after the first errors.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Requests that reach the broken backend (fair share 10%)</text>
+<text x="20" y="71" font-size="14" text-anchor="start" style="fill:var(--fg)">Random</text>
+<rect x="290" y="52" width="87.3" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="391.3" y="71" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">9.7%</text>
+<text x="20" y="115" font-size="14" text-anchor="start" style="fill:var(--fg)">Round robin</text>
+<rect x="290" y="96" width="90" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="394" y="115" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">10.0%</text>
+<text x="20" y="159" font-size="14" text-anchor="start" style="fill:var(--fg)">Least connections</text>
+<rect x="290" y="140" width="364.5" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="668.5" y="159" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">40.5%</text>
+<text x="20" y="203" font-size="14" text-anchor="start" style="fill:var(--fg)">Power of two choices</text>
+<rect x="290" y="184" width="157.5" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="461.5" y="203" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">17.5%</text>
+<text x="20" y="247" font-size="14" text-anchor="start" style="fill:var(--fg)">Least connections + error penalty</text>
+<rect x="290" y="228" width="2" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="306" y="247" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.0%</text>
+<text x="20" y="291" font-size="14" text-anchor="start" style="fill:var(--fg)">Power of two + error penalty</text>
+<rect x="290" y="272" width="2" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="306" y="291" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.0%</text>
+<line x1="380" y1="46" x2="380" y2="316" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="20" y="338" font-size="13" text-anchor="start" style="fill:var(--muted)">Toy simulation of mine: 600 requests per second for 60 s, one seed.</text>
+</svg>

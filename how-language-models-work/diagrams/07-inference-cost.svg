@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Cheapest model for one loss target, by tokens served</title>
+<desc id="d">Horizontal bars of total compute, training plus serving, relative to the compute-optimal model, for five amounts of serving: none, 1e12, 1e13, 1e14 and 1e15 tokens. The relative cost is 1.00, 0.98, 0.71, 0.39 and 0.25. The cheapest model shrinks from 72 billion to 15 billion parameters and trains on 1.3 to 58 trillion tokens.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10" y="22" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Tokens served</text>
+<text x="240" y="22" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">relative total compute</text>
+<text x="710" y="22" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor" font-weight="600">best N, trained on D</text>
+<text x="10" y="74" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">none</text>
+<rect x="240" y="52" width="280" height="32" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="528" y="74" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">1.00</text>
+<text x="710" y="74" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">72B on 1.3T</text>
+<text x="10" y="132" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1e12 tokens</text>
+<rect x="240" y="110" width="274.4" height="32" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="522.4" y="132" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">0.98</text>
+<text x="710" y="132" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">57B on 1.7T</text>
+<text x="10" y="190" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1e13 tokens</text>
+<rect x="240" y="168" width="198.8" height="32" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="446.8" y="190" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">0.71</text>
+<text x="710" y="190" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">34B on 3.7T</text>
+<text x="10" y="248" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1e14 tokens</text>
+<rect x="240" y="226" width="109.2" height="32" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="357.2" y="248" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">0.39</text>
+<text x="710" y="248" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--accent)">21B on 13.1T</text>
+<text x="10" y="306" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1e15 tokens</text>
+<rect x="240" y="284" width="70" height="32" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="318" y="306" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">0.25</text>
+<text x="710" y="306" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">15B on 57.5T</text>
+<text x="10" y="366" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Chinchilla-style loss formula (Besiroglu et al. refit); serving costs 2N FLOPs per token. An illustration, extrapolated.</text>
+</svg>

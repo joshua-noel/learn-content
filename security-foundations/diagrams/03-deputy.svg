@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" font-family="system-ui, sans-serif">
+  <title>A name versus a handle: the confused deputy</title>
+  <desc>Two panels. In the first, a user asks for a thumbnail of a file by name. The API passes the name on, and the thumbnailer opens it with its own authority over the whole file store, so it can open a file the user may not read. In the second, the API first checks that the user may read the file, opens it, and gives the thumbnailer only that handle, so the thumbnailer has no authority to open any other file.</desc>
+  <defs><marker id="m-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">1. The deputy is given a name and uses its own authority</text>
+  <rect x="12" y="40" width="136" height="64" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="80" y="68.45" text-anchor="middle" font-size="14" fill="currentColor">User</text>
+  <text x="80" y="85.65" text-anchor="middle" font-size="13" fill="var(--muted)">asks for files/18</text>
+  <rect x="184" y="40" width="140" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="254" y="68.45" text-anchor="middle" font-size="14" fill="currentColor">API</text>
+  <text x="254" y="85.65" text-anchor="middle" font-size="13" fill="var(--muted)">passes the name on</text>
+  <rect x="366" y="40" width="164" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="448" y="68.45" text-anchor="middle" font-size="14" fill="currentColor">Thumbnailer</text>
+  <text x="448" y="85.65" text-anchor="middle" font-size="13" fill="var(--muted)">holds the whole store</text>
+  <rect x="572" y="40" width="136" height="64" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="640" y="68.45" text-anchor="middle" font-size="14" fill="currentColor">File store</text>
+  <text x="640" y="85.65" text-anchor="middle" font-size="13" fill="var(--muted)">files/18 opens</text>
+  <line x1="148" y1="72" x2="184" y2="72" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="324" y1="72" x2="366" y2="72" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="530" y1="72" x2="572" y2="72" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="12" y="128" text-anchor="start" font-size="13" fill="var(--muted)">Nobody asked whether this user may read file 18. The thumbnailer's own authority did the work.</text>
+  <line x1="12" y1="156" x2="708" y2="156" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="184" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2. The deputy is given a handle, and holds nothing else</text>
+  <rect x="12" y="204" width="136" height="64" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="80" y="232.45" text-anchor="middle" font-size="14" fill="currentColor">User</text>
+  <text x="80" y="249.65" text-anchor="middle" font-size="13" fill="var(--muted)">asks for files/18</text>
+  <rect x="184" y="204" width="140" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="254" y="232.45" text-anchor="middle" font-size="14" fill="currentColor">API</text>
+  <text x="254" y="249.65" text-anchor="middle" font-size="13" fill="var(--muted)">checks, then opens</text>
+  <rect x="366" y="204" width="164" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="448" y="232.45" text-anchor="middle" font-size="14" fill="currentColor">Thumbnailer</text>
+  <text x="448" y="249.65" text-anchor="middle" font-size="13" fill="var(--muted)">holds one handle</text>
+  <rect x="572" y="204" width="136" height="64" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="640" y="232.45" text-anchor="middle" font-size="14" fill="currentColor">Output</text>
+  <text x="640" y="249.65" text-anchor="middle" font-size="13" fill="var(--muted)">its own folder</text>
+  <line x1="148" y1="236" x2="184" y2="236" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="324" y1="236" x2="366" y2="236" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="530" y1="236" x2="572" y2="236" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="184" y="292" width="140" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="254" y="314.45" text-anchor="middle" font-size="14" fill="currentColor">Check</text>
+  <text x="254" y="331.65" text-anchor="middle" font-size="13" fill="var(--muted)">may she read 18?</text>
+  <line x1="254" y1="292" x2="254" y2="268" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <rect x="366" y="292" width="164" height="52" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="448" y="314.45" text-anchor="middle" font-size="14" fill="currentColor">Refused</text>
+  <text x="448" y="331.65" text-anchor="middle" font-size="13" fill="var(--muted)">no handle is made</text>
+  <line x1="324" y1="318" x2="366" y2="318" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="12" y="372" text-anchor="start" font-size="13" fill="var(--muted)">The handle both names the file and carries the permission. A different file needs a different handle.</text>
+</svg>

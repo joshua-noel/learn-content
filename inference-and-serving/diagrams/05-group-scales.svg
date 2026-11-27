@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img">
+<title>One scale for a whole row versus a scale per group</title>
+<desc>Three number lines. The first quantizes all eight weights with one 4-bit grid whose step is 0.1007. The second and third quantize two groups of four weights separately. The first group, spanning minus 0.35 to 0.91, has a step of 0.084. The second, spanning minus 0.60 to 0.31, has a step of 0.061. Finer grids give lower rounding error, at the cost of storing one scale and zero point per group.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="40" y="36" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">One group of 8: step 0.1007, rmse 0.0275</text>
+<line x1="40" y1="70" x2="690" y2="70" style="stroke:var(--muted);stroke-width:1.5;"/>
+<line x1="116.4705882352941" y1="70" x2="116.4705882352941" y2="75" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="116.4705882352941" y="90" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">-0.5</text>
+<line x1="307.6470588235294" y1="70" x2="307.6470588235294" y2="75" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="307.6470588235294" y="90" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0</text>
+<line x1="498.82352941176475" y1="70" x2="498.82352941176475" y2="75" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="498.82352941176475" y="90" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0.5</text>
+<line x1="690.0" y1="70" x2="690.0" y2="75" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="690.0" y="90" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">1</text>
+<line x1="76.70588235294116" y1="58" x2="76.70588235294116" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="115.19607843137254" y1="58" x2="115.19607843137254" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="153.6862745098039" y1="58" x2="153.6862745098039" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="192.17647058823528" y1="58" x2="192.17647058823528" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="230.66666666666663" y1="58" x2="230.66666666666663" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="269.156862745098" y1="58" x2="269.156862745098" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="307.6470588235294" y1="58" x2="307.6470588235294" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="346.1372549019608" y1="58" x2="346.1372549019608" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="384.62745098039215" y1="58" x2="384.62745098039215" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="423.1176470588236" y1="58" x2="423.1176470588236" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="461.6078431372549" y1="58" x2="461.6078431372549" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="500.09803921568624" y1="58" x2="500.09803921568624" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="538.5882352941176" y1="58" x2="538.5882352941176" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="577.078431372549" y1="58" x2="577.078431372549" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="615.5686274509803" y1="58" x2="615.5686274509803" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="654.0588235294117" y1="58" x2="654.0588235294117" y2="70" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="353.5294117647059" y1="46" x2="346.1372549019608" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="353.5" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="173.8235294117647" y1="46" x2="192.17647058823528" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="173.8" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="338.2352941176471" y1="46" x2="346.1372549019608" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="338.2" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="655.5882352941177" y1="46" x2="654.0588235294117" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="655.6" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="288.52941176470586" y1="46" x2="307.6470588235294" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="288.5" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="391.7647058823529" y1="46" x2="384.62745098039215" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="391.8" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="78.23529411764704" y1="46" x2="76.70588235294116" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="78.2" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="426.1764705882353" y1="46" x2="423.1176470588236" y2="58" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="426.2" cy="44" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<text x="40" y="136" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Group A (first 4): step 0.084</text>
+<line x1="40" y1="170" x2="690" y2="170" style="stroke:var(--muted);stroke-width:1.5;"/>
+<line x1="116.4705882352941" y1="170" x2="116.4705882352941" y2="175" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="116.4705882352941" y="190" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">-0.5</text>
+<line x1="307.6470588235294" y1="170" x2="307.6470588235294" y2="175" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="307.6470588235294" y="190" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0</text>
+<line x1="498.82352941176475" y1="170" x2="498.82352941176475" y2="175" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="498.82352941176475" y="190" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0.5</text>
+<line x1="690.0" y1="170" x2="690.0" y2="175" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="690.0" y="190" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">1</text>
+<line x1="179.17647058823528" y1="158" x2="179.17647058823528" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="211.2941176470588" y1="158" x2="211.2941176470588" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="243.41176470588235" y1="158" x2="243.41176470588235" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="275.52941176470586" y1="158" x2="275.52941176470586" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="307.6470588235294" y1="158" x2="307.6470588235294" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="339.7647058823529" y1="158" x2="339.7647058823529" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="371.88235294117646" y1="158" x2="371.88235294117646" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="403.99999999999994" y1="158" x2="403.99999999999994" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="436.1176470588236" y1="158" x2="436.1176470588236" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="468.23529411764713" y1="158" x2="468.23529411764713" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="500.3529411764706" y1="158" x2="500.3529411764706" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="532.4705882352941" y1="158" x2="532.4705882352941" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="564.5882352941176" y1="158" x2="564.5882352941176" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="596.7058823529412" y1="158" x2="596.7058823529412" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="628.8235294117648" y1="158" x2="628.8235294117648" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="660.9411764705883" y1="158" x2="660.9411764705883" y2="170" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="353.5294117647059" y1="146" x2="339.7647058823529" y2="158" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="353.5" cy="144" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="173.8235294117647" y1="146" x2="179.17647058823528" y2="158" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="173.8" cy="144" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="338.2352941176471" y1="146" x2="339.7647058823529" y2="158" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="338.2" cy="144" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="655.5882352941177" y1="146" x2="660.9411764705883" y2="158" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="655.6" cy="144" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<text x="40" y="236" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Group B (last 4): step 0.061. Together: rmse 0.0174</text>
+<line x1="40" y1="270" x2="690" y2="270" style="stroke:var(--muted);stroke-width:1.5;"/>
+<line x1="116.4705882352941" y1="270" x2="116.4705882352941" y2="275" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="116.4705882352941" y="290" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">-0.5</text>
+<line x1="307.6470588235294" y1="270" x2="307.6470588235294" y2="275" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="307.6470588235294" y="290" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0</text>
+<line x1="498.82352941176475" y1="270" x2="498.82352941176475" y2="275" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="498.82352941176475" y="290" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">0.5</text>
+<line x1="690.0" y1="270" x2="690.0" y2="275" style="stroke:var(--muted);stroke-width:1.5;"/>
+<text x="690.0" y="290" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">1</text>
+<line x1="75.68627450980394" y1="258" x2="75.68627450980394" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="98.88235294117648" y1="258" x2="98.88235294117648" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="122.07843137254902" y1="258" x2="122.07843137254902" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="145.27450980392155" y1="258" x2="145.27450980392155" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="168.47058823529412" y1="258" x2="168.47058823529412" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="191.66666666666666" y1="258" x2="191.66666666666666" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="214.86274509803923" y1="258" x2="214.86274509803923" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="238.0588235294118" y1="258" x2="238.0588235294118" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="261.2549019607843" y1="258" x2="261.2549019607843" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="284.4509803921569" y1="258" x2="284.4509803921569" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="307.6470588235294" y1="258" x2="307.6470588235294" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="330.84313725490193" y1="258" x2="330.84313725490193" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="354.0392156862745" y1="258" x2="354.0392156862745" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="377.2352941176471" y1="258" x2="377.2352941176471" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="400.43137254901956" y1="258" x2="400.43137254901956" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="423.6274509803921" y1="258" x2="423.6274509803921" y2="270" style="stroke:var(--c5);stroke-width:2.5;"/>
+<line x1="288.52941176470586" y1="246" x2="284.4509803921569" y2="258" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="288.5" cy="244" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="391.7647058823529" y1="246" x2="400.43137254901956" y2="258" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="391.8" cy="244" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="78.23529411764704" y1="246" x2="75.68627450980394" y2="258" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="78.2" cy="244" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+<line x1="426.1764705882353" y1="246" x2="423.6274509803921" y2="258" style="stroke:var(--muted);stroke-width:1;"/>
+<circle cx="426.2" cy="244" r="4.5" style="fill:var(--accent);stroke:var(--fg);stroke-width:1"/>
+</svg>

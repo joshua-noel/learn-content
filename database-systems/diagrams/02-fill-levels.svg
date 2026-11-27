@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t d">
+<title id="t">Index pages after different histories of the same 200,000 keys</title>
+<desc id="d">Top group: an index built by ascending inserts has 551 pages; the same keys inserted in random order give 636 to 664 pages. Bottom group: after deleting 90 percent of the rows and running vacuum the index still has 654 pages, and rebuilding it leaves 57.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Insert 200,000 keys</text>
+<text x="200" y="62" font-size="14" text-anchor="end" style="fill:var(--fg)">ascending keys</text>
+<rect x="210" y="43" width="338.471" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="556.471" y="63" font-size="14" text-anchor="start" style="fill:var(--fg)">551</text>
+<text x="200" y="100" font-size="14" text-anchor="end" style="fill:var(--fg)">random, seed 1</text>
+<rect x="210" y="81" width="399.9" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="617.9" y="101" font-size="14" text-anchor="start" style="fill:var(--fg)">651</text>
+<text x="200" y="138" font-size="14" text-anchor="end" style="fill:var(--fg)">random, seed 2</text>
+<rect x="210" y="119" width="390.686" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="608.686" y="139" font-size="14" text-anchor="start" style="fill:var(--fg)">636</text>
+<text x="200" y="176" font-size="14" text-anchor="end" style="fill:var(--fg)">random, seed 3</text>
+<rect x="210" y="157" width="407.886" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="625.886" y="177" font-size="14" text-anchor="start" style="fill:var(--fg)">664</text>
+<text x="20" y="218" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Then delete 90% of the rows (random keys)</text>
+<text x="200" y="254" font-size="14" text-anchor="end" style="fill:var(--fg)">before the delete</text>
+<rect x="210" y="235" width="401.743" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="619.743" y="255" font-size="14" text-anchor="start" style="fill:var(--fg)">654</text>
+<text x="200" y="292" font-size="14" text-anchor="end" style="fill:var(--fg)">after DELETE and VACUUM</text>
+<rect x="210" y="273" width="401.743" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="619.743" y="293" font-size="14" text-anchor="start" style="fill:var(--fg)">654</text>
+<text x="200" y="330" font-size="14" text-anchor="end" style="fill:var(--fg)">after REINDEX</text>
+<rect x="210" y="311" width="35.0143" height="28" rx="2" style="fill:var(--c2);stroke:none" fill-opacity="0.85"/>
+<text x="253.014" y="331" font-size="14" text-anchor="start" style="fill:var(--fg)">57</text>
+<text x="360" y="372" font-size="13" text-anchor="middle" style="fill:var(--muted)">Pages are 8 KB. Random order leaves pages about three quarters full.</text>
+<text x="360" y="392" font-size="13" text-anchor="middle" style="fill:var(--muted)">Deleted keys leave their pages allocated. Each bar is one run.</text>
+</svg>

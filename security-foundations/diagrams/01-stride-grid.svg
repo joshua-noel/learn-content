@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>STRIDE prompts per element type, with Parcel's counts</title>
+  <desc>A grid of the six STRIDE threats against four element types. Interactors get spoofing and repudiation. Data stores and data flows get tampering, information disclosure and denial of service. Processes get all six. Parcel has 2 interactors, 2 processes, 3 stores and 9 flows, which gives 4, 12, 9 and 27 prompts: 52 in all.</desc>
+  <text x="250" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">Interactor</text>
+  <text x="380" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">Process</text>
+  <text x="510" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">Data store</text>
+  <text x="640" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">Data flow</text>
+  <line x1="20" y1="46" x2="700" y2="46" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="69" text-anchor="start" font-size="14" fill="currentColor">Spoofing</text>
+  <circle cx="250" cy="64" r="9" fill="var(--c6)"/>
+  <circle cx="380" cy="64" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="82" x2="700" y2="82" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="105" text-anchor="start" font-size="14" fill="currentColor">Tampering</text>
+  <circle cx="380" cy="100" r="9" fill="var(--c6)"/>
+  <circle cx="510" cy="100" r="9" fill="var(--c6)"/>
+  <circle cx="640" cy="100" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="118" x2="700" y2="118" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="141" text-anchor="start" font-size="14" fill="currentColor">Repudiation</text>
+  <circle cx="250" cy="136" r="9" fill="var(--c6)"/>
+  <circle cx="380" cy="136" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="154" x2="700" y2="154" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="177" text-anchor="start" font-size="14" fill="currentColor">Information disclosure</text>
+  <circle cx="380" cy="172" r="9" fill="var(--c6)"/>
+  <circle cx="510" cy="172" r="9" fill="var(--c6)"/>
+  <circle cx="640" cy="172" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="190" x2="700" y2="190" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="213" text-anchor="start" font-size="14" fill="currentColor">Denial of service</text>
+  <circle cx="380" cy="208" r="9" fill="var(--c6)"/>
+  <circle cx="510" cy="208" r="9" fill="var(--c6)"/>
+  <circle cx="640" cy="208" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="226" x2="700" y2="226" stroke="var(--border)" stroke-width="1"/>
+  <text x="24" y="249" text-anchor="start" font-size="14" fill="currentColor">Elevation of privilege</text>
+  <circle cx="380" cy="244" r="9" fill="var(--c6)"/>
+  <line x1="20" y1="262" x2="700" y2="262" stroke="var(--border)" stroke-width="2"/>
+  <text x="24" y="285" text-anchor="start" font-size="14" fill="currentColor">Elements in Parcel</text>
+  <text x="24" y="317" text-anchor="start" font-size="14" fill="currentColor">Prompts: elements x threats</text>
+  <text x="250" y="285" text-anchor="middle" font-size="14" fill="currentColor">2</text>
+  <text x="250" y="317" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">2 x 2 = 4</text>
+  <text x="380" y="285" text-anchor="middle" font-size="14" fill="currentColor">2</text>
+  <text x="380" y="317" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">2 x 6 = 12</text>
+  <text x="510" y="285" text-anchor="middle" font-size="14" fill="currentColor">3</text>
+  <text x="510" y="317" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">3 x 3 = 9</text>
+  <text x="640" y="285" text-anchor="middle" font-size="14" fill="currentColor">9</text>
+  <text x="640" y="317" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">9 x 3 = 27</text>
+  <text x="700" y="350" text-anchor="end" font-size="16" font-weight="bold" fill="currentColor">Total: 52</text>
+</svg>

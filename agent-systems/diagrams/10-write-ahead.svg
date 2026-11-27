@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">One side-effecting step with write-ahead intent and approval, and the three places a crash can land</title>
+<desc id="d">Six boxes in order: the model proposes a call, the harness checks it against the user's intent, the plan and key are saved, a person approves if the tool needs it, the call runs with the key, the result is saved. Three numbered gaps mark where a crash can land and the list below says what the resumed run does in each case.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="4" y="70" width="112" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="60" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Model</text>
+<text x="60" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">proposes</text>
+<line x1="116" y1="101" x2="122" y2="101" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="124" y="70" width="112" height="62" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="180" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Check</text>
+<text x="180" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">vs the intent</text>
+<line x1="236" y1="101" x2="242" y2="101" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="244" y="70" width="112" height="62" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Save plan</text>
+<text x="300" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">and the key</text>
+<line x1="356" y1="101" x2="362" y2="101" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="364" y="70" width="112" height="62" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="420" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Approve</text>
+<text x="420" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">if required</text>
+<line x1="476" y1="101" x2="482" y2="101" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="484" y="70" width="112" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="540" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Execute</text>
+<text x="540" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">with the key</text>
+<line x1="596" y1="101" x2="602" y2="101" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="604" y="70" width="112" height="62" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="660" y="97.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Save result</text>
+<text x="660" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">clear the plan</text>
+<circle cx="240" cy="44" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="240" y="49" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<line x1="240" y1="57" x2="240" y2="100" style="stroke:var(--c6);stroke-width:1.5" stroke-dasharray="6 4"/>
+<circle cx="480" cy="44" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="480" y="49" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<line x1="480" y1="57" x2="480" y2="100" style="stroke:var(--c6);stroke-width:1.5" stroke-dasharray="6 4"/>
+<circle cx="600" cy="44" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="600" y="49" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<line x1="600" y1="57" x2="600" y2="100" style="stroke:var(--c6);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="10" y="28" font-size="13" text-anchor="start" style="fill:var(--muted)">Crash windows:</text>
+<circle cx="32" cy="192" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="32" y="197" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="60" y="188" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Before the plan is saved</text>
+<text x="60" y="208" font-size="13" text-anchor="start" style="fill:var(--muted)">Nothing happened outside. Ask the model again.</text>
+<circle cx="32" cy="250" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="32" y="255" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="60" y="246" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Plan saved, call not made</text>
+<text x="60" y="266" font-size="13" text-anchor="start" style="fill:var(--muted)">Wait for approval if needed, then run the saved call. Do not ask the model.</text>
+<circle cx="32" cy="308" r="13" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="32" y="313" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="60" y="304" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Call made, result not saved</text>
+<text x="60" y="324" font-size="13" text-anchor="start" style="fill:var(--muted)">Look up the result by the key. If unsure, repeat with the same key.</text>
+<text x="360" y="350" font-size="13" text-anchor="middle" style="fill:var(--muted)">The key comes from the business intent and is on disk before the call.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-labelledby="t d">
+<title id="t">The slowest insert of a writer while an index is built</title>
+<desc id="d">Two horizontal bars. With a plain CREATE INDEX the slowest insert took 566 milliseconds and 27 inserts completed. With CREATE INDEX CONCURRENTLY the slowest insert took 63 milliseconds and 49 inserts completed. The builds took 0.56 and 0.55 seconds.</desc>
+<defs></defs>
+<text x="20" y="52" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">CREATE INDEX</text>
+<text x="20" y="72" font-size="13" text-anchor="start" style="fill:var(--muted)">build 0.56 s, 27 inserts</text>
+<rect x="270" y="34" width="300" height="36" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="580" y="58" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">566 ms</text>
+<text x="20" y="128" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">CREATE INDEX CONCURRENTLY</text>
+<text x="20" y="148" font-size="13" text-anchor="start" style="fill:var(--muted)">build 0.55 s, 49 inserts</text>
+<rect x="270" y="110" width="33.4748" height="36" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="313.475" y="134" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">63 ms</text>
+<text x="360" y="214" font-size="13" text-anchor="middle" style="fill:var(--muted)">A writer inserts one row every 20 ms. The bar is its slowest insert.</text>
+<text x="360" y="236" font-size="13" text-anchor="middle" style="fill:var(--muted)">The alert color is the blocked writer. One run, PostgreSQL 16.2.</text>
+</svg>

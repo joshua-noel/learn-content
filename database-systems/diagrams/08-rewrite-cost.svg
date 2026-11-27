@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Time taken by seven ALTER TABLE forms on a table of 1,000,000 rows</title>
+<desc id="d">Seven horizontal bars. ADD COLUMN, no default: 0 milliseconds. ADD COLUMN, constant default: 0 milliseconds. ADD COLUMN, volatile default: 2722 milliseconds, table rewritten. ALTER COLUMN TYPE varchar(20) to (40): 0 milliseconds. ALTER COLUMN TYPE int to bigint: 3167 milliseconds, table rewritten. SET NOT NULL on a column: 166 milliseconds. DROP COLUMN: 0 milliseconds.</desc>
+<defs></defs>
+<text x="20" y="44" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ADD COLUMN, no default</text>
+<rect x="300" y="26" width="3" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="313" y="46" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0 ms</text>
+<text x="20" y="88" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ADD COLUMN, constant default</text>
+<rect x="300" y="70" width="3" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="313" y="90" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0 ms</text>
+<text x="20" y="132" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ADD COLUMN, volatile default</text>
+<rect x="300" y="114" width="197.682" height="28" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="507.682" y="134" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2,722 ms  rewritten</text>
+<text x="20" y="176" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ALTER COLUMN TYPE varchar(20) to (40)</text>
+<rect x="300" y="158" width="3" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="313" y="178" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0 ms</text>
+<text x="20" y="220" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ALTER COLUMN TYPE int to bigint</text>
+<rect x="300" y="202" width="230" height="28" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="540" y="222" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3,167 ms  rewritten</text>
+<text x="20" y="264" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">SET NOT NULL on a column</text>
+<rect x="300" y="246" width="12.0556" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="322.056" y="266" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">166 ms</text>
+<text x="20" y="308" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">DROP COLUMN</text>
+<rect x="300" y="290" width="3" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="313" y="310" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0 ms</text>
+<text x="360" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">A bar in the alert color rewrote the table. One run, PostgreSQL 16.2.</text>
+</svg>

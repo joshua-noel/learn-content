@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Three replicas apply the same log at different speeds and end in the same state</title>
+<desc id="d">A row of eight log entries, the same on every replica. Below it, three replicas have each applied a different prefix of the log at one moment: the first has applied three entries, the second seven and the third four. Applied entries are filled, entries not yet applied are outlined. Each replica's current state is the result of applying exactly its prefix, in order. When all have applied all eight, all hold the same state.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Log</text>
+<text x="20" y="46" font-size="13" text-anchor="start" style="fill:var(--muted)">same on all</text>
+<rect x="112" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="149" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="149" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">put a 1</text>
+<rect x="188" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="225" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="225" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">put b 5</text>
+<rect x="264" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="301" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="301" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">inc a 2</text>
+<rect x="340" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="377" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="377" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">del b</text>
+<rect x="416" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="453" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<text x="453" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">put c 7</text>
+<rect x="492" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="529" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6</text>
+<text x="529" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">inc c 1</text>
+<rect x="568" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="605" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7</text>
+<text x="605" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">put b 9</text>
+<rect x="644" y="12" width="74" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="681" y="29.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">8</text>
+<text x="681" y="47.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">inc a 10</text>
+<text x="20" y="118" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Replica 1</text>
+<rect x="112" y="100" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="188" y="100" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="264" y="100" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="340" y="100" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="416" y="100" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="492" y="100" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="568" y="100" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="644" y="100" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="337" y1="92" x2="337" y2="122" style="stroke:var(--accent);stroke-width:3"/>
+<text x="112" y="140" font-size="13" text-anchor="start" style="fill:var(--fg)">applied 3 of 8: state {a:3, b:5}</text>
+<text x="20" y="188" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Replica 2</text>
+<rect x="112" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="188" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="264" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="340" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="416" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="492" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="568" y="170" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="644" y="170" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="641" y1="162" x2="641" y2="192" style="stroke:var(--accent);stroke-width:3"/>
+<text x="112" y="210" font-size="13" text-anchor="start" style="fill:var(--fg)">applied 7 of 8: state {a:3, b:9, c:8}</text>
+<text x="20" y="258" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Replica 3</text>
+<rect x="112" y="240" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="188" y="240" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="264" y="240" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="340" y="240" width="74" height="12" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<rect x="416" y="240" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="492" y="240" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="568" y="240" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="644" y="240" width="74" height="12" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="413" y1="232" x2="413" y2="262" style="stroke:var(--accent);stroke-width:3"/>
+<text x="112" y="280" font-size="13" text-anchor="start" style="fill:var(--fg)">applied 4 of 8: state {a:3}</text>
+<text x="20" y="322" font-size="13" text-anchor="start" style="fill:var(--muted)">Filled: applied. Outlined: in the log, not applied yet. The vertical mark is the applied index.</text>
+<text x="20" y="342" font-size="13" text-anchor="start" style="fill:var(--muted)">My replay, seed 8, after tick 4. By tick 6 all three have applied all 8 and hold the same state.</text>
+</svg>

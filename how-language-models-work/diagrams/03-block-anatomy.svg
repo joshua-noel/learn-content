@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">One Transformer block</title>
+<desc id="d">Left to right: a vector per token enters. Sub-layer 1 normalizes, then attention mixes information across positions, and the result is added back to the input. Sub-layer 2 normalizes, then a feed-forward network transforms each position on its own, and the result is added back. The output has the same shape as the input.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="140" width="80" height="60" rx="6" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="50" y="168" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">x</text>
+<text x="50" y="190" font-size="13" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">n × d</text>
+<rect x="112" y="140" width="52" height="60" rx="6" fill="var(--surface)" fill-opacity="0.22" stroke="var(--surface)" stroke-width="1.5"/>
+<text x="138" y="175" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">norm</text>
+<rect x="188" y="140" width="118" height="60" rx="6" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="247" y="175" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">attention</text>
+<circle cx="338" cy="170" r="15" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="338" y="176" font-size="20" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">+</text>
+<rect x="370" y="140" width="52" height="60" rx="6" fill="var(--surface)" fill-opacity="0.22" stroke="var(--surface)" stroke-width="1.5"/>
+<text x="396" y="175" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">norm</text>
+<rect x="446" y="140" width="118" height="60" rx="6" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="505" y="175" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">FFN</text>
+<circle cx="596" cy="170" r="15" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="596" y="176" font-size="20" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">+</text>
+<rect x="630" y="140" width="80" height="60" rx="6" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="670" y="168" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">y</text>
+<text x="670" y="190" font-size="13" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">n × d</text>
+<line x1="92" y1="170" x2="110" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="166" y1="170" x2="186" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="308" y1="170" x2="321" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="354" y1="170" x2="368" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="424" y1="170" x2="444" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="566" y1="170" x2="579" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="612" y1="170" x2="628" y2="170" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 100,170 L 100,100 L 338,100 L 338,153" stroke="var(--c3)" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<path d="M 346,170 L 346,76 L 596,76 L 596,153" stroke="var(--c3)" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<text x="220" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">skip: add the input back</text>
+<text x="470" y="68" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">skip: add the input back</text>
+<text x="247" y="224" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Sub-layer 1</text>
+<text x="247" y="244" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">mixes positions</text>
+<text x="505" y="224" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Sub-layer 2</text>
+<text x="505" y="244" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">each position alone</text>
+<text x="10" y="290" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">n = tokens in the context, d = width of the vector for each token.</text>
+</svg>

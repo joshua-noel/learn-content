@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" role="img" aria-labelledby="t d">
+<title id="t">A frozen leader is replaced; on waking it learns the higher term and steps down</title>
+<desc id="d">Three servers over time. The leader S1 of term 1 freezes. After an election timeout S2 wins term 2 with the vote of S3 and commits a write. S1 wakes still believing it leads term 1. The first message it receives carries term 2, so it reverts to follower and catches up. The times are illustrative, not measured.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="95" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">S1</text>
+<line x1="130" y1="90" x2="700" y2="90" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="20" y="195" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">S2</text>
+<line x1="130" y1="190" x2="700" y2="190" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="20" y="295" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">S3</text>
+<line x1="130" y1="290" x2="700" y2="290" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="20" y="112" font-size="13" text-anchor="start" style="fill:var(--muted)">leader of term 1</text>
+<rect x="225" y="82" width="285" height="16" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="367.5" y="68" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">frozen: does not know it</text>
+<circle cx="301" cy="190" r="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="301" y="172" font-size="13" text-anchor="middle" style="fill:var(--fg)">timeout</text>
+<line x1="310.5" y1="198" x2="320" y2="282" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="305.75" y="250" font-size="13" text-anchor="end" style="fill:var(--fg)">vote for me, term 2</text>
+<circle cx="320" cy="290" r="7" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="320" y="314" font-size="13" text-anchor="middle" style="fill:var(--fg)">votes yes</text>
+<circle cx="377" cy="190" r="9" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="377" y="218" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">leads term 2</text>
+<rect x="424.5" y="172" width="70" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="459.5" y="195" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">write y</text>
+<text x="459.5" y="242" font-size="13" text-anchor="middle" style="fill:var(--fg)">committed on S2, S3</text>
+<circle cx="510" cy="90" r="9" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.5"/>
+<text x="514" y="124" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">wakes: term 1</text>
+<line x1="557.5" y1="182" x2="595.5" y2="100" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="553.5" y="148" font-size="13" text-anchor="end" style="fill:var(--fg)">heartbeat, term 2</text>
+<rect x="130" y="346" width="570" height="50" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="415" y="367" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">S1 reverts to follower, then catches up</text>
+<text x="415" y="385" font-size="13" text-anchor="middle" style="fill:var(--muted)">with the log it missed</text>
+<rect x="20" y="404" width="680" height="40" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="360" y="429" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Until that message, S1 must not answer a read from its own state.</text>
+</svg>

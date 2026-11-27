@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" font-family="system-ui, sans-serif">
+  <title>Layers of isolation around an agent tool process</title>
+  <desc>Nested boundaries around one untrusted tool process. From the inside out: a seccomp filter limits which system calls it can make, namespaces limit what it can see, a cgroup limits how much it can use, and a virtual machine or user-space kernel gives it a separate kernel. The host machine is outside everything.</desc>
+  <defs></defs>
+  <rect x="8" y="8" width="704" height="408" rx="8" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="20" y="32" text-anchor="start" font-size="14" fill="currentColor" font-weight="700">Host machine and its kernel</text>
+  <rect x="36" y="44" width="648" height="336" rx="8" fill="none" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="48" y="68" text-anchor="start" font-size="14" fill="currentColor" font-weight="700">Separate kernel (microVM or user-space kernel): whose kernel does it ask?</text>
+  <rect x="64" y="82" width="592" height="262" rx="8" fill="none" stroke="var(--c5)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="76" y="106" text-anchor="start" font-size="14" fill="currentColor" font-weight="700">Cgroup: how much can it use? Memory, CPU time, process count.</text>
+  <rect x="92" y="120" width="536" height="190" rx="8" fill="none" stroke="var(--c2)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="104" y="144" text-anchor="start" font-size="14" fill="currentColor" font-weight="700">Namespaces: what can it see? Files, processes, network, users.</text>
+  <rect x="120" y="158" width="480" height="120" rx="8" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="132" y="182" text-anchor="start" font-size="14" fill="currentColor" font-weight="700">Seccomp filter: which system calls may it make?</text>
+  <rect x="240" y="204" width="240" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="360.0" y="227.9" text-anchor="middle" font-size="14" fill="currentColor">Tool process</text>
+  <text x="360.0" y="245.9" text-anchor="middle" font-size="14" fill="currentColor">untrusted code</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Silence from a frozen server and from a crashed server look the same</title>
+<desc id="d">Two timelines of heartbeats from a server, one every tenth of a second. In the top timeline the server freezes for one and a half seconds and then resumes, sending the heartbeats it missed all at once. In the bottom timeline the server crashes and sends nothing more. A monitor with a timeout of one second declares the server dead at the same moment in both, because it sees the same silence.</desc>
+<defs></defs>
+<text x="20" y="89" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Frozen</text>
+<text x="20" y="108" font-size="13" text-anchor="start" style="fill:var(--muted)">wakes at 2.55 s</text>
+<line x1="150" y1="106" x2="703.5" y2="106" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="20" y="209" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Crashed</text>
+<text x="20" y="228" font-size="13" text-anchor="start" style="fill:var(--muted)">never sends again</text>
+<line x1="150" y1="226" x2="703.5" y2="226" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="150" y1="68" x2="150" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="150" y1="188" x2="150" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="163.5" y1="68" x2="163.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="163.5" y1="188" x2="163.5" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="177" y1="68" x2="177" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="177" y1="188" x2="177" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="190.5" y1="68" x2="190.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="190.5" y1="188" x2="190.5" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="204" y1="68" x2="204" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="204" y1="188" x2="204" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="217.5" y1="68" x2="217.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="217.5" y1="188" x2="217.5" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="231" y1="68" x2="231" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="231" y1="188" x2="231" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="244.5" y1="68" x2="244.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="244.5" y1="188" x2="244.5" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="258" y1="68" x2="258" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="258" y1="188" x2="258" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="271.5" y1="68" x2="271.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="271.5" y1="188" x2="271.5" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="285" y1="68" x2="285" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="285" y1="188" x2="285" y2="226" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="501" y1="68" x2="501" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="514.5" y1="68" x2="514.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="528" y1="68" x2="528" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="541.5" y1="68" x2="541.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="555" y1="68" x2="555" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="568.5" y1="68" x2="568.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="582" y1="68" x2="582" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="595.5" y1="68" x2="595.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="609" y1="68" x2="609" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="622.5" y1="68" x2="622.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="636" y1="68" x2="636" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="649.5" y1="68" x2="649.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="663" y1="68" x2="663" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="676.5" y1="68" x2="676.5" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="690" y1="68" x2="690" y2="106" style="stroke:var(--c4);stroke-width:3"/>
+<line x1="494.25" y1="54" x2="494.25" y2="106" style="stroke:var(--c4);stroke-width:5"/>
+<text x="504.25" y="46" font-size="13" text-anchor="start" style="fill:var(--fg)">15 late heartbeats</text>
+<text x="504.25" y="62" font-size="13" text-anchor="start" style="fill:var(--fg)">arrive together</text>
+<rect x="291.75" y="100" width="202.5" height="6" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="406" y="130" font-size="13" text-anchor="end" style="fill:var(--fg)">frozen for 1.5 s</text>
+<circle cx="420" cy="106" r="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.95"/>
+<text x="434" y="130" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeout: declared dead</text>
+<circle cx="420" cy="226" r="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.95"/>
+<text x="434" y="250" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeout: declared dead</text>
+<text x="360" y="270" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Same silence, same verdict, one of them wrong.</text>
+<text x="150" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">0 s</text>
+<text x="285" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">1 s</text>
+<text x="420" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">2 s</text>
+<text x="555" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">3 s</text>
+<text x="690" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">4 s</text>
+</svg>

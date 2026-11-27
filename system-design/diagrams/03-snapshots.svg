@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Snapshots: what two readers see when a writer commits</title>
+<desc id="d">A timeline with a writer that inserts and commits a third row. A reader at Repeatable Read counts 2 before and 2 after. A reader at Read Committed counts 2 before and 3 after.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<text x="20" y="28" font-size="14" text-anchor="start" style="fill:var(--muted)">Time goes left to right</text>
+<line x1="410" y1="40" x2="410" y2="380" style="stroke:var(--c5);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="418" y="56" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c5)">writer commits row 3</text>
+<text x="20" y="100" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Writer</text>
+<rect x="250" y="78" width="160" height="40" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="330.0" y="103.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">INSERT row 3</text>
+<rect x="412" y="78" width="70" height="40" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="447.0" y="103.0" font-size="13" text-anchor="middle" font-weight="bold" style="fill:currentColor">COMMIT</text>
+<text x="20" y="160" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Reader at Repeatable Read</text>
+<line x1="200" y1="170" x2="690" y2="170" style="stroke:var(--border);stroke-width:2"/>
+<rect x="210" y="182" width="150" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285.0" y="207.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">count = 2</text>
+<rect x="500" y="182" width="150" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="575.0" y="207.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">count = 2</text>
+<text x="285" y="240" font-size="13" text-anchor="middle" style="fill:var(--muted)">first query</text>
+<text x="575" y="240" font-size="13" text-anchor="middle" style="fill:var(--muted)">second query</text>
+<text x="20" y="270" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Reader at Read Committed</text>
+<line x1="200" y1="280" x2="690" y2="280" style="stroke:var(--border);stroke-width:2"/>
+<rect x="210" y="292" width="150" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="285.0" y="317.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">count = 2</text>
+<rect x="500" y="292" width="150" height="40" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="575.0" y="317.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">count = 3</text>
+<text x="285" y="350" font-size="13" text-anchor="middle" style="fill:var(--muted)">first query</text>
+<text x="575" y="350" font-size="13" text-anchor="middle" style="fill:var(--muted)">second query</text>
+<text x="575" y="150" font-size="13" text-anchor="middle" style="fill:var(--muted)">same snapshot as the first query</text>
+<text x="575" y="262" font-size="13" text-anchor="middle" style="fill:var(--muted)">new snapshot for each statement</text>
+<text x="360" y="390" font-size="14" text-anchor="middle" style="fill:var(--muted)">Neither reader waited for the writer.</text>
+</svg>

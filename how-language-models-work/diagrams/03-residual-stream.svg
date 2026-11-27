@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Size of the residual stream and of each sub-layer's write, by block</title>
+<desc id="d">Line chart for GPT-2 small on a 23-token passage. The average vector length of the stream grows from 5 at the input to 254 at block 12. Attention and feed-forward outputs are each between 9 and 100 for most blocks, and the last block's attention writes 253.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="320" x2="690" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="40" x2="70" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="64" y1="305.529" x2="70" y2="305.529" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="310.529" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">5</text>
+<line x1="64" y1="260.576" x2="70" y2="260.576" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="265.576" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">10</text>
+<line x1="64" y1="215.624" x2="70" y2="215.624" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="220.624" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">20</text>
+<line x1="64" y1="156.2" x2="70" y2="156.2" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="161.2" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">50</text>
+<line x1="64" y1="111.248" x2="70" y2="111.248" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="116.248" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">100</text>
+<line x1="64" y1="66.2954" x2="70" y2="66.2954" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="71.2954" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">200</text>
+<text x="70" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="126.364" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">2</text>
+<text x="182.727" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">3</text>
+<text x="239.091" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">4</text>
+<text x="295.455" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">5</text>
+<text x="351.818" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">6</text>
+<text x="408.182" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">7</text>
+<text x="464.545" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">8</text>
+<text x="520.909" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">9</text>
+<text x="577.273" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">10</text>
+<text x="633.636" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">11</text>
+<text x="690" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">12</text>
+<text x="690" y="366" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">block number</text>
+<text x="10" y="28" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Average vector length (L2 norm), tokens 2 onward, log scale</text>
+<path d="M70.0,305.6 L126.4,150.2 L182.7,148.0 L239.1,142.8 L295.5,138.4 L351.8,133.4 L408.2,126.4 L464.5,119.0 L520.9,108.6 L577.3,95.8 L633.6,81.6 L690.0,50.9" stroke="var(--c3)" stroke-width="3" fill="none"/>
+<circle cx="70" cy="305.574" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="126.364" cy="150.161" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="182.727" cy="147.954" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="239.091" cy="142.756" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="295.455" cy="138.432" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="351.818" cy="133.422" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="408.182" cy="126.381" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="464.545" cy="118.969" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="520.909" cy="108.585" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="577.273" cy="95.824" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="633.636" cy="81.5679" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<circle cx="690" cy="50.869" r="4" fill="var(--c3)" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="194" y="123.954" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">stream entering the block</text>
+<path d="M70.0,187.3 L126.4,260.2 L182.7,242.3 L239.1,233.2 L295.5,227.3 L351.8,215.1 L408.2,206.7 L464.5,193.1 L520.9,181.7 L577.3,164.2 L633.6,112.4 L690.0,116.3" stroke="var(--c4)" stroke-width="3" fill="none"/>
+<circle cx="70" cy="187.311" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="126.364" cy="260.235" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="182.727" cy="242.265" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="239.091" cy="233.176" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="295.455" cy="227.252" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="351.818" cy="215.057" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="408.182" cy="206.689" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="464.545" cy="193.136" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="520.909" cy="181.662" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="577.273" cy="164.222" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="633.636" cy="112.409" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="690" cy="116.3" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="351.818" y="183.147" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">feed-forward output</text>
+<path d="M70.0,189.7 L126.4,262.0 L182.7,268.6 L239.1,268.6 L295.5,263.2 L351.8,245.8 L408.2,245.1 L464.5,228.0 L520.9,210.1 L577.3,227.8 L633.6,189.1 L690.0,51.0" stroke="var(--c4)" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<circle cx="70" cy="189.679" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="126.364" cy="262.036" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="182.727" cy="268.556" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="239.091" cy="268.634" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="295.455" cy="263.241" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="351.818" cy="245.762" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="408.182" cy="245.124" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="464.545" cy="228.042" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="520.909" cy="210.107" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="577.273" cy="227.815" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="633.636" cy="189.085" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<circle cx="690" cy="51.041" r="4" fill="var(--c4)" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="306.727" y="293.241" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">attention output (dashed)</text>
+</svg>

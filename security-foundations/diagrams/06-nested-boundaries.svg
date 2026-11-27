@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui, sans-serif">
+  <title>Nested boundaries, and what each one shares with the outside</title>
+  <desc>Five nested boxes, outermost first. A separate machine shares the network. Inside it a virtual machine shares the hypervisor and its device code. Inside that a container, made from namespaces, cgroups and its own root file system, shares the kernel. Inside that a process under its own user shares the kernel and the file system. At the center is the thumbnailer, the part to assume is compromised. Each dashed outline is a trust boundary.</desc>
+  <rect x="12" y="8" width="696" height="364" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="24" y="28" text-anchor="start" font-size="13" fill="var(--muted)">Separate machine: shares the network</text>
+  <rect x="36" y="50" width="648" height="292" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="48" y="70" text-anchor="start" font-size="13" fill="var(--muted)">Virtual machine: shares the hypervisor and its device code</text>
+  <rect x="60" y="92" width="600" height="220" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="72" y="112" text-anchor="start" font-size="13" fill="var(--muted)">Container (namespaces, cgroups, own root): shares the kernel</text>
+  <rect x="84" y="134" width="552" height="148" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="96" y="154" text-anchor="start" font-size="13" fill="var(--muted)">Process under its own user: shares the kernel and the file system</text>
+  <rect x="210" y="190" width="300" height="70" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="360" y="221.45" text-anchor="middle" font-size="14" fill="currentColor">Thumbnailer</text>
+  <text x="360" y="238.65" text-anchor="middle" font-size="13" fill="var(--muted)">assume it is compromised</text>
+</svg>

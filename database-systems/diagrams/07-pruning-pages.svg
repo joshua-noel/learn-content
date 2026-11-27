@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" role="img" aria-labelledby="t d">
+<title id="t">Pages read by one month of sales, three ways</title>
+<desc id="d">Three horizontal bars on a logarithmic axis. Partitioned with pruning: 752 pages from 1 table. Partitioned without pruning: 8,830 pages from 12 tables. One ordinary table: 102,424 page visits through an index scan. The pruned bar is highlighted.</desc>
+<defs></defs>
+<line x1="304.031" y1="30" x2="304.031" y2="214" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="304.031" y="232" font-size="13" text-anchor="middle" style="fill:var(--muted)">1,000</text>
+<line x1="407.364" y1="30" x2="407.364" y2="214" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="407.364" y="232" font-size="13" text-anchor="middle" style="fill:var(--muted)">10,000</text>
+<line x1="510.697" y1="30" x2="510.697" y2="214" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="510.697" y="232" font-size="13" text-anchor="middle" style="fill:var(--muted)">100,000</text>
+<text x="20" y="64" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">partitioned, pruning on</text>
+<text x="20" y="81" font-size="13" text-anchor="start" style="fill:var(--muted)">1 table read</text>
+<rect x="250" y="48" width="41.24" height="32" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<rect x="247" y="45" width="47.24" height="38" rx="4" style="fill:none;stroke:var(--accent);stroke-width:2.5"/>
+<text x="301.24" y="70" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">752 pages</text>
+<text x="20" y="122" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">partitioned, pruning off</text>
+<text x="20" y="139" font-size="13" text-anchor="start" style="fill:var(--muted)">12 tables read</text>
+<rect x="250" y="106" width="151.78" height="32" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="411.78" y="128" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">8,830 pages</text>
+<text x="20" y="180" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">one ordinary table</text>
+<text x="20" y="197" font-size="13" text-anchor="start" style="fill:var(--muted)">1 table read</text>
+<rect x="250" y="164" width="261.772" height="32" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="501.772" y="186" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">102,424 pages</text>
+<text x="360" y="262" font-size="13" text-anchor="middle" style="fill:var(--muted)">Logarithmic axis: each gridline is ten times the one before.</text>
+<text x="360" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">Buffers touched, one run. The ordinary table used an index scan: every row a page visit.</text>
+</svg>

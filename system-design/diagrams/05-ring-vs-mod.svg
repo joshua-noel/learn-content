@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Keys that move when a fifth node is added</title>
+<desc id="d">Three bars for 100,000 keys going from four to five nodes. Hash modulo N moves 80.1 percent. A ring with 100 points per node moves 22.1 percent in this run. A fixed set of 1,024 partitions moves 19.9 percent, which is the new node's share.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Share of 100,000 keys that change owner (4 nodes to 5)</text>
+<text x="20" y="72" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">hash(key) mod N</text>
+<rect x="20" y="82" width="480.6" height="30" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="508.6" y="104" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">80.1%</text>
+<text x="20" y="150" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Ring, 100 points per node</text>
+<rect x="20" y="160" width="132.6" height="30" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="160.6" y="182" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">22.1%</text>
+<text x="20" y="228" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1,024 fixed partitions and a table</text>
+<rect x="20" y="238" width="119.4" height="30" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="147.4" y="260" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">19.9%</text>
+<text x="20" y="322" font-size="13" text-anchor="start" style="fill:var(--muted)">The new node’s fair share is 20%. Same keys and hash; one run each.</text>
+</svg>

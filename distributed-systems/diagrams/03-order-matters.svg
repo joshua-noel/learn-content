@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">The same four commands in a different order give a different state</title>
+<desc id="d">Two rows of four commands applied to one register. In the first order, set 10, add 5, multiply by 2, add 1 gives 10, 15, 30, 31. With the second and third commands swapped, set 10, multiply by 2, add 5, add 1 gives 10, 20, 25, 26. Across all 24 orders of the four commands there are 13 different final values, so replicas must agree on the order and not only on the commands.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="42" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Log order</text>
+<rect x="20" y="50" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="95" y="75" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">set 10</text>
+<text x="95" y="112" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 10</text>
+<line x1="170" y1="70" x2="192" y2="70" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="192" y="50" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="267" y="75" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">add 5</text>
+<text x="267" y="112" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 15</text>
+<line x1="342" y1="70" x2="364" y2="70" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="364" y="50" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="439" y="75" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">multiply by 2</text>
+<text x="439" y="112" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 30</text>
+<line x1="514" y1="70" x2="536" y2="70" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="536" y="50" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="611" y="75" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">add 1</text>
+<text x="611" y="112" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 31</text>
+<text x="20" y="152" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Two commands swapped</text>
+<rect x="20" y="160" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="95" y="185" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">set 10</text>
+<text x="95" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 10</text>
+<line x1="170" y1="180" x2="192" y2="180" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="192" y="160" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="267" y="185" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">multiply by 2</text>
+<text x="267" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 20</text>
+<line x1="342" y1="180" x2="364" y2="180" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="364" y="160" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="439" y="185" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">add 5</text>
+<text x="439" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 25</text>
+<line x1="514" y1="180" x2="536" y2="180" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="536" y="160" width="150" height="40" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="611" y="185" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">add 1</text>
+<text x="611" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">x = 26</text>
+<rect x="20" y="262" width="680" height="54" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="360" y="285" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">All 24 orders of these four commands give 13 different final values.</text>
+<text x="360" y="303" font-size="13" text-anchor="middle" style="fill:var(--muted)">Replicas must agree on the order, not just on the set of commands.</text>
+</svg>

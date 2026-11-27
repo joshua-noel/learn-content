@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>The same ten tasks with two error bars</title>
+  <desc>Ten dots show the pass rate of each of ten tasks. The mean is 62 percent. The naive 95 percent interval, which treats 100 trials as independent, is plus or minus 9.5 points. The task-level interval, which treats the ten tasks as the sample, is plus or minus 23.7 points. The naive interval is drawn in the alert color because it is too narrow.</desc>
+  <line x1="170.0" y1="52.0" x2="170.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="170.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">0%</text>
+  <line x1="274.0" y1="52.0" x2="274.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="274.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">20%</text>
+  <line x1="378.0" y1="52.0" x2="378.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="378.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">40%</text>
+  <line x1="482.0" y1="52.0" x2="482.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="482.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">60%</text>
+  <line x1="586.0" y1="52.0" x2="586.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="586.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">80%</text>
+  <line x1="690.0" y1="52.0" x2="690.0" y2="262.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="690.0" y="284.0" text-anchor="middle" font-size="13" fill="currentColor">100%</text>
+  <text x="430.0" y="312.0" text-anchor="middle" font-size="14" fill="currentColor">pass rate</text>
+  <line x1="492.4" y1="40.0" x2="492.4" y2="262.0" stroke="var(--muted)" stroke-width="2"/>
+  <text x="492.4" y="34.0" text-anchor="middle" font-size="13" fill="currentColor">mean 62%</text>
+  <text x="148.0" y="118.0" text-anchor="end" font-size="14" fill="currentColor">each task</text>
+  <circle cx="690.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="105.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="90.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="638.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="586.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="482.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="430.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="326.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="222.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="170.0" cy="120.0" r="6" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <text x="148.0" y="182.0" text-anchor="end" font-size="14" font-weight="bold" fill="currentColor">naive</text>
+  <text x="148.0" y="200.0" text-anchor="end" font-size="13" fill="var(--muted)">100 trials</text>
+  <line x1="442.9" y1="190.0" x2="541.9" y2="190.0" stroke="var(--c6)" stroke-width="5"/>
+  <line x1="442.9" y1="180.0" x2="442.9" y2="200.0" stroke="var(--c6)" stroke-width="3"/>
+  <line x1="541.9" y1="180.0" x2="541.9" y2="200.0" stroke="var(--c6)" stroke-width="3"/>
+  <text x="551.9" y="195.0" text-anchor="start" font-size="13" fill="currentColor">±9.5</text>
+  <text x="148.0" y="232.0" text-anchor="end" font-size="14" font-weight="bold" fill="currentColor">task level</text>
+  <text x="148.0" y="250.0" text-anchor="end" font-size="13" fill="var(--muted)">10 tasks</text>
+  <line x1="369.2" y1="240.0" x2="615.6" y2="240.0" stroke="var(--c3)" stroke-width="5"/>
+  <line x1="369.2" y1="230.0" x2="369.2" y2="250.0" stroke="var(--c3)" stroke-width="3"/>
+  <line x1="615.6" y1="230.0" x2="615.6" y2="250.0" stroke="var(--c3)" stroke-width="3"/>
+  <text x="625.6" y="245.0" text-anchor="start" font-size="13" fill="currentColor">±23.7</text>
+</svg>

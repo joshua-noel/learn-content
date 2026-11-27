@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">The same join at three moments: fresh statistics, stale statistics, fresh again</title>
+<desc id="d">Three boxes left to right. Before the bulk insert a nested loop expects 199 rows, gets 200, and takes 1.8 milliseconds. After 400,000 new rows with the old statistics, the nested loop still expects 199 and gets 400,200, taking 2,334 milliseconds. After ANALYZE a hash join expects 402,776, gets 400,200, and takes 939 milliseconds. A bar under each box shows the time.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="14" y="20" width="188" height="120" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="108" y="57" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Before the insert</text>
+<text x="108" y="76" font-size="14" text-anchor="middle" style="fill:var(--muted)">nested loop</text>
+<text x="108" y="95" font-size="14" text-anchor="middle" style="fill:var(--muted)">est 199</text>
+<text x="108" y="114" font-size="14" text-anchor="middle" style="fill:var(--muted)">actual 200</text>
+<rect x="14" y="170" width="2" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="14" y="226" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1.8 ms</text>
+<line x1="206" y1="84" x2="262" y2="84" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="234" y="70" font-size="13" text-anchor="middle" style="fill:var(--muted)">insert</text>
+<rect x="266" y="20" width="188" height="120" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="360" y="57" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">After the insert</text>
+<text x="360" y="76" font-size="14" text-anchor="middle" style="fill:var(--muted)">nested loop</text>
+<text x="360" y="95" font-size="14" text-anchor="middle" style="fill:var(--muted)">est 199</text>
+<text x="360" y="114" font-size="14" text-anchor="middle" style="fill:var(--muted)">actual 400,200</text>
+<rect x="266" y="170" width="184" height="28" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="266" y="226" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2,334 ms</text>
+<line x1="458" y1="84" x2="514" y2="84" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="486" y="70" font-size="13" text-anchor="middle" style="fill:var(--muted)">ANALYZE</text>
+<rect x="518" y="20" width="188" height="120" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="612" y="57" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">After ANALYZE</text>
+<text x="612" y="76" font-size="14" text-anchor="middle" style="fill:var(--muted)">hash join</text>
+<text x="612" y="95" font-size="14" text-anchor="middle" style="fill:var(--muted)">est 402,776</text>
+<text x="612" y="114" font-size="14" text-anchor="middle" style="fill:var(--muted)">actual 400,200</text>
+<rect x="518" y="170" width="74.0419" height="28" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="518" y="226" font-size="16" text-anchor="start" font-weight="bold" style="fill:var(--fg)">939 ms</text>
+<text x="360" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">Bars share one scale. Autovacuum was switched off for this table to freeze the moment.</text>
+</svg>

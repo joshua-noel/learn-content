@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img">
+<title>99th percentile time to first token against arrival rate</title>
+<desc>A line chart from one simulated run (random seed 1) of one GPU serving 1,000-token prompts and about 200 output tokens. The horizontal axis is requests per second, the vertical axis is the 99th percentile time to first token on a logarithmic scale. The curve stays under 1 second until about 14.5 requests per second in this run, crosses the 1-second target at 15, and rises steeply near 15.6, where the GPU's arithmetic is fully used.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<line x1="80" y1="250" x2="690" y2="250" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="80" y1="24" x2="80" y2="250" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="120.66666666666666" y1="250" x2="120.66666666666666" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="120.66666666666666" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">4</text>
+<line x1="202.0" y1="250" x2="202.0" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="202.0" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">6</text>
+<line x1="283.33333333333337" y1="250" x2="283.33333333333337" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="283.33333333333337" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">8</text>
+<line x1="364.6666666666667" y1="250" x2="364.6666666666667" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="364.6666666666667" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10</text>
+<line x1="446.0" y1="250" x2="446.0" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="446.0" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">12</text>
+<line x1="527.3333333333333" y1="250" x2="527.3333333333333" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="527.3333333333333" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">14</text>
+<line x1="608.6666666666666" y1="250" x2="608.6666666666666" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="608.6666666666666" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">16</text>
+<line x1="690.0" y1="250" x2="690.0" y2="255" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="690.0" y="272" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">18</text>
+<line x1="75" y1="250.0" x2="80" y2="250.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="255.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">100</text>
+<line x1="75" y1="137.0" x2="80" y2="137.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="142.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1,000</text>
+<line x1="75" y1="24.0" x2="80" y2="24.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="29.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10,000</text>
+<text x="385.0" y="296" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">Arrival rate (requests per second)</text>
+<text x="86" y="16" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">ms</text>
+<line x1="80" y1="137.0" x2="690" y2="137.0" style="stroke:var(--accent);stroke-width:2;stroke-dasharray:5 4;"/>
+<text x="88" y="129.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">target: p99 under 1,000 ms</text>
+<line x1="592.4" y1="24" x2="592.4" y2="250" style="stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="586.4" y="38" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">arithmetic limit 15.6/s</text>
+<path d="M120.7 237.5 L202.0 222.8 L283.3 209.1 L364.7 197.6 L446.0 180.6 L486.7 165.0 L527.3 149.1 L547.7 143.1 L568.0 130.2 L588.3 101.2 L608.7 81.0 L649.3 44.5" style="fill:none;stroke:var(--c2);stroke-width:3.5;"/>
+<circle cx="120.7" cy="237.5" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="202.0" cy="222.8" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="283.3" cy="209.1" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="364.7" cy="197.6" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="446.0" cy="180.6" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="486.7" cy="165.0" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="527.3" cy="149.1" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="547.7" cy="143.1" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="568.0" cy="130.2" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="588.3" cy="101.2" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="608.7" cy="81.0" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<circle cx="649.3" cy="44.5" r="4" style="fill:var(--c2);stroke:var(--fg)"/>
+<text x="584.4" y="206" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">14.5/s: 883 ms, meets the target</text>
+<text x="584.4" y="224" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">15/s: 1,149 ms, misses it</text>
+</svg>

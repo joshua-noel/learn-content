@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Three request rates on a log scale</title>
+<desc id="d">Horizontal bars for the average rate (11.6 per second), the peak-hour rate (33.3 per second) and the sale burst (1,500 per second) for Box Office. The burst is 45 times the peak hour.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<text x="20" y="32" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Requests per second (log scale)</text>
+<text x="20" y="87" font-size="15" text-anchor="start" style="fill:currentColor">Average day</text>
+<rect x="200" y="60" width="61.64199182666704" height="40" rx="6" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="269.64199182666704" y="87" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">11.6</text>
+<text x="20" y="149" font-size="15" text-anchor="start" style="fill:currentColor">Peak hour</text>
+<rect x="200" y="122" width="139.3792707755016" height="40" rx="6" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="347.3792707755016" y="149" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">33.3</text>
+<text x="20" y="211" font-size="15" text-anchor="start" style="fill:currentColor">Sale, first minute</text>
+<rect x="200" y="184" width="419.0725719333916" height="40" rx="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="627.0725719333916" y="211" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">1,500</text>
+<line x1="250.92742806660837" y1="50" x2="250.92742806660837" y2="255" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="4 4"/>
+<text x="250.92742806660837" y="275" font-size="13" text-anchor="middle" style="fill:var(--muted)">10</text>
+<line x1="420.10468216143" y1="50" x2="420.10468216143" y2="255" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="4 4"/>
+<text x="420.10468216143" y="275" font-size="13" text-anchor="middle" style="fill:var(--muted)">100</text>
+<line x1="589.2819362562516" y1="50" x2="589.2819362562516" y2="255" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="4 4"/>
+<text x="589.2819362562516" y="275" font-size="13" text-anchor="middle" style="fill:var(--muted)">1,000</text>
+<path d="M399.3792707755016 163 L399.3792707755016 187" style="fill:none;stroke:var(--fg);stroke-width:1.5"/>
+<text x="432" y="180" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--accent)">x 45</text>
+</svg>

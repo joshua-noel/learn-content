@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" data-interactive="token-budget" role="img" aria-labelledby="t d">
+<title id="t">Packing a context to fit a 30,000-token input budget</title>
+<desc id="d">Two horizontal bars. The first bar is the raw context at 38,790 tokens, which crosses the 30,000-token budget line by 8,790. The second bar is the assembled context at 24,615 tokens, after a policy summarizes the history to 1,500 tokens and clears the oldest tool result to a 25-token placeholder.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<text x="40" y="52" font-size="14" text-anchor="start" fill="currentColor" font-weight="600"><tspan x="40">raw: 38,790 tokens</tspan></text>
+<rect x="40.0" y="60" width="59.2" height="46" fill="var(--muted)" fill-opacity="0.5"/>
+<rect x="99.2" y="60" width="6.6" height="46" fill="var(--c5)" fill-opacity="1"/>
+<rect x="105.8" y="60" width="156.7" height="46" fill="var(--c4)" fill-opacity="1"/>
+<rect x="262.6" y="60" width="115.5" height="46" fill="var(--c3)" fill-opacity="1"/>
+<rect x="378.1" y="60" width="301.9" height="46" fill="var(--c3)" fill-opacity="0.55"/>
+<text x="40" y="152" font-size="14" text-anchor="start" fill="currentColor" font-weight="600"><tspan x="40">assembled: 24,615 tokens</tspan></text>
+<rect x="40.0" y="160" width="59.2" height="46" fill="var(--muted)" fill-opacity="0.5"/>
+<rect x="99.2" y="160" width="6.6" height="46" fill="var(--c5)" fill-opacity="1"/>
+<rect x="105.8" y="160" width="24.7" height="46" fill="var(--c4)" fill-opacity="1"/>
+<rect x="130.6" y="160" width="115.5" height="46" fill="var(--c3)" fill-opacity="1"/>
+<rect x="246.1" y="160" width="200.1" height="46" fill="var(--c3)" fill-opacity="0.55"/>
+<line x1="534.9729311678268" y1="40" x2="534.9729311678268" y2="230" stroke="var(--c6)" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="534.9729311678268" y="252" font-size="13" text-anchor="middle" fill="var(--c6)" font-weight="600"><tspan x="534.9729311678268">budget 30,000</tspan></text>
+<text x="678.0" y="128" font-size="13" text-anchor="end" fill="var(--c6)" font-weight="600"><tspan x="678.0">over by 8,790</tspan></text>
+<text x="498" y="222" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="498">headroom 5,385</tspan></text>
+<rect x="40" y="282" width="16" height="16" fill="var(--muted)" fill-opacity="0.5"/>
+<text x="62" y="295" font-size="13" text-anchor="start" fill="currentColor"><tspan x="62">system, tools, user</tspan></text>
+<rect x="223" y="282" width="16" height="16" fill="var(--c5)" fill-opacity="1"/>
+<text x="245" y="295" font-size="13" text-anchor="start" fill="currentColor"><tspan x="245">memory</tspan></text>
+<rect x="315" y="282" width="16" height="16" fill="var(--c4)" fill-opacity="1"/>
+<text x="337" y="295" font-size="13" text-anchor="start" fill="currentColor"><tspan x="337">history</tspan></text>
+<rect x="414" y="282" width="16" height="16" fill="var(--c3)" fill-opacity="1"/>
+<text x="436" y="295" font-size="13" text-anchor="start" fill="currentColor"><tspan x="436">passages</tspan></text>
+<rect x="520" y="282" width="16" height="16" fill="var(--c3)" fill-opacity="0.55"/>
+<text x="542" y="295" font-size="13" text-anchor="start" fill="currentColor"><tspan x="542">tool results</tspan></text>
+</svg>

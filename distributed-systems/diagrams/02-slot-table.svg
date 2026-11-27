@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t d">
+<title id="t">A slot table remembers one request per slot, so its size does not grow with the number of requests</title>
+<desc id="d">Left: an example slot table with four slots, each holding the last sequence number seen and the cached reply. Right: the three cases when a request arrives for slot 0, whose last sequence number is 2. Sequence number 3 is new and is executed. Sequence number 2 is a retransmission and is answered from the cache. Sequence number 1 is an old copy and is refused. Bottom: after 100,000 requests, a table keyed by request id holds 100,000 entries and the slot table holds 64.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Slot table (example state)</text>
+<text x="20" y="52" font-size="13" text-anchor="start" style="fill:var(--muted)">slot</text>
+<text x="90" y="52" font-size="13" text-anchor="start" style="fill:var(--muted)">last seq</text>
+<text x="190" y="52" font-size="13" text-anchor="start" style="fill:var(--muted)">cached reply</text>
+<rect x="14" y="62" width="330" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="30" y="84" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0</text>
+<text x="100" y="84" font-size="14" text-anchor="start" style="fill:var(--fg)">2</text>
+<text x="190" y="84" font-size="14" text-anchor="start" style="fill:var(--fg)">ok, order 41</text>
+<rect x="14" y="102" width="330" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="30" y="124" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="100" y="124" font-size="14" text-anchor="start" style="fill:var(--fg)">7</text>
+<text x="190" y="124" font-size="14" text-anchor="start" style="fill:var(--fg)">ok, order 38</text>
+<rect x="14" y="142" width="330" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="30" y="164" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="100" y="164" font-size="14" text-anchor="start" style="fill:var(--fg)">1</text>
+<text x="190" y="164" font-size="14" text-anchor="start" style="fill:var(--fg)">ok, order 40</text>
+<rect x="14" y="182" width="330" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="30" y="204" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="100" y="204" font-size="14" text-anchor="start" style="fill:var(--fg)">4</text>
+<text x="190" y="204" font-size="14" text-anchor="start" style="fill:var(--fg)">ok, order 39</text>
+<text x="380" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">A request for slot 0 arrives</text>
+<text x="380" y="66" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">seq 3  (last + 1)</text>
+<line x1="560" y1="61" x2="590" y2="61" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="596" y="46" width="112" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="652" y="64" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">new</text>
+<text x="380" y="86" font-size="13" text-anchor="start" style="fill:var(--muted)">run it, store the reply</text>
+<text x="380" y="120" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">seq 2  (equal to last)</text>
+<line x1="560" y1="115" x2="590" y2="115" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="596" y="100" width="112" height="44" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="652" y="118" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">retransmission</text>
+<text x="380" y="140" font-size="13" text-anchor="start" style="fill:var(--muted)">send the cached reply</text>
+<text x="380" y="174" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">seq 1  (below last)</text>
+<line x1="560" y1="169" x2="590" y2="169" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="596" y="154" width="112" height="44" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="652" y="172" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">old copy</text>
+<text x="380" y="194" font-size="13" text-anchor="start" style="fill:var(--muted)">refuse it</text>
+<rect x="14" y="236" width="692" height="60" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="360" y="262" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">The rule needs one thing from the client: at most one request in flight per slot.</text>
+<text x="360" y="280" font-size="13" text-anchor="middle" style="fill:var(--muted)">It is how the table can be small. It is also what the late copy runs into.</text>
+<text x="20" y="330" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">After 100,000 requests (my simulation):</text>
+<text x="20" y="354" font-size="14" text-anchor="start" style="fill:var(--fg)">table keyed by request id</text>
+<rect x="240" y="340" width="300" height="18" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="20" y="380" font-size="14" text-anchor="start" style="fill:var(--fg)">slot table, 64 slots</text>
+<rect x="240" y="366" width="3" height="18" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="252.192" y="380" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">64 entries</text>
+<text x="548" y="354" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">100,000 entries</text>
+</svg>

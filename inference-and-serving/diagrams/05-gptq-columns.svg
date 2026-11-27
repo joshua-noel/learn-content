@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img">
+<title>GPTQ quantizes one column at a time and corrects the rest</title>
+<desc>A weight matrix drawn as eight columns. Columns already quantized are filled. The current column is outlined and is rounded to the grid. The rounding error, scaled using the inverse Hessian built from calibration data, is added onto all columns still to come on the right, which then adapt to compensate.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="60" y="60" width="57" height="130" rx="3" style="fill:var(--c5);fill-opacity:0.45;stroke:var(--c5);stroke-width:1.5;"/>
+<text x="89.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">col 1</text>
+<rect x="120" y="60" width="57" height="130" rx="3" style="fill:var(--c5);fill-opacity:0.45;stroke:var(--c5);stroke-width:1.5;"/>
+<text x="149.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">col 2</text>
+<rect x="180" y="60" width="57" height="130" rx="3" style="fill:var(--c5);fill-opacity:0.45;stroke:var(--c5);stroke-width:1.5;"/>
+<text x="209.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">col 3</text>
+<rect x="240" y="60" width="57" height="130" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="269.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">col 4</text>
+<rect x="300" y="60" width="57" height="130" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="329.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">col 5</text>
+<rect x="360" y="60" width="57" height="130" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="389.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">col 6</text>
+<rect x="420" y="60" width="57" height="130" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="449.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">col 7</text>
+<rect x="480" y="60" width="57" height="130" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="509.0" y="130.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">col 8</text>
+<rect x="238" y="58" width="61" height="134" rx="4" style="fill:none;stroke:var(--accent);stroke-width:3.5;"/>
+<text x="150.0" y="44" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">done: on the grid</text>
+<text x="270.0" y="44" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">now</text>
+<text x="450.0" y="44" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">not yet: adjusted</text>
+<path d="M270.0 198 L270.0 226 L530 226 L530 198" style="fill:none;stroke:var(--accent);stroke-width:2.5;" marker-end="url(#ah)"/>
+<text x="390.0" y="248" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">error x (inverse Hessian row) is added to every later column</text>
+<text x="360" y="270" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Hessian = 2 X X^T from a small calibration set (128 segments of 2,048 tokens in the paper).</text>
+</svg>

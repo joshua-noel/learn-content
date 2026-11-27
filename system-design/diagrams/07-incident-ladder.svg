@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">The incident ladder from alert to cause</title>
+<desc id="d">Five steps down a ladder. Alert from the SLO burn rate says users are affected. Metrics say which route and which signal. A trace says which span holds the time. A log record found by trace ID says why: waited 1181 milliseconds for a row lock. A fix is verified in the same metric.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="20" y="20" width="240" height="62" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="140" y="47.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1  Alert</text>
+<text x="140" y="65.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">SLO burn rate</text>
+<text x="272" y="58" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Users are hurt, and how fast</text>
+<line x1="140" y1="82" x2="152" y2="96" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="44" y="96" width="240" height="62" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="164" y="123.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2  Metrics</text>
+<text x="164" y="141.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Golden signals by route</text>
+<text x="296" y="134" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Which route, which signal</text>
+<line x1="164" y1="158" x2="176" y2="172" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="68" y="172" width="240" height="62" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="188" y="199.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3  Trace</text>
+<text x="188" y="217.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">One slow request</text>
+<text x="320" y="210" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Which span holds the time</text>
+<line x1="188" y1="234" x2="200" y2="248" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="92" y="248" width="240" height="62" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="212" y="275.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4  Log</text>
+<text x="212" y="293.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Search by trace ID</text>
+<text x="344" y="286" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Why: waited 1181 ms for a row lock</text>
+<line x1="212" y1="310" x2="224" y2="324" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="116" y="324" width="240" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="236" y="351.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5  Verify</text>
+<text x="236" y="369.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Same metric again</text>
+<text x="368" y="362" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">The tail is back under 300 ms</text>
+</svg>

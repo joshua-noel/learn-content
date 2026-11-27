@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Figure 8: an old-term entry on a majority can still be overwritten</title>
+<desc id="d">Five panels showing the logs of servers S1 to S5, each box holding the term of the entry. In panel a S1 has written index 2 in term 2 and copied it to S2. In b S5 wins term 3 and writes a different index 2. In c S1 is leader again in term 4 and the term-2 entry is on three servers, a majority, but is not counted as committed. In d S5 wins term 5 and overwrites it on a majority. In e S1 instead puts a term-4 entry on a majority, which commits everything before it, and S5 cannot win.</desc>
+<defs></defs>
+<text x="78" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">(a)</text>
+<text x="12" y="62" font-size="13" text-anchor="start" style="fill:var(--muted)">S1</text>
+<rect x="40" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="55" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="74" y="40" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="89" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="12" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">S2</text>
+<rect x="40" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="55" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="74" y="80" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="89" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="12" y="142" font-size="13" text-anchor="start" style="fill:var(--muted)">S3</text>
+<rect x="40" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="55" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="12" y="182" font-size="13" text-anchor="start" style="fill:var(--muted)">S4</text>
+<rect x="40" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="55" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="12" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">S5</text>
+<rect x="40" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="55" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="12" y="260" font-size="13" text-anchor="start" style="fill:var(--fg)">S1 leads term 2,</text>
+<text x="12" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">index 2 reaches</text>
+<text x="12" y="296" font-size="13" text-anchor="start" style="fill:var(--fg)">S2 only</text>
+<text x="220" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">(b)</text>
+<text x="154" y="62" font-size="13" text-anchor="start" style="fill:var(--muted)">S1</text>
+<rect x="182" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="197" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="216" y="40" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.35"/>
+<text x="231" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="154" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">S2</text>
+<rect x="182" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="197" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="216" y="80" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="231" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="154" y="142" font-size="13" text-anchor="start" style="fill:var(--muted)">S3</text>
+<rect x="182" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="197" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="154" y="182" font-size="13" text-anchor="start" style="fill:var(--muted)">S4</text>
+<rect x="182" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="197" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="154" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">S5</text>
+<rect x="182" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="197" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="216" y="200" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="231" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="154" y="260" font-size="13" text-anchor="start" style="fill:var(--fg)">S5 wins term 3</text>
+<text x="154" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">and writes its</text>
+<text x="154" y="296" font-size="13" text-anchor="start" style="fill:var(--fg)">own index 2</text>
+<text x="362" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">(c)</text>
+<text x="296" y="62" font-size="13" text-anchor="start" style="fill:var(--muted)">S1</text>
+<rect x="324" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="339" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="358" y="40" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="373" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="392" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="407" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="296" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">S2</text>
+<rect x="324" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="339" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="358" y="80" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="373" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="296" y="142" font-size="13" text-anchor="start" style="fill:var(--muted)">S3</text>
+<rect x="324" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="339" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="358" y="120" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="373" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<text x="296" y="182" font-size="13" text-anchor="start" style="fill:var(--muted)">S4</text>
+<rect x="324" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="339" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="296" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">S5</text>
+<rect x="324" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="339" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="358" y="200" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.35"/>
+<text x="373" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="296" y="260" font-size="13" text-anchor="start" style="fill:var(--fg)">S1 wins term 4;</text>
+<text x="296" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">old index 2 on</text>
+<text x="296" y="296" font-size="13" text-anchor="start" style="fill:var(--fg)">S1, S2, S3</text>
+<text x="504" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">(d)</text>
+<text x="438" y="62" font-size="13" text-anchor="start" style="fill:var(--muted)">S1</text>
+<rect x="466" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="481" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="500" y="40" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.35"/>
+<text x="515" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="534" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="549" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="438" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">S2</text>
+<rect x="466" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="481" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="500" y="80" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="515" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="534" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="549" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<text x="438" y="142" font-size="13" text-anchor="start" style="fill:var(--muted)">S3</text>
+<rect x="466" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="481" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="500" y="120" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="515" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="534" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="549" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<text x="438" y="182" font-size="13" text-anchor="start" style="fill:var(--muted)">S4</text>
+<rect x="466" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="481" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="500" y="160" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="515" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="534" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="549" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<text x="438" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">S5</text>
+<rect x="466" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="481" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="500" y="200" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="515" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="534" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="549" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<text x="438" y="260" font-size="13" text-anchor="start" style="fill:var(--fg)">S5 wins term 5:</text>
+<text x="438" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">index 2 is</text>
+<text x="438" y="296" font-size="13" text-anchor="start" style="fill:var(--fg)">overwritten</text>
+<text x="646" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">(e)</text>
+<text x="580" y="62" font-size="13" text-anchor="start" style="fill:var(--muted)">S1</text>
+<rect x="608" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="623" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="642" y="40" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="657" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="676" y="40" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="691" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="580" y="102" font-size="13" text-anchor="start" style="fill:var(--muted)">S2</text>
+<rect x="608" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="623" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="642" y="80" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="657" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="676" y="80" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="691" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="580" y="142" font-size="13" text-anchor="start" style="fill:var(--muted)">S3</text>
+<rect x="608" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="623" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="642" y="120" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="657" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="676" y="120" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="691" y="141" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="580" y="182" font-size="13" text-anchor="start" style="fill:var(--muted)">S4</text>
+<rect x="608" y="160" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="623" y="181" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<text x="580" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">S5</text>
+<rect x="608" y="200" width="30" height="32" rx="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="623" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="642" y="200" width="30" height="32" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.35"/>
+<text x="657" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<text x="580" y="260" font-size="13" text-anchor="start" style="fill:var(--fg)">term-4 entry on</text>
+<text x="580" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">S1 to S3: all of</text>
+<text x="580" y="296" font-size="13" text-anchor="start" style="fill:var(--fg)">it is committed</text>
+<text x="12" y="322" font-size="13" text-anchor="start" style="fill:var(--muted)">Numbers are terms. Dashed boxes: the server is down. Highlighted: index 2,</text>
+<text x="12" y="340" font-size="13" text-anchor="start" style="fill:var(--muted)">the entry from term 2 or the one that replaces it. My replay of the paper's scenario.</text>
+</svg>

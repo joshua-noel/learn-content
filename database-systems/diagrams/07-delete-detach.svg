@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Removing one month: DELETE against DETACH and DROP</title>
+<desc id="d">Two small bar charts for removing about 102,000 rows. Time: DELETE 100 milliseconds, DETACH 5, DROP 6. Log written: DELETE 5.7 megabytes, DETACH and DROP under 0.05. After the DELETE the one table is still 139 MB; the partitions shrank from 118 MB to 108 MB.</desc>
+<defs></defs>
+<text x="230" y="30" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">time</text>
+<text x="20" y="78" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">DELETE the rows</text>
+<rect x="170" y="60" width="110" height="30" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="288" y="81" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">100 ms</text>
+<text x="20" y="130" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">DETACH PARTITION</text>
+<rect x="170" y="112" width="5.5" height="30" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="183.5" y="133" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">5 ms</text>
+<text x="20" y="182" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">DROP TABLE</text>
+<rect x="170" y="164" width="6.6" height="30" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="184.6" y="185" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">6 ms</text>
+<text x="510" y="30" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">log written</text>
+<rect x="450" y="60" width="110" height="30" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="568" y="81" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">5.7 MB</text>
+<rect x="450" y="112" width="3" height="30" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="461" y="133" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">under 0.05 MB</text>
+<rect x="450" y="164" width="3" height="30" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="461" y="185" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">under 0.05 MB</text>
+<rect x="20" y="224" width="330" height="64" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="185" y="252" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">one table after the DELETE</text>
+<text x="185" y="270" font-size="13" text-anchor="middle" style="fill:var(--muted)">still 139 MB: dead rows stay until vacuum</text>
+<rect x="370" y="224" width="330" height="64" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="535" y="252" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">partitions after the DROP</text>
+<text x="535" y="270" font-size="13" text-anchor="middle" style="fill:var(--muted)">118 MB before, 108 MB after</text>
+<text x="360" y="314" font-size="13" text-anchor="middle" style="fill:var(--muted)">One run, PostgreSQL 16.2; the log is the write-ahead log written by each command.</text>
+</svg>

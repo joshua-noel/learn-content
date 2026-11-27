@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">Rows in each of eight hash partitions of tickets</title>
+<desc id="d">Eight vertical bars, one per hash partition of 400,000 tickets, holding between 43,200 and 56,000 rows. A dashed line marks an even share of 50,000. The partitions are close to even but not equal, because there are only 1,000 distinct keys.</desc>
+<defs></defs>
+<line x1="60" y1="262" x2="690" y2="262" style="stroke:var(--border);stroke-width:1"/>
+<text x="52" y="267" font-size="13" text-anchor="end" style="fill:var(--muted)">0k</text>
+<line x1="60" y1="195.333" x2="690" y2="195.333" style="stroke:var(--border);stroke-width:1"/>
+<text x="52" y="200.333" font-size="13" text-anchor="end" style="fill:var(--muted)">20k</text>
+<line x1="60" y1="128.667" x2="690" y2="128.667" style="stroke:var(--border);stroke-width:1"/>
+<text x="52" y="133.667" font-size="13" text-anchor="end" style="fill:var(--muted)">40k</text>
+<line x1="60" y1="62" x2="690" y2="62" style="stroke:var(--border);stroke-width:1"/>
+<text x="52" y="67" font-size="13" text-anchor="end" style="fill:var(--muted)">60k</text>
+<rect x="74" y="96.6667" width="54" height="165.333" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="101" y="88.6667" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">49.6k</text>
+<text x="101" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p0</text>
+<rect x="148" y="96.6667" width="54" height="165.333" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="175" y="88.6667" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">49.6k</text>
+<text x="175" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p1</text>
+<rect x="222" y="75.3333" width="54" height="186.667" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="249" y="67.3333" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">56.0k</text>
+<text x="249" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p2</text>
+<rect x="296" y="118" width="54" height="144" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="323" y="110" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">43.2k</text>
+<text x="323" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p3</text>
+<rect x="370" y="82" width="54" height="180" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="397" y="74" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">54.0k</text>
+<text x="397" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p4</text>
+<rect x="444" y="115.333" width="54" height="146.667" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="471" y="107.333" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">44.0k</text>
+<text x="471" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p5</text>
+<rect x="518" y="80.6667" width="54" height="181.333" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="545" y="72.6667" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">54.4k</text>
+<text x="545" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p6</text>
+<rect x="592" y="98" width="54" height="164" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="619" y="90" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">49.2k</text>
+<text x="619" y="282" font-size="13" text-anchor="middle" style="fill:var(--muted)">p7</text>
+<line x1="60" y1="95.3333" x2="690" y2="95.3333" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="360" y="312" font-size="13" text-anchor="middle" style="fill:var(--muted)">The dashed line is an even share of 50,000 rows.</text>
+<text x="360" y="334" font-size="13" text-anchor="middle" style="fill:var(--muted)">400,000 rows, 1,000 distinct event_id values, modulus 8. One run, PostgreSQL 16.2.</text>
+</svg>

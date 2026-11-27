@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Offset pagination repeats an item when a row is inserted between pages; a cursor does not</title>
+<desc id="d">Two rows of ten numbered cells for ten events. In the offset row, page one reads events 1 to 4, then a new event is inserted at the front, so page two, which starts at position 5, reads event 4 again together with 5, 6 and 7. In the cursor row, page two starts after event 4 and reads 5, 6, 7 and 8, so nothing is repeated.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">A new event is inserted at the front after page 1 is read</text>
+<text x="20" y="60" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Offset: page 2 = skip 4, take 4</text>
+<text x="20" y="88" font-size="13" text-anchor="start" style="fill:var(--muted)">page 1</text>
+<rect x="90" y="70" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="113" y="90" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="142" y="70" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="165" y="90" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="194" y="70" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="217" y="90" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="246" y="70" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="269" y="90" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="20" y="128" font-size="13" text-anchor="start" style="fill:var(--muted)">page 2</text>
+<rect x="90" y="110" width="46" height="30" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="113" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<rect x="142" y="110" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="165" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<rect x="194" y="110" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="217" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6</text>
+<rect x="246" y="110" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="269" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7</text>
+<text x="308" y="130" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c5)">event 4 appears twice</text>
+<text x="20" y="200" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Cursor: page 2 = after event 4, take 4</text>
+<text x="20" y="228" font-size="13" text-anchor="start" style="fill:var(--muted)">page 1</text>
+<rect x="90" y="210" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="113" y="230" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="142" y="210" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="165" y="230" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="194" y="210" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="217" y="230" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="246" y="210" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="269" y="230" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<text x="20" y="268" font-size="13" text-anchor="start" style="fill:var(--muted)">page 2</text>
+<rect x="90" y="250" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="113" y="270" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<rect x="142" y="250" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="165" y="270" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6</text>
+<rect x="194" y="250" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="217" y="270" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7</text>
+<rect x="246" y="250" width="46" height="30" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="269" y="270" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">8</text>
+<text x="308" y="270" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c6)">nothing repeated, nothing missed</text>
+</svg>

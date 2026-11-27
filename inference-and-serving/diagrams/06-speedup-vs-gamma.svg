@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img">
+<title>Speedup against the number of proposed tokens</title>
+<desc>A line chart for acceptance rate 0.8 and draft cost 0.0625 of a target step. The speedup rises from 1.69 with one proposed token to a maximum of 2.89 at seven, and then falls slightly, because each extra proposal costs a draft step while adding less expected progress.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<line x1="80" y1="210" x2="690" y2="210" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="80" y1="24" x2="80" y2="210" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="80.0" y1="210" x2="80.0" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="80.0" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1</text>
+<line x1="147.77777777777777" y1="210" x2="147.77777777777777" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="147.77777777777777" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">2</text>
+<line x1="215.55555555555554" y1="210" x2="215.55555555555554" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="215.55555555555554" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">3</text>
+<line x1="283.33333333333337" y1="210" x2="283.33333333333337" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="283.33333333333337" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">4</text>
+<line x1="351.1111111111111" y1="210" x2="351.1111111111111" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="351.1111111111111" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">5</text>
+<line x1="418.8888888888889" y1="210" x2="418.8888888888889" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="418.8888888888889" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">6</text>
+<line x1="486.6666666666667" y1="210" x2="486.6666666666667" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="486.6666666666667" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">7</text>
+<line x1="554.4444444444445" y1="210" x2="554.4444444444445" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="554.4444444444445" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">8</text>
+<line x1="622.2222222222222" y1="210" x2="622.2222222222222" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="622.2222222222222" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">9</text>
+<line x1="690.0" y1="210" x2="690.0" y2="215" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="690.0" y="232" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10</text>
+<line x1="75" y1="210.0" x2="80" y2="210.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="215.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1</text>
+<line x1="75" y1="135.6" x2="80" y2="135.6" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="140.6" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">2</text>
+<line x1="75" y1="61.19999999999999" x2="80" y2="61.19999999999999" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="66.19999999999999" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">3</text>
+<text x="385.0" y="256" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">Tokens proposed per round (gamma)</text>
+<path d="M80.0 158.4 L147.8 123.0 L215.6 99.4 L283.3 84.3 L351.1 75.3 L418.9 70.6 L486.7 69.0 L554.4 69.7 L622.2 71.9 L690.0 75.1" style="fill:none;stroke:var(--c5);stroke-width:3.5;"/>
+<circle cx="80.0" cy="158.4" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="147.8" cy="123.0" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="215.6" cy="99.4" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="283.3" cy="84.3" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="351.1" cy="75.3" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="418.9" cy="70.6" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="486.7" cy="69.0" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="554.4" cy="69.7" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="622.2" cy="71.9" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="690.0" cy="75.1" r="4" style="fill:var(--c5);stroke:var(--fg)"/>
+<circle cx="486.7" cy="69.0" r="7" style="fill:none;stroke:var(--accent);stroke-width:3"/>
+<text x="486.6666666666667" y="55.012" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">best: 2.89x at 7</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">The dual write: two orders, two ways to lose</title>
+<desc id="d">Two rows. In the top row the service commits the sale, then crashes before it publishes, so the sale exists and no event does. In the bottom row the service publishes the event, then the commit fails, so an event exists for a sale that never happened.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">A. Commit, then publish</text>
+<rect x="20" y="40" width="190" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115" y="64.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1. Commit the sale</text>
+<text x="115" y="82.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">row is stored</text>
+<line x1="210" y1="68" x2="255" y2="68" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="255" y="40" width="190" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="350" y="64.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2. The service dies</text>
+<text x="350" y="82.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">after the commit</text>
+<line x1="445" y1="68" x2="490" y2="68" style="stroke:var(--fg);stroke-width:2" stroke-dasharray="6 4" marker-end="url(#ah-fg)"/>
+<rect x="490" y="40" width="210" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="595" y="64.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3. Publish never runs</text>
+<text x="595" y="82.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">dashed: it did not happen</text>
+<text x="20" y="124" font-size="14" text-anchor="start" style="fill:var(--muted)">Result: a sale with no event. Email, search and the seat map never hear of it.</text>
+<text x="20" y="166" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">B. Publish, then commit</text>
+<rect x="20" y="180" width="190" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115" y="204.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1. Publish the event</text>
+<text x="115" y="222.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the broker has it</text>
+<line x1="210" y1="208" x2="255" y2="208" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="255" y="180" width="190" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="350" y="204.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2. The commit fails</text>
+<text x="350" y="222.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">timeout or rollback</text>
+<line x1="445" y1="208" x2="490" y2="208" style="stroke:var(--fg);stroke-width:2" stroke-dasharray="6 4" marker-end="url(#ah-fg)"/>
+<rect x="490" y="180" width="210" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="595" y="204.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3. No sale exists</text>
+<text x="595" y="222.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the event is a ghost</text>
+<text x="20" y="264" font-size="14" text-anchor="start" style="fill:var(--muted)">Result: an event with no sale. A buyer is emailed about a seat never sold.</text>
+</svg>

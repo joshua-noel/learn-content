@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Change data capture from PostgreSQL to a cache and a search index</title>
+<desc id="d">A service commits to PostgreSQL. The database's write-ahead log feeds a replication slot, which a CDC reader decodes and publishes to a log. A cache invalidator and a search indexer read the log; a warehouse load, which someone else runs, reads it too. A warning marks the slot: if nobody reads it, the database keeps its log and the disk fills.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="20" y="50" width="100" height="60" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="70" y="76.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Service</text>
+<text x="70" y="94.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">unchanged</text>
+<line x1="120" y1="80" x2="150" y2="80" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="150" y="50" width="150" height="60" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="225" y="76.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">PostgreSQL</text>
+<text x="225" y="94.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">tables + WAL</text>
+<line x1="300" y1="80" x2="330" y2="80" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="330" y="50" width="130" height="60" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="395" y="76.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Slot</text>
+<text x="395" y="94.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">WAL position</text>
+<line x1="460" y1="80" x2="495" y2="80" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="495" y="50" width="205" height="60" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="597.5" y="76.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">CDC reader</text>
+<text x="597.5" y="94.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">decode, then publish</text>
+<rect x="310" y="140" width="175" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="397.5" y="172.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">Unread: WAL piles up</text>
+<line x1="395" y1="110" x2="395" y2="140" style="stroke:var(--c5);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="597" y1="110" x2="597" y2="150" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="495" y="150" width="205" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="597.5" y="174.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Log</text>
+<text x="597.5" y="192.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one record per row change</text>
+<rect x="20" y="270" width="190" height="60" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115" y="296.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Cache invalidator</text>
+<text x="115" y="314.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">delete the key</text>
+<line x1="597" y1="206" x2="115" y2="270" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="230" y="270" width="190" height="60" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="325" y="296.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Search indexer</text>
+<text x="325" y="314.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">upsert by version</text>
+<line x1="597" y1="206" x2="325" y2="270" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="440" y="270" width="260" height="60" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="570" y="296.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Warehouse load</text>
+<text x="570" y="314.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">not ours</text>
+<line x1="597" y1="206" x2="570" y2="270" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<text x="20" y="238" font-size="13" text-anchor="start" style="fill:var(--muted)">Each consumer keeps its own offset.</text>
+</svg>

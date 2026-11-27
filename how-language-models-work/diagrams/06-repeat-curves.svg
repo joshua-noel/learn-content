@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">Training and held-out loss, fresh data against repeated data</title>
+<desc id="d">Four curves of loss in nats over 1000 training steps for a tiny byte-level model. With 414 thousand bytes of data, training loss falls to 1.32 and held-out loss to 1.21. With only 20 thousand bytes, repeated about 100 times, training loss falls to 0.38 while held-out loss climbs from 3.06 at step 100 to 5.26. A dashed line marks 5.55, the loss of a uniform guess over 256 bytes.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="60" y1="330" x2="560" y2="330" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="60" y1="40" x2="60" y2="330" stroke="var(--border)" stroke-width="1.5"/>
+<text x="52" y="335" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="55" y1="330" x2="60" y2="330" stroke="var(--border)" stroke-width="1.5"/>
+<text x="52" y="238.333" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2</text>
+<line x1="55" y1="233.333" x2="60" y2="233.333" stroke="var(--border)" stroke-width="1.5"/>
+<text x="52" y="141.667" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">4</text>
+<line x1="55" y1="136.667" x2="60" y2="136.667" stroke="var(--border)" stroke-width="1.5"/>
+<text x="52" y="45" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">6</text>
+<line x1="55" y1="40" x2="60" y2="40" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="352" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">0</text>
+<text x="185" y="352" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">250</text>
+<text x="310" y="352" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">500</text>
+<text x="435" y="352" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">750</text>
+<text x="560" y="352" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1000</text>
+<text x="310" y="376" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">training step (2,048 tokens each)</text>
+<text x="10" y="24" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Loss in nats per byte</text>
+<line x1="60" y1="61.75" x2="560" y2="61.75" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="560" y="55.75" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">uniform guess 5.55</text>
+<path d="M 60 41.9333 L 110 205.3 L 160 222.217 L 210 237.683 L 260 247.35 L 310 253.633 L 360 257.983 L 410 261.367 L 460 263.783 L 510 265.233 L 560 266.2" stroke="var(--c5)" stroke-width="2.5" fill="none"/>
+<path d="M 60 43.3833 L 110 228.5 L 160 242.033 L 210 254.117 L 260 260.883 L 310 263.783 L 360 265.717 L 410 268.617 L 460 270.067 L 510 271.033 L 560 271.517" stroke="var(--c5)" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+<path d="M 60 43.3833 L 110 209.65 L 160 236.717 L 210 260.4 L 260 275.867 L 310 287.467 L 360 296.167 L 410 302.45 L 460 307.283 L 510 310.183 L 560 311.633" stroke="var(--c5)" stroke-width="2.5" fill="none"/>
+<path d="M 60 43.3833 L 110 182.1 L 160 181.133 L 210 163.733 L 260 156.483 L 310 136.667 L 360 113.467 L 410 109.117 L 460 87.85 L 510 82.5333 L 560 75.7667" stroke="var(--accent)" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+<text x="568" y="80.7667" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--accent)" font-weight="600">20 KB, held out</text>
+<text x="568" y="260.2" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">414 KB, train</text>
+<text x="568" y="285.517" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">414 KB, held out</text>
+<text x="568" y="316.633" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">20 KB, train</text>
+<text x="10" y="408" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Solid: training text. Dashed: text the model never saw.</text>
+</svg>

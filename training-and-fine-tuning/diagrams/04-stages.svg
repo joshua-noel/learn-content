@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" font-family="sans-serif">
+<title>Where supervised fine-tuning sits</title>
+<desc>Four stages left to right: pre-training on trillions of tokens, supervised fine-tuning on thousands to hundreds of thousands of demonstrations, preference tuning on ranked pairs, and reasoning training with checkable rewards. Each box shows the kind of data it uses.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="40" width="158" height="150" rx="8" fill="var(--c1)" fill-opacity="0.12" stroke="var(--c1)" stroke-width="2"/>
+<text x="89" y="70" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">Pre-training</text>
+<text x="89" y="98" font-size="14" text-anchor="middle" fill="currentColor">text</text>
+<text x="89" y="122" font-size="14" text-anchor="middle" fill="var(--muted)">15.6T tokens</text>
+<text x="89" y="144" font-size="13" text-anchor="middle" fill="var(--muted)">Llama 3 405B</text>
+<line x1="170" y1="115" x2="188" y2="115" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="190" y="40" width="158" height="150" rx="8" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="3.5"/>
+<text x="269" y="70" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">Supervised</text>
+<text x="269" y="90" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">fine-tuning</text>
+<text x="269" y="118" font-size="14" text-anchor="middle" fill="currentColor">demonstrations</text>
+<text x="269" y="142" font-size="14" text-anchor="middle" fill="var(--muted)">13k prompts</text>
+<text x="269" y="164" font-size="13" text-anchor="middle" fill="var(--muted)">InstructGPT</text>
+<line x1="350" y1="115" x2="368" y2="115" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="370" y="40" width="158" height="150" rx="8" fill="var(--c5)" fill-opacity="0.12" stroke="var(--c5)" stroke-width="2"/>
+<text x="449" y="70" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">Preference</text>
+<text x="449" y="90" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">tuning</text>
+<text x="449" y="118" font-size="14" text-anchor="middle" fill="currentColor">ranked answers</text>
+<text x="449" y="142" font-size="14" text-anchor="middle" fill="var(--muted)">33k prompts</text>
+<text x="449" y="164" font-size="13" text-anchor="middle" fill="var(--muted)">InstructGPT</text>
+<line x1="530" y1="115" x2="548" y2="115" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="550" y="40" width="158" height="150" rx="8" fill="var(--c5)" fill-opacity="0.12" stroke="var(--c5)" stroke-width="2"/>
+<text x="629" y="70" font-size="16" text-anchor="middle" fill="currentColor" font-weight="bold">Reasoning RL</text>
+<text x="629" y="98" font-size="14" text-anchor="middle" fill="currentColor">checkable answers</text>
+<text x="629" y="122" font-size="14" text-anchor="middle" fill="var(--muted)">10,400 steps</text>
+<text x="629" y="144" font-size="13" text-anchor="middle" fill="var(--muted)">DeepSeek-R1-Zero</text>
+<text x="360" y="222" font-size="14" text-anchor="middle" fill="var(--muted)">Compute falls at each step: InstructGPT 175B SFT used 4.9 petaflop/s-days,</text>
+<text x="360" y="242" font-size="14" text-anchor="middle" fill="var(--muted)">against 3,640 for pre-training GPT-3 (0.13%).</text>
+</svg>

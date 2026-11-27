@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">One pass against token-by-token generation</title>
+<desc id="d">Horizontal bars of wall time on one CPU with GPT-2 small, from a single measurement. Scoring 150 tokens in one pass took 130 milliseconds. Generating 50 tokens after a 100-token prompt took 1,157 milliseconds with a key-value cache and 3,918 milliseconds without.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10.0" y="54.0" font-size="15" text-anchor="start" fill="currentColor">Score 150 tokens in one pass</text>
+<rect x="10.0" y="62.0" width="12.6" height="28.0" rx="4" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="30.6" y="83.0" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">130 ms  (0.9 ms per token)</text>
+<text x="10.0" y="124.0" font-size="15" text-anchor="start" fill="currentColor">Generate 50 tokens, with a cache</text>
+<rect x="10.0" y="132.0" width="112.2" height="28.0" rx="4" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="130.2" y="153.0" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">1,157 ms  (23.1 ms per token)</text>
+<text x="10.0" y="194.0" font-size="15" text-anchor="start" fill="currentColor">Generate 50 tokens, no cache</text>
+<rect x="10.0" y="202.0" width="380.0" height="28.0" rx="4" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="398.0" y="223.0" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">3,918 ms  (78.4 ms per token)</text>
+<text x="10.0" y="276.0" font-size="14" text-anchor="start" fill="var(--muted)">One run on one CPU, each time the best of 3 calls. Your ratios will differ.</text>
+</svg>

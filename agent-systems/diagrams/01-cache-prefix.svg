@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Only a prefix of a request can be reused</title>
+<desc id="d">Three requests drawn as strips of tokens: tools, system, messages, then new tokens. Request 1 writes the prefix to the cache. Request 2 has the same prefix, so it is read from the cache and only the new tokens are processed. In request 3 a tool definition at the start was edited, so everything after the edit, which is the whole prompt, is processed again in alert color.</desc>
+<defs></defs>
+<text x="186" y="54" font-size="15" text-anchor="end" font-weight="bold" style="fill:var(--fg)">request 1</text>
+<text x="186" y="74" font-size="13" text-anchor="end" style="fill:var(--muted)">first call</text>
+<rect x="200" y="30" width="100" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.28"/>
+<text x="250" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">tools</text>
+<rect x="300" y="30" width="90" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.28"/>
+<text x="345" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">system</text>
+<rect x="390" y="30" width="140" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.28"/>
+<text x="460" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">messages</text>
+<text x="200" y="108" font-size="13" text-anchor="start" style="fill:var(--muted)">mark the end, write the prefix</text>
+<text x="186" y="164" font-size="15" text-anchor="end" font-weight="bold" style="fill:var(--fg)">request 2</text>
+<text x="186" y="184" font-size="13" text-anchor="end" style="fill:var(--muted)">same prefix</text>
+<rect x="200" y="140" width="100" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="250" y="173" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">tools</text>
+<rect x="300" y="140" width="90" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="345" y="173" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">system</text>
+<rect x="390" y="140" width="140" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="460" y="173" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">messages</text>
+<rect x="530" y="140" width="110" height="56" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.12"/>
+<text x="585" y="173" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">new tokens</text>
+<text x="200" y="218" font-size="13" text-anchor="start" style="fill:var(--muted)">prefix read from cache, only the new part is fresh</text>
+<text x="186" y="274" font-size="15" text-anchor="end" font-weight="bold" style="fill:var(--fg)">request 3</text>
+<text x="186" y="294" font-size="13" text-anchor="end" style="fill:var(--muted)">a tool was edited</text>
+<rect x="200" y="250" width="100" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="250" y="283" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">tools</text>
+<rect x="300" y="250" width="90" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="345" y="283" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">system</text>
+<rect x="390" y="250" width="140" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="460" y="283" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">messages</text>
+<rect x="530" y="250" width="110" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.12"/>
+<text x="585" y="283" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">new tokens</text>
+<text x="200" y="328" font-size="13" text-anchor="start" style="fill:var(--muted)">everything after the edit is processed again</text>
+<text x="200" y="350" font-size="13" text-anchor="start" style="fill:var(--muted)">fill strength: strong = read from cache, light outline = new tokens</text>
+</svg>

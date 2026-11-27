@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" font-family="system-ui, sans-serif">
+  <title>Four combinations of a metadata service and a preview route, and whether the attacker got the role's keys</title>
+  <desc>A table with four rows. With the first metadata service version and a preview route that fetches any URL, the attacker's request is answered 200 and the role's keys leak. With the second version and a route that fetches any URL with a plain GET, the answer is 401 and nothing leaks. With the second version and a route that forwards the caller's method and headers, the answer is 200 and the keys leak. With the first version and an allowlist of destinations, the answer is 403 and nothing leaks. The servers are the author's model.</desc>
+  <text x="20" y="24" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">Metadata service</text>
+  <text x="150" y="24" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">Preview route</text>
+  <text x="400" y="24" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">Answer</text>
+  <text x="490" y="24" text-anchor="start" font-size="13" font-weight="bold" fill="currentColor">Outcome</text>
+  <text x="20" y="66" text-anchor="start" font-size="14" fill="currentColor">IMDS v1</text>
+  <text x="150" y="66" text-anchor="start" font-size="14" fill="currentColor">fetches any URL</text>
+  <text x="400" y="66" text-anchor="start" font-size="14" fill="currentColor">200</text>
+  <rect x="490" y="42" width="210" height="40" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="595" y="66.55" text-anchor="middle" font-size="13" fill="currentColor">role's keys leaked</text>
+  <text x="20" y="118" text-anchor="start" font-size="14" fill="currentColor">IMDS v2</text>
+  <text x="150" y="118" text-anchor="start" font-size="14" fill="currentColor">fetches any URL, GET only</text>
+  <text x="400" y="118" text-anchor="start" font-size="14" fill="currentColor">401</text>
+  <rect x="490" y="94" width="210" height="40" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="595" y="118.55" text-anchor="middle" font-size="13" fill="currentColor">stopped, nothing leaked</text>
+  <text x="20" y="170" text-anchor="start" font-size="14" fill="currentColor">IMDS v2</text>
+  <text x="150" y="170" text-anchor="start" font-size="14" fill="currentColor">forwards method and headers</text>
+  <text x="400" y="170" text-anchor="start" font-size="14" fill="currentColor">200</text>
+  <rect x="490" y="146" width="210" height="40" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="595" y="170.55" text-anchor="middle" font-size="13" fill="currentColor">role's keys leaked</text>
+  <text x="20" y="222" text-anchor="start" font-size="14" fill="currentColor">IMDS v1</text>
+  <text x="150" y="222" text-anchor="start" font-size="14" fill="currentColor">allowlist of destinations</text>
+  <text x="400" y="222" text-anchor="start" font-size="14" fill="currentColor">403</text>
+  <rect x="490" y="198" width="210" height="40" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="595" y="222.55" text-anchor="middle" font-size="13" fill="currentColor">stopped, nothing leaked</text>
+  <text x="20" y="266" text-anchor="start" font-size="13" fill="var(--muted)">Alert outline: the keys left through the public route. Control outline: a check stopped the request.</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="system-ui, sans-serif">
+  <title>How a change in a prompt invalidates the prefix cache</title>
+  <desc>Three rows of five blocks, each block hashed together with the hash before it. First row: the cached prompt, all five blocks stored. Second row: a timestamp in block 1 changed, so all five blocks must be recomputed. Third row: one token in block 4 changed, so blocks 1 to 3 are reused and blocks 4 and 5 are recomputed.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="168.0" y="30.0" text-anchor="start" font-size="14" fill="var(--muted)">each block's hash includes the hash of the block before it</text>
+  <text x="14.0" y="72.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Cached prompt</text>
+  <text x="14.0" y="92.0" text-anchor="start" font-size="13" fill="var(--muted)">system + question</text>
+  <rect x="168.0" y="50.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="210.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">block 1</text>
+  <text x="210.0" y="92.0" text-anchor="middle" font-size="13" fill="var(--muted)">stored</text>
+  <line x1="254.0" y1="76.0" x2="271.0" y2="76.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="274.0" y="50.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="316.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">block 2</text>
+  <text x="316.0" y="92.0" text-anchor="middle" font-size="13" fill="var(--muted)">stored</text>
+  <line x1="360.0" y1="76.0" x2="377.0" y2="76.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380.0" y="50.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="422.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">block 3</text>
+  <text x="422.0" y="92.0" text-anchor="middle" font-size="13" fill="var(--muted)">stored</text>
+  <line x1="466.0" y1="76.0" x2="483.0" y2="76.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="486.0" y="50.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="528.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">block 4</text>
+  <text x="528.0" y="92.0" text-anchor="middle" font-size="13" fill="var(--muted)">stored</text>
+  <line x1="572.0" y1="76.0" x2="589.0" y2="76.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="592.0" y="50.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="634.0" y="72.0" text-anchor="middle" font-size="14" fill="currentColor">block 5</text>
+  <text x="634.0" y="92.0" text-anchor="middle" font-size="13" fill="var(--muted)">stored</text>
+  <text x="14.0" y="172.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Timestamp first</text>
+  <text x="14.0" y="192.0" text-anchor="start" font-size="13" fill="var(--muted)">block 1 differs</text>
+  <rect x="168.0" y="150.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="210.0" y="172.0" text-anchor="middle" font-size="14" fill="currentColor">block 1</text>
+  <text x="210.0" y="192.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <line x1="254.0" y1="176.0" x2="271.0" y2="176.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="274.0" y="150.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="316.0" y="172.0" text-anchor="middle" font-size="14" fill="currentColor">block 2</text>
+  <text x="316.0" y="192.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <line x1="360.0" y1="176.0" x2="377.0" y2="176.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380.0" y="150.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="422.0" y="172.0" text-anchor="middle" font-size="14" fill="currentColor">block 3</text>
+  <text x="422.0" y="192.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <line x1="466.0" y1="176.0" x2="483.0" y2="176.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="486.0" y="150.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="528.0" y="172.0" text-anchor="middle" font-size="14" fill="currentColor">block 4</text>
+  <text x="528.0" y="192.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <line x1="572.0" y1="176.0" x2="589.0" y2="176.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="592.0" y="150.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="634.0" y="172.0" text-anchor="middle" font-size="14" fill="currentColor">block 5</text>
+  <text x="634.0" y="192.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <text x="14.0" y="272.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Late change</text>
+  <text x="14.0" y="292.0" text-anchor="start" font-size="13" fill="var(--muted)">one token in block 4</text>
+  <rect x="168.0" y="250.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="210.0" y="272.0" text-anchor="middle" font-size="14" fill="currentColor">block 1</text>
+  <text x="210.0" y="292.0" text-anchor="middle" font-size="13" fill="var(--muted)">reused</text>
+  <line x1="254.0" y1="276.0" x2="271.0" y2="276.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="274.0" y="250.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="316.0" y="272.0" text-anchor="middle" font-size="14" fill="currentColor">block 2</text>
+  <text x="316.0" y="292.0" text-anchor="middle" font-size="13" fill="var(--muted)">reused</text>
+  <line x1="360.0" y1="276.0" x2="377.0" y2="276.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380.0" y="250.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="3"/>
+  <text x="422.0" y="272.0" text-anchor="middle" font-size="14" fill="currentColor">block 3</text>
+  <text x="422.0" y="292.0" text-anchor="middle" font-size="13" fill="var(--muted)">reused</text>
+  <line x1="466.0" y1="276.0" x2="483.0" y2="276.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="486.0" y="250.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="528.0" y="272.0" text-anchor="middle" font-size="14" fill="currentColor">block 4</text>
+  <text x="528.0" y="292.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <line x1="572.0" y1="276.0" x2="589.0" y2="276.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="592.0" y="250.0" width="84.0" height="52.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="634.0" y="272.0" text-anchor="middle" font-size="14" fill="currentColor">block 5</text>
+  <text x="634.0" y="292.0" text-anchor="middle" font-size="13" fill="var(--muted)">recomputed</text>
+  <text x="14.0" y="340.0" text-anchor="start" font-size="13" fill="var(--muted)">Cache-colored outline: found by its hash. Waste-colored outline: recomputed.</text>
+  <text x="14.0" y="362.0" text-anchor="start" font-size="13" fill="var(--muted)">A block is reused only if every block before it matches, so put per-request text at the end of a prompt.</text>
+</svg>

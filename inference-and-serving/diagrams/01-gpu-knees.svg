@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>The knee for three GPUs and three precisions</title>
+  <desc>Horizontal bars, one per GPU and precision: the number of tokens per pass at which a weight matrix multiply becomes compute-bound. A100: 153, 77 and 153. H100: 295, 148 and 295. H200: 206, 103 and 206. Sixteen-bit weights and sixteen-bit math set the first bar; eight-bit weights with sixteen-bit math halve it; eight-bit weights with eight-bit math, which doubles the math rate, bring it back. A dashed line marks the 150 tokens the lecture assumes.</desc>
+  <text x="14.0" y="24.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">Tokens per pass where a weight matrix multiply turns compute-bound</text>
+  <text x="14.0" y="44.0" text-anchor="start" font-size="14" fill="var(--muted)">knee = (peak FLOP/s / bytes per second) x weight bits / 16</text>
+  <text x="14.0" y="79.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">A100 80GB SXM</text>
+  <rect x="300.0" y="62.0" width="183.6" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="78.0" text-anchor="end" font-size="13" fill="currentColor">16-bit weights, 16-bit math</text>
+  <text x="497.6" y="78.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">153</text>
+  <rect x="300.0" y="90.0" width="91.8" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="106.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 16-bit math</text>
+  <text x="405.8" y="106.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">77</text>
+  <rect x="300.0" y="118.0" width="183.6" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="134.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 8-bit math</text>
+  <text x="497.6" y="134.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">153</text>
+  <text x="14.0" y="173.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">H100 SXM</text>
+  <rect x="300.0" y="156.0" width="354.3" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="172.0" text-anchor="end" font-size="13" fill="currentColor">16-bit weights, 16-bit math</text>
+  <text x="668.3" y="172.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">295</text>
+  <rect x="300.0" y="184.0" width="177.1" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="200.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 16-bit math</text>
+  <text x="491.1" y="200.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">148</text>
+  <rect x="300.0" y="212.0" width="354.4" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="228.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 8-bit math</text>
+  <text x="668.4" y="228.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">295</text>
+  <text x="14.0" y="267.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">H200 SXM</text>
+  <rect x="300.0" y="250.0" width="247.2" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="266.0" text-anchor="end" font-size="13" fill="currentColor">16-bit weights, 16-bit math</text>
+  <text x="561.2" y="266.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">206</text>
+  <rect x="300.0" y="278.0" width="123.6" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="294.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 16-bit math</text>
+  <text x="437.6" y="294.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">103</text>
+  <rect x="300.0" y="306.0" width="247.4" height="20.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="292.0" y="322.0" text-anchor="end" font-size="13" fill="currentColor">8-bit weights, 8-bit math</text>
+  <text x="561.4" y="322.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">206</text>
+  <line x1="480.0" y1="54.0" x2="480.0" y2="320.0" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="486.0" y="50.0" text-anchor="start" font-size="13" fill="currentColor">150: the lecture's assumed GPU</text>
+</svg>

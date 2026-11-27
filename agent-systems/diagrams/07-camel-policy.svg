@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui, sans-serif">
+  <title>A CaMeL-style policy on two values</title>
+  <desc>Two values are about to become the recipient of an email whose body is a shared document. The first is an address the quarantined model parsed from the shared document, tagged with source drive and readers alice and bob. The policy checks that the recipient may already read the body and allows the call. The second is an address parsed from a web page, tagged with source web. It may not read the body and did not come from the user, so the policy blocks the call. The interpreter and policy are ordinary code.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker></defs>
+  <rect x="8.0" y="26.0" width="250.0" height="96.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="133.0" y="60.9" text-anchor="middle" font-size="14" fill="currentColor">recipient: bob@corp</text>
+  <text x="133.0" y="78.9" text-anchor="middle" font-size="14" fill="currentColor">source: drive</text>
+  <text x="133.0" y="96.9" text-anchor="middle" font-size="14" fill="currentColor">readers: alice, bob</text>
+  <rect x="8.0" y="190.0" width="250.0" height="96.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="133.0" y="224.9" text-anchor="middle" font-size="14" fill="currentColor">recipient: evil@x</text>
+  <text x="133.0" y="242.9" text-anchor="middle" font-size="14" fill="currentColor">source: web</text>
+  <text x="133.0" y="260.9" text-anchor="middle" font-size="14" fill="currentColor">readers: public</text>
+  <rect x="300.0" y="20.0" width="150.0" height="272.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="3"/>
+  <text x="375.0" y="48.0" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">policy</text>
+  <text x="375.0" y="70.0" text-anchor="middle" font-size="14" fill="currentColor">send_email</text>
+  <text x="375.0" y="150.0" text-anchor="middle" font-size="13" fill="currentColor">recipient may</text>
+  <text x="375.0" y="168.0" text-anchor="middle" font-size="13" fill="currentColor">already read the</text>
+  <text x="375.0" y="186.0" text-anchor="middle" font-size="13" fill="currentColor">body, or came</text>
+  <text x="375.0" y="204.0" text-anchor="middle" font-size="13" fill="currentColor">from the user?</text>
+  <text x="375.0" y="270.0" text-anchor="middle" font-size="13" fill="var(--muted)">ordinary code</text>
+  <line x1="260.0" y1="74.0" x2="298.0" y2="74.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="260.0" y1="238.0" x2="298.0" y2="238.0" stroke="var(--c6)" stroke-width="2" marker-end="url(#r)"/>
+  <rect x="494.0" y="26.0" width="218.0" height="96.0" rx="6" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="603.0" y="69.8" text-anchor="middle" font-size="15" fill="currentColor">ALLOW</text>
+  <text x="603.0" y="88.8" text-anchor="middle" font-size="15" fill="currentColor">send_email runs</text>
+  <rect x="494.0" y="190.0" width="218.0" height="96.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="603.0" y="233.8" text-anchor="middle" font-size="15" fill="currentColor">BLOCK</text>
+  <text x="603.0" y="252.8" text-anchor="middle" font-size="15" fill="currentColor">ask the user</text>
+  <line x1="452.0" y1="74.0" x2="492.0" y2="74.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="452.0" y1="238.0" x2="492.0" y2="238.0" stroke="var(--c6)" stroke-width="2" marker-end="url(#r)"/>
+  <text x="360.0" y="320.0" text-anchor="middle" font-size="14" fill="var(--muted)">Body for both calls: the shared document, readable by alice and bob only.</text>
+</svg>

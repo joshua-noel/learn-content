@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(37.58 151.6) scale(0.90571)" stroke-width="3.53312">
+    <path d="M0 62L0 18Q0 0 18 0L182 0Q200 0 200 18L200 122Q200 140 182 140L18 140Q0 140 0 122L0 78" fill="none" stroke="#9fbaaf"/>
+    <path d="M32 62L32 40Q32 26 46 26L154 26Q168 26 168 40L168 100Q168 114 154 114L46 114Q32 114 32 100L32 78" fill="none" stroke="#9fbaaf"/>
+    <path d="M62 62L62 58Q62 48 72 48L128 48Q138 48 138 58L138 82Q138 92 128 92L72 92Q62 92 62 82L62 78" fill="none" stroke="#9fbaaf"/>
+    <rect x="88" y="54" width="24" height="32" rx="7" fill="#f0a35e" stroke="#f0a35e"/>
+    <line x1="-18" y1="70" x2="82.45" y2="70" fill="none" stroke="#eff1ed"/>
+    <path d="M77.59 65.68L84 70L77.59 74.32" fill="none" stroke="#eff1ed"/>
+    <circle cx="0" cy="70" r="8" fill="#f0a35e" stroke="#2f6b57"/>
+    <line x1="32" y1="62" x2="32" y2="78" fill="none" stroke="#eff1ed"/>
+    <line x1="62" y1="62" x2="62" y2="78" fill="none" stroke="#eff1ed"/>
+    <line x1="-18" y1="32" x2="-7" y2="32" fill="none" stroke="#9fbaaf" stroke-dasharray="3.31 4.42"/>
+    <line x1="-7" y1="25" x2="-7" y2="39" fill="none" stroke="#9fbaaf"/>
+    <line x1="-18" y1="108" x2="-7" y2="108" fill="none" stroke="#9fbaaf" stroke-dasharray="3.31 4.42"/>
+    <line x1="-7" y1="101" x2="-7" y2="115" fill="none" stroke="#9fbaaf"/>
+  </g>
+</svg>

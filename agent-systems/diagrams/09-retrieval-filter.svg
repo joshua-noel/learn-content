@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" role="img" aria-labelledby="t d">
+<title id="t">Where the access filter runs in retrieval, with the three results from the lecture's example</title>
+<desc id="d">For a user in engineering asking about salaries, three designs. With no filter, the top three results include two payroll documents the user may not see. With a filter applied after the top three are found, only one result is left and the others are wasted. With the filter applied inside the search, three allowed documents are returned and no payroll document is scored.</desc>
+<defs></defs>
+<rect x="10" y="14" width="700" height="100" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5"/>
+<text x="24" y="44" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">No filter</text>
+<text x="24" y="68" font-size="13" text-anchor="start" style="fill:var(--muted)">the model is told to withhold</text>
+<rect x="330" y="38" width="118" height="50" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="389" y="67.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">payroll-2</text>
+<rect x="456" y="38" width="118" height="50" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="515" y="67.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">payroll-1</text>
+<rect x="582" y="38" width="118" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="641" y="67.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">handbook-1</text>
+<rect x="10" y="126" width="700" height="100" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5"/>
+<text x="24" y="156" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Filter after search</text>
+<text x="24" y="180" font-size="13" text-anchor="start" style="fill:var(--muted)">top 3, then drop</text>
+<rect x="330" y="150" width="118" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="389" y="179.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">handbook-1</text>
+<rect x="10" y="238" width="700" height="100" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5"/>
+<text x="24" y="268" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Filter inside search</text>
+<text x="24" y="292" font-size="13" text-anchor="start" style="fill:var(--muted)">only allowed documents are scored</text>
+<rect x="330" y="262" width="118" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="389" y="291.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">handbook-1</text>
+<rect x="456" y="262" width="118" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="515" y="291.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">eng-1</text>
+<rect x="582" y="262" width="118" height="50" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="641" y="291.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">handbook-2</text>
+<text x="10" y="372" font-size="13" text-anchor="start" style="fill:var(--muted)">Highlighted documents are ones the user may not see.</text>
+<text x="10" y="392" font-size="13" text-anchor="start" style="fill:var(--muted)">The user is in engineering, and the query asks about salary and bonus.</text>
+</svg>

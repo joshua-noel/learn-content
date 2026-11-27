@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>How much a compromised thumbnailer can use, in three designs</title>
+  <desc>A bar chart on a logarithmic axis. Design 1, one credential for the whole file store, lets a compromised thumbnailer use 80,008 action and object pairs. Design 2, read the uploads folder and write the thumbnails folder, lets it use 20,000. Design 3, a grant made for one job, lets it use 2. These are counts from the author's own model of Parcel with 10,000 files.</desc>
+  <text x="12" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Pairs (action, object) a compromised thumbnailer may use</text>
+  <text x="12" y="73" text-anchor="start" font-size="14" fill="currentColor">1  One credential for the store</text>
+  <rect x="262" y="56" width="323.607" height="26" rx="3" fill="var(--c6)"/>
+  <text x="593.607" y="74" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">80,008</text>
+  <text x="12" y="127" text-anchor="start" font-size="14" fill="currentColor">2  Read uploads, write thumbs</text>
+  <rect x="262" y="110" width="283.868" height="26" rx="3" fill="var(--c6)"/>
+  <text x="553.868" y="128" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">20,000</text>
+  <text x="12" y="181" text-anchor="start" font-size="14" fill="currentColor">3  A grant for one job</text>
+  <rect x="262" y="164" width="19.868" height="26" rx="3" fill="var(--c6)"/>
+  <text x="289.868" y="182" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2</text>
+  <line x1="262" y1="220" x2="592" y2="220" stroke="var(--border)" stroke-width="2"/>
+  <line x1="262" y1="220" x2="262" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="262" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">1</text>
+  <line x1="328" y1="220" x2="328" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="328" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">10</text>
+  <line x1="394" y1="220" x2="394" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="394" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">100</text>
+  <line x1="460" y1="220" x2="460" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="460" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">1,000</text>
+  <line x1="526" y1="220" x2="526" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="526" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">10,000</text>
+  <line x1="592" y1="220" x2="592" y2="226" stroke="var(--border)" stroke-width="2"/>
+  <text x="592" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">100,000</text>
+  <text x="12" y="244" text-anchor="start" font-size="13" fill="var(--muted)">Log scale: each tick is 10x</text>
+  <text x="12" y="280" text-anchor="start" font-size="13" fill="var(--muted)">Design 1 over design 3: 40,004 times. Counts from my own model of Parcel with 10,000 files.</text>
+</svg>

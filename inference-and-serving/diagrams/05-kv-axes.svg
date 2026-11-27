@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img">
+<title>Keys are quantized along tokens within a channel; values are quantized along channels within a token</title>
+<desc>Two small grids of cells, rows are tokens and columns are channels. In the key cache two columns are marked as outlier channels in the accent color, and one group is drawn as a vertical box down one column: keys get one scale per channel, over a run of tokens. In the value cache one group is drawn as a horizontal box across one row: values get one scale per token, over a run of channels. This is the layout the KIVI paper reports works best for 2-bit caches.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="60.0" y="30.0" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Keys: a group runs down one channel</text>
+<rect x="60.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="60.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="82.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="104.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="126.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="148.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="170.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--accent);fill-opacity:0.85;stroke:none;stroke-width:1.5;"/>
+<rect x="192.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="214.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="168.0" y="48.0" width="24.0" height="178.0" rx="3" style="fill:none;fill-opacity:1.0;stroke:var(--fg);stroke-width:2.5;"/>
+<text x="60.0" y="248.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">channels  →</text>
+<text x="50.0" y="138.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">tokens</text>
+<text x="60.0" y="272.0" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">outlier channels stay in their own groups</text>
+<text x="400.0" y="30.0" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Values: a group runs across one token</text>
+<rect x="400.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="50.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="72.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="94.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="116.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="138.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="160.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="182.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="400.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="422.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="444.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="466.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="488.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="510.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="532.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="554.0" y="204.0" width="20.0" height="20.0" rx="0" style="fill:var(--c3);fill-opacity:0.25;stroke:none;stroke-width:1.5;"/>
+<rect x="398.0" y="114.0" width="178.0" height="24.0" rx="3" style="fill:none;fill-opacity:1.0;stroke:var(--fg);stroke-width:2.5;"/>
+<text x="400.0" y="248.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">channels  →</text>
+<text x="390.0" y="138.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">tokens</text>
+<text x="400.0" y="272.0" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">no outlier pattern was reported</text>
+<text x="360.0" y="318.0" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Schematic of the layout; the grids here are 8 by 8, real caches are far larger.</text>
+</svg>

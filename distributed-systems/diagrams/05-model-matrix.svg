@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Which histories each model allows</title>
+<desc id="d">A table with four histories and four checks. History 1, a read that sees the write, passes everything. History 2, a stale read by another client, is rejected by linearizability only. History 3, a client that does not see its own write, is rejected by linearizability, sequential consistency and read-your-writes. History 4, a read that goes backwards, is rejected by linearizability, sequential consistency and monotonic reads.</desc>
+<defs></defs>
+<text x="321" y="24" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Linearizable</text>
+<text x="431" y="24" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Sequential</text>
+<text x="541" y="24" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Read-your-writes</text>
+<text x="651" y="24" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Monotonic reads</text>
+<text x="375" y="44" font-size="13" text-anchor="middle" style="fill:var(--muted)">whole system</text>
+<text x="595" y="44" font-size="13" text-anchor="middle" style="fill:var(--muted)">each client</text>
+<text x="20" y="90" font-size="14" text-anchor="start" style="fill:var(--fg)">H1 read sees the write</text>
+<rect x="270" y="60" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="320" y="88" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="380" y="60" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="430" y="88" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="490" y="60" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="540" y="88" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="600" y="60" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="650" y="88" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<text x="20" y="148" font-size="14" text-anchor="start" style="fill:var(--fg)">H2 stale read, other client</text>
+<rect x="270" y="118" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="320" y="146" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="380" y="118" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="430" y="146" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="490" y="118" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="540" y="146" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="600" y="118" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="650" y="146" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<text x="20" y="206" font-size="14" text-anchor="start" style="fill:var(--fg)">H3 own write not seen</text>
+<rect x="270" y="176" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="320" y="204" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="380" y="176" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="430" y="204" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="490" y="176" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="540" y="204" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="600" y="176" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="650" y="204" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<text x="20" y="264" font-size="14" text-anchor="start" style="fill:var(--fg)">H4 read goes backwards</text>
+<rect x="270" y="234" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="320" y="262" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="380" y="234" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="430" y="262" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<rect x="490" y="234" width="100" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="540" y="262" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">allowed</text>
+<rect x="600" y="234" width="100" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="650" y="262" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">ruled out</text>
+<text x="20" y="306" font-size="13" text-anchor="start" style="fill:var(--muted)">Computed by the checker in the Deep section. A history is one short run of reads and writes;</text>
+<text x="20" y="324" font-size="13" text-anchor="start" style="fill:var(--muted)">the stale read of H2 is invisible to a client's own promises but not to real-time order.</text>
+</svg>

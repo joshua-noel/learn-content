@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>The life of a session, step by step</title>
+  <desc>Six steps. At login, the password is hashed with the same work whether or not the name exists. A new random session id is created, and only its hash is stored on the server. The id goes to the browser in a cookie with Secure, HttpOnly and SameSite settings. On every request the server looks up the hash and checks idle and absolute expiry. At logout and at expiry the server deletes the session; clearing the cookie alone is not enough.</desc>
+  <rect x="12" y="14" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="137" y="41.9" text-anchor="middle" font-size="14" fill="currentColor">1  Verify the password</text>
+  <text x="280" y="42" text-anchor="start" font-size="13" fill="currentColor">slow salted hash; the same work for an unknown name</text>
+  <rect x="12" y="72" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="137" y="99.9" text-anchor="middle" font-size="14" fill="currentColor">2  Create a new session id</text>
+  <text x="280" y="100" text-anchor="start" font-size="13" fill="currentColor">128 random bits, renewed at login, never reused</text>
+  <rect x="12" y="130" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="137" y="157.9" text-anchor="middle" font-size="14" fill="currentColor">3  Store only its hash</text>
+  <text x="280" y="158" text-anchor="start" font-size="13" fill="currentColor">a read of the store alone does not yield usable cookies</text>
+  <rect x="12" y="188" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="137" y="215.9" text-anchor="middle" font-size="14" fill="currentColor">4  Send it as a cookie</text>
+  <text x="280" y="216" text-anchor="start" font-size="13" fill="currentColor">Secure, HttpOnly, SameSite; never in the URL</text>
+  <rect x="12" y="246" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="137" y="273.9" text-anchor="middle" font-size="14" fill="currentColor">5  Check on every request</text>
+  <text x="280" y="274" text-anchor="start" font-size="13" fill="currentColor">look up, then idle and absolute expiry</text>
+  <rect x="12" y="304" width="250" height="46" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="137" y="331.9" text-anchor="middle" font-size="14" fill="currentColor">6  Destroy it on the server</text>
+  <text x="280" y="332" text-anchor="start" font-size="13" fill="currentColor">at logout and at expiry; clearing the cookie is not enough</text>
+</svg>

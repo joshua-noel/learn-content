@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Five ways to charge a token bucket</title>
+<desc id="d">Bars show how much of a team's tokens-per-minute limit each charging rule actually let through, on average, in my simulation: holding max_tokens and never settling lets through 17 percent; settling at the end 92 percent; a 65,536 max_tokens hold 19 percent; charging afterwards 101 percent with a busiest minute at 112 percent; holding a learned p90 estimate and settling 100 percent with a busiest minute at 107 percent.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="13" text-anchor="start" style="fill:var(--muted)">Charging rule</text>
+<text x="300" y="26" font-size="13" text-anchor="start" style="fill:var(--muted)">average use of the limit</text>
+<text x="640" y="26" font-size="13" text-anchor="start" style="fill:var(--muted)">average</text>
+<line x1="575" y1="40" x2="575" y2="290" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="575" y="308" font-size="13" text-anchor="middle" style="fill:var(--fg)">the limit (100%)</text>
+<text x="20" y="74" font-size="14" text-anchor="start" style="fill:var(--fg)">1 hold max_tokens, never settle</text>
+<rect x="300" y="56" width="46.75" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="640" y="75" font-size="14" text-anchor="start" style="fill:var(--fg)">17%</text>
+<circle cx="355" cy="69" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="20" y="122" font-size="14" text-anchor="start" style="fill:var(--fg)">2 hold max_tokens, settle at the end</text>
+<rect x="300" y="104" width="253" height="26" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="640" y="123" font-size="14" text-anchor="start" style="fill:var(--fg)">92%</text>
+<circle cx="594.25" cy="117" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="20" y="170" font-size="14" text-anchor="start" style="fill:var(--fg)">2b same, max_tokens 65,536</text>
+<rect x="300" y="152" width="52.25" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="640" y="171" font-size="14" text-anchor="start" style="fill:var(--fg)">19%</text>
+<circle cx="357.75" cy="165" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="20" y="218" font-size="14" text-anchor="start" style="fill:var(--fg)">3 charge actual tokens afterwards</text>
+<rect x="300" y="200" width="277.75" height="26" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="640" y="219" font-size="14" text-anchor="start" style="fill:var(--fg)">101%</text>
+<circle cx="608" cy="213" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="20" y="266" font-size="14" text-anchor="start" style="fill:var(--fg)">4 hold a learned p90, settle</text>
+<rect x="300" y="248" width="275" height="26" rx="2" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.6"/>
+<text x="640" y="267" font-size="14" text-anchor="start" style="fill:var(--fg)">100%</text>
+<circle cx="594.25" cy="261" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="24" cy="320" r="5" style="fill:var(--fg);stroke:var(--fg);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="36" y="325" font-size="13" text-anchor="start" style="fill:var(--muted)">busiest minute (my simulation; offered load 1.7 times the limit)</text>
+</svg>

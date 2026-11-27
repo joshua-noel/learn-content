@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" preserveAspectRatio="xMidYMid slice" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(41.35 161.23) scale(0.80253)" stroke-width="3.98738">
+    <line x1="98" y1="20" x2="30" y2="48" fill="none" stroke="#c8372d"/>
+    <line x1="30" y1="68" x2="13" y2="102" fill="none" stroke="#c8372d"/>
+    <line x1="30" y1="68" x2="47" y2="102" fill="none" stroke="#767574"/>
+    <line x1="98" y1="20" x2="98" y2="48" fill="none" stroke="#767574"/>
+    <line x1="98" y1="68" x2="81" y2="102" fill="none" stroke="#767574"/>
+    <line x1="98" y1="68" x2="115" y2="102" fill="none" stroke="#767574"/>
+    <line x1="98" y1="20" x2="166" y2="48" fill="none" stroke="#767574"/>
+    <line x1="166" y1="68" x2="149" y2="102" fill="none" stroke="#767574"/>
+    <line x1="166" y1="68" x2="183" y2="102" fill="none" stroke="#767574"/>
+    <rect x="66" y="0" width="64" height="20" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="87.33" y1="4" x2="87.33" y2="16" fill="none" stroke="#767574"/>
+    <line x1="108.67" y1="4" x2="108.67" y2="16" fill="none" stroke="#767574"/>
+    <rect x="6" y="48" width="48" height="20" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="30" y1="52" x2="30" y2="64" fill="none" stroke="#767574"/>
+    <rect x="74" y="48" width="48" height="20" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="98" y1="52" x2="98" y2="64" fill="none" stroke="#767574"/>
+    <rect x="142" y="48" width="48" height="20" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="166" y1="52" x2="166" y2="64" fill="none" stroke="#767574"/>
+    <rect x="0" y="100" width="28" height="34" rx="4" fill="#c8372d" stroke="#c8372d"/>
+    <line x1="7" y1="114" x2="21" y2="114" fill="none" stroke="#ece9e1"/>
+    <line x1="7" y1="124" x2="17" y2="124" fill="none" stroke="#ece9e1"/>
+    <rect x="34" y="100" width="28" height="34" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="41" y1="114" x2="55" y2="114" fill="none" stroke="#767574"/>
+    <line x1="41" y1="124" x2="51" y2="124" fill="none" stroke="#767574"/>
+    <rect x="68" y="100" width="28" height="34" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="75" y1="114" x2="89" y2="114" fill="none" stroke="#767574"/>
+    <line x1="75" y1="124" x2="85" y2="124" fill="none" stroke="#767574"/>
+    <rect x="102" y="100" width="28" height="34" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="109" y1="114" x2="123" y2="114" fill="none" stroke="#767574"/>
+    <line x1="109" y1="124" x2="119" y2="124" fill="none" stroke="#767574"/>
+    <rect x="136" y="100" width="28" height="34" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="143" y1="114" x2="157" y2="114" fill="none" stroke="#767574"/>
+    <line x1="143" y1="124" x2="153" y2="124" fill="none" stroke="#767574"/>
+    <rect x="170" y="100" width="28" height="34" rx="4" fill="#cecbc5" stroke="#222326"/>
+    <line x1="177" y1="114" x2="191" y2="114" fill="none" stroke="#767574"/>
+    <line x1="177" y1="124" x2="187" y2="124" fill="none" stroke="#767574"/>
+    <path d="M-12 4L-12 -12L4 -12" fill="none" stroke="#222326"/>
+    <path d="M208 4L208 -12L192 -12" fill="none" stroke="#222326"/>
+    <path d="M-12 130L-12 146L4 146" fill="none" stroke="#222326"/>
+    <path d="M208 130L208 146L192 146" fill="none" stroke="#222326"/>
+  </g>
+</svg>

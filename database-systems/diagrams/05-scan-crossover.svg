@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" role="img" aria-labelledby="t d">
+<title id="t">Time to read a growing share of the orders table with each scan type</title>
+<desc id="d">A line chart with eight shares of the table on the horizontal axis, from 0.1 percent to 75 percent, evenly spaced. The sequential scan is nearly flat at 10 to 15 milliseconds. The index scan rises steeply to 124 milliseconds. The bitmap scan rises gently to 16 milliseconds and is level with the sequential scan at the right. A highlighted band between 30 and 60 percent marks where the planner switches to the sequential scan.</desc>
+<defs></defs>
+<rect x="420" y="50" width="70" height="310" style="fill:var(--accent)" fill-opacity="0.16"/>
+<text x="455" y="44" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">planner switches</text>
+<line x1="70" y1="360" x2="570" y2="360" style="stroke:var(--border);stroke-width:1"/>
+<text x="62" y="365" font-size="13" text-anchor="end" style="fill:var(--muted)">0</text>
+<line x1="70" y1="267.692" x2="570" y2="267.692" style="stroke:var(--border);stroke-width:1"/>
+<text x="62" y="272.692" font-size="13" text-anchor="end" style="fill:var(--muted)">40</text>
+<line x1="70" y1="175.385" x2="570" y2="175.385" style="stroke:var(--border);stroke-width:1"/>
+<text x="62" y="180.385" font-size="13" text-anchor="end" style="fill:var(--muted)">80</text>
+<line x1="70" y1="83.0769" x2="570" y2="83.0769" style="stroke:var(--border);stroke-width:1"/>
+<text x="62" y="88.0769" font-size="13" text-anchor="end" style="fill:var(--muted)">120</text>
+<text x="18" y="210" font-size="13" text-anchor="start" style="fill:var(--muted)">ms</text>
+<text x="70" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">0.1%</text>
+<text x="140" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">0.8%</text>
+<text x="210" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">3.8%</text>
+<text x="280" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">7.5%</text>
+<text x="350" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">15%</text>
+<text x="420" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">30%</text>
+<text x="490" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">60.1%</text>
+<text x="560" y="382" font-size="13" text-anchor="middle" style="fill:var(--muted)">75%</text>
+<text x="315" y="408" font-size="13" text-anchor="middle" style="fill:var(--muted)">share of the table returned (steps are evenly spaced, not to scale)</text>
+<path d="M70,335.4 L140,337.5 L210,336.254 L280,336.254 L350,334.615 L420,328.685 L490,326.054 L560,325.615" style="fill:none;stroke:var(--c3);stroke-width:3"/>
+<circle cx="70" cy="335.4" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="140" cy="337.5" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="210" cy="336.254" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="280" cy="336.254" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="350" cy="334.615" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="420" cy="328.685" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="490" cy="326.054" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="560" cy="325.615" r="4" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="1.0"/>
+<path d="M70,359.585 L140,358.362 L210,352.292 L280,345.369 L350,330.185 L420,292.962 L490,226.8 L560,73.5231" style="fill:none;stroke:var(--c2);stroke-width:3"/>
+<circle cx="70" cy="359.585" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="140" cy="358.362" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="210" cy="352.292" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="280" cy="345.369" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="350" cy="330.185" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="420" cy="292.962" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="490" cy="226.8" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="560" cy="73.5231" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<path d="M70,359.515 L140,358.108 L210,354.069 L280,350.608 L350,344.377 L420,340.985 L490,328.731 L560,323.838" style="fill:none;stroke:var(--c2);stroke-width:3" stroke-dasharray="6 4"/>
+<circle cx="70" cy="359.515" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="140" cy="358.108" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="210" cy="354.069" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="280" cy="350.608" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="350" cy="344.377" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="420" cy="340.985" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="490" cy="328.731" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="560" cy="323.838" r="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="582" y="78.5231" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">index scan</text>
+<text x="582" y="319.615" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">sequential</text>
+<text x="582" y="337.615" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">scan</text>
+<text x="582" y="359.838" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">bitmap scan</text>
+<text x="582" y="377.838" font-size="13" text-anchor="start" style="fill:var(--muted)">(dashed)</text>
+<text x="360" y="424" font-size="13" text-anchor="middle" style="fill:var(--muted)">One run, PostgreSQL 16.2, fully cached. Median of nine.</text>
+<text x="360" y="442" font-size="13" text-anchor="middle" style="fill:var(--muted)">Timings on this machine varied by up to a factor of two between runs.</text>
+</svg>

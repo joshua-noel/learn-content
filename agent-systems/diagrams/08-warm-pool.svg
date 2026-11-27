@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">A warm pool hides boot time and each sandbox serves one tenant</title>
+<desc id="d">A session request takes a booted sandbox from the warm pool. The pool is refilled from a base snapshot that was built before any secret existed. The sandbox serves one session for one tenant and is destroyed afterward; it is never returned to the pool.</desc>
+<defs><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c5)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="10" y="50" width="150" height="70" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="85" y="81.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Session request</text>
+<text x="85" y="99.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">from the harness</text>
+<rect x="215" y="50" width="200" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="315" y="72.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Warm pool</text>
+<text x="315" y="90.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">booted and idle</text>
+<text x="315" y="108.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">no tenant data</text>
+<rect x="470" y="50" width="240" height="70" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="81.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Session sandbox</text>
+<text x="590" y="99.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">one tenant, one session</text>
+<line x1="160" y1="85" x2="213" y2="85" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="415" y1="85" x2="468" y2="85" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="215" y="210" width="200" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="315" y="241.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Base snapshot</text>
+<text x="315" y="259.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">built before any secret</text>
+<line x1="315" y1="208" x2="315" y2="122" style="stroke:var(--c5);stroke-width:2" marker-end="url(#ah-c5)"/>
+<text x="327" y="172" font-size="13" text-anchor="start" style="fill:var(--fg)">refill</text>
+<rect x="455" y="20" width="258" height="270" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="465" y="39" font-size="13" text-anchor="start" style="fill:var(--muted)">Never shared across tenants</text>
+<rect x="470" y="210" width="240" height="70" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="241.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Destroyed after use</text>
+<text x="590" y="259.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">not returned to the pool</text>
+<line x1="590" y1="122" x2="590" y2="208" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="602" y="172" font-size="13" text-anchor="start" style="fill:var(--fg)">session ends</text>
+<text x="10" y="318" font-size="13" text-anchor="start" style="fill:var(--muted)">Pool and snapshot hold no tenant data and no credentials.</text>
+</svg>

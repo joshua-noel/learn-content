@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">A little randomness in the election timeout removes most split votes</title>
+<desc id="d">Four ranges of election timeout in my simulation of 5 servers after the leader crashes: exactly 150 milliseconds, 150 to 155, 150 to 200 and 150 to 300. Left: the share of elections that needed more than one round because of a split vote, from about 94 percent with no randomness to 6.4 percent with the widest range. Right: the median time to a new leader, counted over the elections that finished within 10 seconds. With no randomness only 371 of 2,000 elections finished, so its median describes the lucky ones.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Elections needing more than one round</text>
+<text x="390" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Median time to a new leader</text>
+<text x="20" y="74" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">150-150 ms</text>
+<rect x="130" y="56" width="168.84" height="24" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="306.84" y="74" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">93.8%</text>
+<rect x="390" y="56" width="42.1077" height="24" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="440.108" y="74" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">322 ms</text>
+<text x="390" y="98" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--muted)">finished within 10 s: 371 of 2,000</text>
+<text x="20" y="136" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">150-155 ms</text>
+<rect x="130" y="118" width="162.9" height="24" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="300.9" y="136" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">90.5%</text>
+<rect x="390" y="118" width="156.269" height="24" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="554.269" y="136" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1195 ms</text>
+<text x="390" y="160" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--muted)">finished within 10 s: 1,996 of 2,000</text>
+<text x="20" y="198" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">150-200 ms</text>
+<rect x="130" y="180" width="38.88" height="24" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="176.88" y="198" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">21.6%</text>
+<rect x="390" y="180" width="20.1385" height="24" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="418.138" y="198" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">154 ms</text>
+<text x="390" y="222" font-size="13" text-anchor="start" style="fill:var(--muted)">finished within 10 s: 2,000 of 2,000</text>
+<text x="20" y="260" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">150-300 ms</text>
+<rect x="130" y="242" width="11.52" height="24" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="149.52" y="260" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">6.4%</text>
+<rect x="390" y="242" width="21.9692" height="24" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="419.969" y="260" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">168 ms</text>
+<text x="390" y="284" font-size="13" text-anchor="start" style="fill:var(--muted)">finished within 10 s: 2,000 of 2,000</text>
+<text x="20" y="310" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: 5 servers, the leader crashes, one-way delay median 7.5 ms, all logs equal,</text>
+<text x="20" y="328" font-size="13" text-anchor="start" style="fill:var(--muted)">2,000 crashes per row, seed 6. The median counts only the elections that finished.</text>
+<text x="20" y="346" font-size="13" text-anchor="start" style="fill:var(--muted)">The Raft paper measured its own implementation in its Figure 16; the numbers differ.</text>
+</svg>

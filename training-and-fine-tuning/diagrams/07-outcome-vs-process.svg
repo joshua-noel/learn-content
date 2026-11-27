@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" font-family="sans-serif">
+<title>A right answer reached through a wrong step</title>
+<desc>A five-step solution. A process reward model gives each step a probability of being correct: 0.98, 0.97, 0.95, 0.40 and 0.90. The outcome reward sees only the correct final answer and scores the solution 1. The process score is the product of the step probabilities, 0.325.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="40" width="118" height="70" rx="6" fill="var(--c1)" fill-opacity="0.35" stroke="var(--c1)" stroke-width="2"/>
+<text x="69" y="68" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">step 1</text>
+<text x="69" y="92" font-size="14" text-anchor="middle" fill="currentColor">p = 0.98</text>
+<line x1="130" y1="75" x2="148" y2="75" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="150" y="40" width="118" height="70" rx="6" fill="var(--c1)" fill-opacity="0.35" stroke="var(--c1)" stroke-width="2"/>
+<text x="209" y="68" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">step 2</text>
+<text x="209" y="92" font-size="14" text-anchor="middle" fill="currentColor">p = 0.97</text>
+<line x1="270" y1="75" x2="288" y2="75" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="290" y="40" width="118" height="70" rx="6" fill="var(--c1)" fill-opacity="0.35" stroke="var(--c1)" stroke-width="2"/>
+<text x="349" y="68" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">step 3</text>
+<text x="349" y="92" font-size="14" text-anchor="middle" fill="currentColor">p = 0.95</text>
+<line x1="410" y1="75" x2="428" y2="75" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="430" y="40" width="118" height="70" rx="6" fill="var(--accent)" fill-opacity="0.35" stroke="var(--accent)" stroke-width="3"/>
+<text x="489" y="68" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">step 4</text>
+<text x="489" y="92" font-size="14" text-anchor="middle" fill="currentColor">p = 0.40</text>
+<line x1="550" y1="75" x2="568" y2="75" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="570" y="40" width="118" height="70" rx="6" fill="var(--c1)" fill-opacity="0.35" stroke="var(--c1)" stroke-width="2"/>
+<text x="629" y="68" font-size="15" text-anchor="middle" fill="currentColor" font-weight="bold">step 5</text>
+<text x="629" y="92" font-size="14" text-anchor="middle" fill="currentColor">p = 0.90</text>
+<rect x="10" y="150" width="320" height="80" rx="6" fill="var(--c5)" fill-opacity="0.18" stroke="var(--c5)" stroke-width="2"/>
+<text x="170" y="186" font-size="15" text-anchor="middle" fill="currentColor">Outcome reward</text>
+<text x="170" y="205" font-size="13" text-anchor="middle" fill="var(--muted)">final answer right → 1</text>
+<rect x="370" y="150" width="340" height="80" rx="6" fill="var(--c5)" fill-opacity="0.18" stroke="var(--c5)" stroke-width="2"/>
+<text x="540" y="186" font-size="15" text-anchor="middle" fill="currentColor">Process score</text>
+<text x="540" y="205" font-size="13" text-anchor="middle" fill="var(--muted)">0.98×0.97×0.95×0.40×0.90 = 0.325</text>
+<text x="360" y="270" font-size="15" text-anchor="middle" fill="currentColor">The outcome reward cannot see the weak step. The product can.</text>
+</svg>

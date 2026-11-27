@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img">
+<title>One request on a timeline, and the metrics that measure each part</title>
+<desc>A horizontal timeline. After arrival the request waits in the queue, then runs prefill, and the first token appears. Decode then emits tokens with gaps between them until the request ends. Time to first token is queue plus prefill. Inter-token latency is a gap between tokens. End-to-end latency is the whole span. Each part is labeled with the vLLM metric that measures it.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="40" y="70" width="90" height="40" rx="3" style="fill:var(--c1);fill-opacity:0.15;stroke:var(--c1);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="85" y="95" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">queue</text>
+<rect x="130" y="70" width="70" height="40" rx="3" style="fill:var(--c1);fill-opacity:0.5;stroke:var(--c1);stroke-width:1.5;"/>
+<text x="165" y="95" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">prefill</text>
+<rect x="200" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="238" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="276" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="314" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="352" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="390" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="428" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="466" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="504" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="542" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="580" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<rect x="618" y="78" width="30" height="24" rx="3" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="428" y="62" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">decode: one token per pass</text>
+<line x1="40" y1="124" x2="40" y2="116" style="stroke:var(--muted);stroke-width:1.5;"/>
+<path d="M40 124 L40 132 L130 132 L130 124" style="fill:none;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="40" y="150" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">queue time</text>
+<text x="40" y="168" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">request_queue_time_seconds</text>
+<path d="M130 170 L130 178 L200 178 L200 170" style="fill:none;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="130" y="196" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">prefill</text>
+<text x="130" y="214" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">request_prefill_time_seconds</text>
+<path d="M40 240 L40 248 L200 248 L200 240" style="fill:none;stroke:var(--accent);stroke-width:2;"/>
+<text x="120" y="268" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">time to first token</text>
+<text x="120" y="286" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">time_to_first_token_seconds</text>
+<path d="M344 112 L344 120 L352 120 L352 112" style="fill:none;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="372" y="138" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">gap = inter-token latency</text>
+<text x="372" y="156" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">inter_token_latency_seconds</text>
+<path d="M320 240 L320 248 L648 248 L648 240" style="fill:none;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="484.0" y="268" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">decode time</text>
+<text x="484.0" y="286" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">request_decode_time_seconds</text>
+<text x="690" y="30" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">end-to-end: e2e_request_latency_seconds</text>
+</svg>

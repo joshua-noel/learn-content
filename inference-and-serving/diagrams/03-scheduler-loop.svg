@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img">
+<title>One iteration of a continuous-batching scheduler</title>
+<desc>A loop. Requests wait in a first-come first-served queue. Each iteration the scheduler admits requests while three limits allow it: the maximum number of sequences, the token budget of the pass, and free KV cache blocks. It runs one forward pass with decodes first and prefill chunks after. Finished requests free their blocks. If blocks run out, the newest request is preempted and returns to the queue to be recomputed later.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="20" y="40" width="150" height="70" rx="6" style="fill:var(--c1);fill-opacity:0.3;stroke:var(--c1);stroke-width:1.5;"/>
+<text x="95.0" y="61.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Waiting queue</text>
+<text x="95.0" y="79.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">first come,</text>
+<text x="95.0" y="97.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">first served</text>
+<line x1="170" y1="75" x2="215" y2="75" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<rect x="215" y="30" width="200" height="90" rx="6" style="fill:var(--c3);fill-opacity:0.3;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="315.0" y="52.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Admit while allowed:</text>
+<text x="315.0" y="70.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">sequence cap,</text>
+<text x="315.0" y="88.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">token budget,</text>
+<text x="315.0" y="106.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">free KV blocks</text>
+<line x1="415" y1="75" x2="460" y2="75" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<rect x="460" y="40" width="240" height="70" rx="6" style="fill:var(--c2);fill-opacity:0.3;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="580.0" y="70.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Running batch</text>
+<text x="580.0" y="88.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">each in prefill or decode</text>
+<line x1="580" y1="110" x2="580" y2="150" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<rect x="460" y="150" width="240" height="70" rx="6" style="fill:var(--accent);fill-opacity:0.25;stroke:var(--accent);stroke-width:1.5;"/>
+<text x="580.0" y="180.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">One forward pass</text>
+<text x="580.0" y="198.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">decodes, then prefill chunks</text>
+<line x1="460" y1="185" x2="330" y2="185" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<rect x="120" y="150" width="210" height="70" rx="6" style="fill:var(--c3);fill-opacity:0.3;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="225.0" y="180.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Finished?</text>
+<text x="225.0" y="198.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">free its KV blocks</text>
+<path d="M225 150 L225 130 L120 130 L100 112" style="fill:none;stroke:var(--muted);stroke-width:1.5;" marker-end="url(#ah)"/>
+<path d="M580 220 L580 262 L95 262 L95 112" style="fill:none;stroke:var(--c6);stroke-width:1.5;" marker-end="url(#ah)"/>
+<text x="340" y="282" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">Out of blocks: preempt the newest request,</text>
+<text x="340" y="300" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">free its blocks, requeue it, recompute later.</text>
+</svg>

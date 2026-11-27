@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">An old open transaction stops VACUUM from reusing dead versions</title>
+<desc id="d">Bars of table pages after 6 updates of every row. Without an old reader, the table stays at 354 pages because VACUUM frees dead versions for reuse. With a reader open since before the updates, the table grows to 620 pages.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Table pages after updating every row 3 times, vacuuming, then 3 times more</text>
+<text x="210" y="80" font-size="14" text-anchor="end" style="fill:var(--fg)">20,000 rows, as loaded</text>
+<rect x="220" y="60" width="55.9429" height="32" rx="2" style="fill:var(--c3);stroke:none" fill-opacity="0.85"/>
+<text x="285.943" y="82" font-size="14" text-anchor="start" style="fill:var(--fg)">89 pages</text>
+<text x="210" y="136" font-size="14" text-anchor="end" style="fill:var(--fg)">no old reader</text>
+<rect x="220" y="116" width="222.514" height="32" rx="2" style="fill:var(--c3);stroke:none" fill-opacity="0.85"/>
+<text x="452.514" y="138" font-size="14" text-anchor="start" style="fill:var(--fg)">354 pages</text>
+<text x="210" y="192" font-size="14" text-anchor="end" style="fill:var(--fg)">old reader open</text>
+<rect x="220" y="172" width="389.714" height="32" rx="2" style="fill:var(--c5);stroke:none" fill-opacity="0.85"/>
+<text x="619.714" y="194" font-size="14" text-anchor="start" style="fill:var(--fg)">620 pages</text>
+<text x="360" y="254" font-size="13" text-anchor="middle" style="fill:var(--muted)">Each UPDATE writes a new version of every row. A version can be removed only when no</text>
+<text x="360" y="274" font-size="13" text-anchor="middle" style="fill:var(--muted)">open transaction could still need it. The reader that opened first holds that line back.</text>
+<text x="360" y="300" font-size="13" text-anchor="middle" style="fill:var(--muted)">Pages are 8 KB. One run on PostgreSQL 16.2, autovacuum off for the table.</text>
+</svg>

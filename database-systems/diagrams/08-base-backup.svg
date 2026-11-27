@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">What a base backup contains, and what the archive adds</title>
+<desc id="d">A large box for the base backup, 54 megabytes. It holds 970 data files, one log segment ending in 04 streamed into pg_wal, a backup_label file that says recovery starts at 0/4000028, and a backup_manifest file with each file's size and checksum and the log range the backup needs. A second box, the archive, holds the log segments written after the backup. An arrow shows that recovery replays the archive on top of the backup.</desc>
+<defs><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--accent)"/></marker></defs>
+<rect x="14" y="14" width="440" height="300" rx="10" style="fill:none;stroke:var(--c4);stroke-width:1.5"/>
+<text x="24" y="33" font-size="13" text-anchor="start" style="fill:var(--fg)">base backup, 54 MB</text>
+<rect x="30" y="50" width="408" height="52" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="234" y="72.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">970 data files</text>
+<text x="234" y="90.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">copied while the server ran: not consistent alone</text>
+<rect x="30" y="114" width="408" height="52" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="234" y="136.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">pg_wal: segment ...04</text>
+<text x="234" y="154.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the log written during the backup, streamed in</text>
+<rect x="30" y="178" width="408" height="52" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="234" y="200.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">backup_label</text>
+<text x="234" y="218.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">recovery starts at 0/4000028</text>
+<rect x="30" y="242" width="408" height="56" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="234" y="266.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">backup_manifest</text>
+<text x="234" y="284.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">every file's size and checksum; the log range needed</text>
+<rect x="500" y="14" width="206" height="300" rx="10" style="fill:none;stroke:var(--c4);stroke-width:1.5"/>
+<text x="510" y="33" font-size="13" text-anchor="start" style="fill:var(--fg)">archive</text>
+<rect x="514" y="50" width="178" height="46" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="603" y="68.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">...backup</text>
+<text x="603" y="86.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">backup history file</text>
+<rect x="514" y="108" width="178" height="40" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="603" y="132.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">segment ...05</text>
+<rect x="514" y="158" width="178" height="40" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="603" y="182.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">segment ...06</text>
+<rect x="514" y="208" width="178" height="40" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="603" y="232.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">segment ...07</text>
+<rect x="514" y="258" width="178" height="40" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="603" y="282.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">segment ...08</text>
+<line x1="454" y1="164" x2="498" y2="164" style="stroke:var(--accent);stroke-width:2.5" marker-end="url(#ah-accent)"/>
+<text x="360" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">Recovery copies the backup, then replays the archive up to a target.</text>
+<text x="360" y="362" font-size="13" text-anchor="middle" style="fill:var(--muted)">Numbers from the lecture's blocks; one run, PostgreSQL 16.2.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img">
+<title>Reserving the maximum length versus paging</title>
+<desc>Two bars on the same scale of 2,048 token slots, for one request that ends at 499 tokens. With a reservation for the maximum length, 499 slots hold data and 1,549 slots are held but never used, so 24 percent is used. With 16-token blocks allocated on demand, 32 blocks cover 512 slots, 499 hold data and only 13 are wasted, so 97.5 percent is used. The remaining memory stays free for other requests.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="40" y="36" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Reserve the maximum (2,048 slots)</text>
+<rect x="40" y="46" width="640" height="40" rx="3" style="fill:var(--c6);fill-opacity:0.28;stroke:var(--c6);stroke-width:1.5;"/>
+<rect x="40" y="46" width="155.9375" height="40" rx="3" style="fill:var(--c3);fill-opacity:0.8;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="205.9375" y="71" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">499 used</text>
+<text x="672" y="71" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1,549 held, never used</text>
+<text x="40" y="122" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Allocate 16-token blocks on demand (32 blocks)</text>
+<rect x="40" y="132" width="160.0" height="40" rx="3" style="fill:var(--c3);fill-opacity:0.8;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="195.9375" y="132" width="4.0625" height="40" rx="0" style="fill:var(--c6);fill-opacity:0.8;stroke:var(--c6);stroke-width:1.5;"/>
+<rect x="200.0" y="132" width="480.0" height="40" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="210.0" y="157" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">free for other requests</text>
+<line x1="197.8125" y1="176" x2="197.8125" y2="196" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<text x="203.8125" y="214" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">13 slots wasted: fewer than one block</text>
+<text x="40" y="246" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">24.4 percent used versus 97.5 percent used. Same request, same model (OPT-13B).</text>
+</svg>

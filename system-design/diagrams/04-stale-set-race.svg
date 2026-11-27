@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" role="img" aria-labelledby="t d">
+<title id="t">A stale value set after the delete</title>
+<desc id="d">A reader misses the cache, reads the database and gets 1. A writer then sets the database to 2 and deletes the cache key, which is already empty. The reader then sets the cache key to the old value 1. The cache now disagrees with the database until the next write or until the entry expires. A lease taken at step 1 would be cancelled by the delete at step 4, so the cache would refuse step 5.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Five steps, in this order, with the state after each</text>
+<text x="20" y="82" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Reader</text>
+<text x="20" y="152" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Writer</text>
+<rect x="94" y="56" width="112" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="150" y="79.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1 get k</text>
+<text x="150" y="97.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">miss</text>
+<rect x="214" y="56" width="112" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="79.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2 read DB</text>
+<text x="270" y="97.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">gets 1</text>
+<rect x="574" y="56" width="112" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="630" y="79.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5 set k = 1</text>
+<text x="630" y="97.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">old value</text>
+<rect x="334" y="126" width="112" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="390" y="149.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3 write DB</text>
+<text x="390" y="167.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">k = 2</text>
+<rect x="454" y="126" width="112" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="510" y="149.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4 delete k</text>
+<text x="510" y="167.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">no entry yet</text>
+<text x="20" y="222" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Cache</text>
+<text x="20" y="272" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Database</text>
+<rect x="94" y="200" width="112" height="34" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="150" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">empty</text>
+<rect x="94" y="250" width="112" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="150" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 1</text>
+<rect x="214" y="200" width="112" height="34" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">empty</text>
+<rect x="214" y="250" width="112" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 1</text>
+<rect x="334" y="200" width="112" height="34" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="390" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">empty</text>
+<rect x="334" y="250" width="112" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="390" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 2</text>
+<rect x="454" y="200" width="112" height="34" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="510" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">empty</text>
+<rect x="454" y="250" width="112" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="510" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 2</text>
+<rect x="574" y="200" width="112" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.3"/>
+<text x="630" y="222" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 1</text>
+<rect x="574" y="250" width="112" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="630" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">k = 2</text>
+<text x="20" y="312" font-size="13" text-anchor="start" style="fill:var(--muted)">Step 5 puts the old value back after the delete has already run.</text>
+<text x="20" y="330" font-size="13" text-anchor="start" style="fill:var(--muted)">It stays until the next write to k or until its time to live ends.</text>
+<rect x="20" y="340" width="680" height="26" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="357.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">With a lease, step 4 cancels the lease from step 1, so the cache ignores step 5.</text>
+</svg>

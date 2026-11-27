@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Accuracy by position of the answer document</title>
+<desc id="d">Line chart from Table 6 of the Lost in the Middle paper. GPT-3.5-Turbo answers a question from 20 documents. Accuracy is 75.8 percent when the answer is in document 1, falls to 53.8 percent at document 10, and rises to 63.2 percent at document 20. The dashed line is 56.1 percent, the accuracy with no documents at all.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="80" y1="310" x2="690" y2="310" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="80" y1="40" x2="80" y2="310" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="74" y1="271.429" x2="80" y2="271.429" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="276.429" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">50</text>
+<line x1="74" y1="194.286" x2="80" y2="194.286" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="199.286" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">60</text>
+<line x1="74" y1="117.143" x2="80" y2="117.143" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="122.143" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">70</text>
+<line x1="74" y1="40" x2="80" y2="40" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="45" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">80</text>
+<line x1="80" y1="310" x2="80" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="80" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1</text>
+<line x1="208.421" y1="310" x2="208.421" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="208.421" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">5</text>
+<line x1="368.947" y1="310" x2="368.947" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="368.947" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">10</text>
+<line x1="529.474" y1="310" x2="529.474" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="529.474" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">15</text>
+<line x1="690" y1="310" x2="690" y2="316" stroke="var(--border)" stroke-width="1.5"/>
+<text x="690" y="336" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">20</text>
+<text x="690" y="360" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">position of the document that holds the answer (out of 20)</text>
+<text x="10" y="28" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Accuracy, percent</text>
+<line x1="80" y1="224.371" x2="690" y2="224.371" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="244.371" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--accent)" font-weight="600">no documents: 56.1</text>
+<path d="M80.0,72.4 L208.4,215.9 L368.9,242.1 L529.5,229.8 L690.0,169.6" stroke="var(--c5)" stroke-width="3" fill="none"/>
+<circle cx="80" cy="72.4" r="6" fill="var(--c5)" fill-opacity="0.8" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="94" y="58.4" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">75.8</text>
+<circle cx="208.421" cy="215.886" r="6" fill="var(--c5)" fill-opacity="0.8" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="208.421" y="201.886" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">57.2</text>
+<circle cx="368.947" cy="242.114" r="6" fill="var(--c5)" fill-opacity="0.8" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="368.947" y="228.114" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">53.8</text>
+<circle cx="529.474" cy="229.771" r="6" fill="var(--c5)" fill-opacity="0.8" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="529.474" y="215.771" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">55.4</text>
+<circle cx="690" cy="169.6" r="6" fill="var(--c5)" fill-opacity="0.8" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="690" y="155.6" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">63.2</text>
+</svg>

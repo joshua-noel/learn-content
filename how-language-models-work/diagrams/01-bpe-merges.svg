@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t d">
+<title id="t">Byte pair encoding on a four-word corpus</title>
+<desc id="d">Three snapshots of a tiny corpus: at the start every word is single characters; after 3 merges the ending est-end-of-word has formed; after 10 merges low, newest and wi have formed. Each word is shown with its count.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10" y="24" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Start: every word is single characters</text>
+<rect x="10" y="36" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="55.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="44" y="36" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="55.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="78" y="36" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="55.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="36" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="55.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="56" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×5</text>
+<rect x="10" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="44" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="78" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="146" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="161" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">r</text>
+<rect x="180" y="70" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="195" y="89.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="90" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×2</text>
+<rect x="10" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">n</text>
+<rect x="44" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="78" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="146" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="161" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">s</text>
+<rect x="180" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="195" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">t</text>
+<rect x="214" y="104" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="229" y="123.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="124" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×6</text>
+<rect x="10" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="44" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">i</text>
+<rect x="78" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">d</text>
+<rect x="112" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="146" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="161" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">s</text>
+<rect x="180" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="195" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">t</text>
+<rect x="214" y="138" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="229" y="157.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="158" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×3</text>
+<text x="10" y="202" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">After 3 merges: (e,s) then (es,t) then (est,·)</text>
+<rect x="10" y="214" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="233.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="44" y="214" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="233.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="78" y="214" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="233.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="214" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="233.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="234" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×5</text>
+<rect x="10" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="44" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="78" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="127" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="146" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="161" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">r</text>
+<rect x="180" y="248" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="195" y="267.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="268" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×2</text>
+<rect x="10" y="282" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="301.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">n</text>
+<rect x="44" y="282" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="301.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="78" y="282" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="301.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="112" y="282" width="54" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="139" y="301.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">est·</text>
+<text x="330" y="302" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×6</text>
+<rect x="10" y="316" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="25" y="335.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="44" y="316" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="59" y="335.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">i</text>
+<rect x="78" y="316" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="93" y="335.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">d</text>
+<rect x="112" y="316" width="54" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="139" y="335.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">est·</text>
+<text x="330" y="336" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×3</text>
+<text x="10" y="380" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">After 10 merges</text>
+<rect x="10" y="392" width="54" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="37" y="411.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">low·</text>
+<text x="330" y="412" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×5</text>
+<rect x="10" y="426" width="43" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="31.5" y="445.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">low</text>
+<rect x="57" y="426" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="72" y="445.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="91" y="426" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="106" y="445.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">r</text>
+<rect x="125" y="426" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="140" y="445.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">·</text>
+<text x="330" y="446" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×2</text>
+<rect x="10" y="460" width="87" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="53.5" y="479.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">newest·</text>
+<text x="330" y="480" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×6</text>
+<rect x="10" y="494" width="32" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="26" y="513.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">wi</text>
+<rect x="46" y="494" width="30" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="61" y="513.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">d</text>
+<rect x="80" y="494" width="54" height="28" rx="4" fill="var(--c3)" fill-opacity="0.28" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="107" y="513.1" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">est·</text>
+<text x="330" y="514" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">×3</text>
+<text x="400" y="24" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Merge list (pair, count)</text>
+<rect x="400" y="34" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="52" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 1.</text>
+<text x="450" y="52" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">e + s</text>
+<text x="690" y="52" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">9</text>
+<rect x="400" y="64" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="82" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 2.</text>
+<text x="450" y="82" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">es + t</text>
+<text x="690" y="82" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">9</text>
+<rect x="400" y="94" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="112" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 3.</text>
+<text x="450" y="112" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">est + ·</text>
+<text x="690" y="112" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">9</text>
+<rect x="400" y="124" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="142" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 4.</text>
+<text x="450" y="142" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">l + o</text>
+<text x="690" y="142" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">7</text>
+<rect x="400" y="154" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="172" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 5.</text>
+<text x="450" y="172" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">lo + w</text>
+<text x="690" y="172" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">7</text>
+<rect x="400" y="184" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="202" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 6.</text>
+<text x="450" y="202" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">n + e</text>
+<text x="690" y="202" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">6</text>
+<rect x="400" y="214" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="232" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 7.</text>
+<text x="450" y="232" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">ne + w</text>
+<text x="690" y="232" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">6</text>
+<rect x="400" y="244" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="262" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 8.</text>
+<text x="450" y="262" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">new + est·</text>
+<text x="690" y="262" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">6</text>
+<rect x="400" y="274" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="292" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)"> 9.</text>
+<text x="450" y="292" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">low + ·</text>
+<text x="690" y="292" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">5</text>
+<rect x="400" y="304" width="300" height="26" rx="4" fill="var(--c4)" fill-opacity="0.14" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="410" y="322" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="var(--muted)">10.</text>
+<text x="450" y="322" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">w + i</text>
+<text x="690" y="322" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">3</text>
+<text x="400" y="360" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">· marks the end of a word. Ties are broken by</text>
+<text x="400" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">first pair seen, so the order is a choice.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">The Box Office tables, their keys, and the one partial index</title>
+<desc id="d">Four tables. Events has a primary key event_id. Seats has the primary key event_id and seat_id, and columns status, hold_id, holder_id, hold_expires_at, order_id and version, and a partial index on hold_expires_at for held seats. Orders has the primary key order_id and columns buyer_id, event_id, hold_id and status, with an index on buyer_id. Payments has the primary key payment_id and columns order_id, processor_ref and status. Seats and orders point to events, and payments point to orders.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Stored state: tables and keys (all in one PostgreSQL database)</text>
+<rect x="20" y="50" width="210" height="120" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="79.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">events</text>
+<text x="125" y="97.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">PK event_id</text>
+<text x="125" y="115.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">name, venue_id</text>
+<text x="125" y="133.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">starts_at, sale_opens_at</text>
+<text x="125" y="151.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">index: starts_at</text>
+<rect x="260" y="50" width="440" height="170" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="480" y="95.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">seats</text>
+<text x="480" y="113.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">PK (event_id, seat_id)   FK event_id</text>
+<text x="480" y="131.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">status: free | held | sold</text>
+<text x="480" y="149.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">hold_id, holder_id, hold_expires_at</text>
+<text x="480" y="167.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">order_id, version, price_cents</text>
+<text x="480" y="185.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">partial index: hold_expires_at WHERE status = 'held'</text>
+<rect x="20" y="250" width="330" height="120" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="185" y="279.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">orders</text>
+<text x="185" y="297.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">PK order_id   FK event_id</text>
+<text x="185" y="315.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">buyer_id, hold_id, total_cents</text>
+<text x="185" y="333.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">status: pending | paid | failed | refunded</text>
+<text x="185" y="351.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">index: (buyer_id, created_at DESC)</text>
+<rect x="380" y="270" width="320" height="100" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="540" y="298.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">payments</text>
+<text x="540" y="316.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">PK payment_id   FK order_id</text>
+<text x="540" y="334.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">processor_ref, amount_cents</text>
+<text x="540" y="352.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">status: started | succeeded | failed</text>
+<line x1="260" y1="110" x2="230" y2="110" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="125" y1="250" x2="125" y2="170" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="380" y1="320" x2="350" y2="320" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="550" y="244" font-size="13" text-anchor="middle" style="fill:var(--muted)">a hold is the seats that share one hold_id</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-interactive="rope-rotation" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Rotary position embedding as rotation</title>
+<desc id="d">Two circles. In each, a query arrow and a key arrow are rotated by their position times a fixed angle of 0.1 radian. At positions 5 and 2 the arrows are 0.5 and 0.2 radian from the horizontal and 0.3 radian apart. At positions 10 and 7 they are 1.0 and 0.7 radian and still 0.3 apart. The dot product is cosine of 0.3, which is 0.955, in both.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<circle cx="190" cy="150" r="95" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="90" y1="150" x2="290" y2="150" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="190" y1="150" x2="264.595" y2="109.249" stroke="var(--c1)" stroke-width="3" marker-end="url(#ah)"/>
+<text x="272.595" y="103.249" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c1)" font-weight="600">q at 5</text>
+<line x1="190" y1="150" x2="273.306" y2="133.113" stroke="var(--c2)" stroke-width="3" marker-end="url(#ah)"/>
+<text x="281.306" y="147.113" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c2)" font-weight="600">k at 2</text>
+<path d="M 229.2,142.1 A 40,40 0 0 0 225.1,130.8" stroke="var(--c6)" stroke-width="3" fill="none"/>
+<text x="280" y="174" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--c6)" font-weight="600">angle between: 0.3</text>
+<circle cx="530" cy="150" r="95" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="430" y1="150" x2="630" y2="150" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="530" y1="150" x2="575.926" y2="78.475" stroke="var(--c1)" stroke-width="3" marker-end="url(#ah)"/>
+<text x="583.926" y="72.475" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c1)" font-weight="600">q at 10</text>
+<line x1="530" y1="150" x2="595.012" y2="95.2415" stroke="var(--c2)" stroke-width="3" marker-end="url(#ah)"/>
+<text x="603.012" y="109.241" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c2)" font-weight="600">k at 7</text>
+<path d="M 560.6,124.2 A 40,40 0 0 0 551.6,116.3" stroke="var(--c6)" stroke-width="3" fill="none"/>
+<text x="620" y="174" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--c6)" font-weight="600">angle between: 0.3</text>
+<text x="190" y="282" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">m = 5, n = 2: angle between = 0.3 rad</text>
+<text x="530" y="282" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">m = 10, n = 7: angle between = 0.3 rad</text>
+<text x="360" y="314" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Same relative distance, same dot product for these two vectors: cos(0.3) = 0.955</text>
+</svg>

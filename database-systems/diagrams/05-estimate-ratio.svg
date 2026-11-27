@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" role="img" aria-labelledby="t d">
+<title id="t">How far off each estimate was: actual rows divided by estimated rows</title>
+<desc id="d">A dot chart on a logarithmic axis from 0.5 to 5,000. A vertical line marks 1, where the estimate equals the actual count. Three estimates sit at 1, one of them after the repair. The correlated columns are about 12 times too low, the generic plan 250 times too low, and the join after the bulk insert about 2,011 times too low.</desc>
+<defs></defs>
+<line x1="329.35" y1="44" x2="329.35" y2="312" style="stroke:var(--accent);stroke-width:2"/>
+<text x="329.35" y="38" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1×</text>
+<line x1="426.85" y1="44" x2="426.85" y2="312" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="426.85" y="38" font-size="13" text-anchor="middle" style="fill:var(--muted)">10×</text>
+<line x1="524.35" y1="44" x2="524.35" y2="312" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="524.35" y="38" font-size="13" text-anchor="middle" style="fill:var(--muted)">100×</text>
+<line x1="621.85" y1="44" x2="621.85" y2="312" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="621.85" y="38" font-size="13" text-anchor="middle" style="fill:var(--muted)">1,000×</text>
+<text x="20" y="75" font-size="14" text-anchor="start" style="fill:var(--fg)">status = 'refunded'</text>
+<circle cx="328.929" cy="70" r="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="344.929" y="75" font-size="13" text-anchor="start" style="fill:var(--fg)">4,000 / 4,040</text>
+<text x="20" y="121" font-size="14" text-anchor="start" style="fill:var(--fg)">event_id = 500</text>
+<circle cx="329.35" cy="116" r="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="345.35" y="121" font-size="13" text-anchor="start" style="fill:var(--fg)">150 / 150</text>
+<text x="20" y="167" font-size="14" text-anchor="start" style="fill:var(--fg)">event 500 and its region</text>
+<circle cx="436.299" cy="162" r="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="452.299" y="167" font-size="13" text-anchor="start" style="fill:var(--fg)">150 / 12</text>
+<text x="20" y="213" font-size="14" text-anchor="start" style="fill:var(--fg)">same, with extended statistics</text>
+<circle cx="329.634" cy="208" r="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="345.634" y="213" font-size="13" text-anchor="start" style="fill:var(--fg)">150 / 149</text>
+<text x="20" y="259" font-size="14" text-anchor="start" style="fill:var(--fg)">generic plan, hot event 1</text>
+<circle cx="563.15" cy="254" r="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="547.15" y="259" font-size="13" text-anchor="end" style="fill:var(--fg)">50,000 / 200</text>
+<text x="20" y="305" font-size="14" text-anchor="start" style="fill:var(--fg)">join after 400,000 inserts</text>
+<circle cx="651.434" cy="300" r="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="635.434" y="305" font-size="13" text-anchor="end" style="fill:var(--fg)">400,200 / 199</text>
+<text x="360" y="372" font-size="13" text-anchor="middle" style="fill:var(--muted)">Label beside each dot: actual rows / estimated rows.</text>
+<text x="360" y="392" font-size="13" text-anchor="middle" style="fill:var(--muted)">Dots in the alert color are the estimates that misled the planner.</text>
+</svg>

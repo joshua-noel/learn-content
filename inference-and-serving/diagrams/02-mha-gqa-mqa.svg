@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img">
+<title>Multi-head, grouped-query and multi-query attention</title>
+<desc>Three panels, each with eight query heads drawn as circles. In multi-head attention every query head has its own key-value head, eight in all. In grouped-query attention each group of four query heads shares one key-value head, giving two. In multi-query attention all eight share one. For a model with 32 query heads, the cache per token is 512 KiB, 128 KiB and 16 KiB respectively.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="120" y="26" text-anchor="middle" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Multi-head (MHA)</text>
+<text x="120" y="46" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">query heads</text>
+<circle cx="24" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="50" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="76" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="102" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="128" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="154" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="180" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="206" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<text x="120" y="168" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">key/value heads (cached)</text>
+<line x1="24" y1="78" x2="24.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="12.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="50" y1="78" x2="50.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="38.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="76" y1="78" x2="76.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="64.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="102" y1="78" x2="102.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="90.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="128" y1="78" x2="128.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="116.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="154" y1="78" x2="154.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="142.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="180" y1="78" x2="180.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="168.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="206" y1="78" x2="206.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="194.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="10" y="186" width="220" height="70" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="120" y="212" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">32 K/V heads in a</text>
+<text x="120" y="230" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">32-query-head model</text>
+<text x="120" y="248" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">512 KiB per token</text>
+<text x="360" y="26" text-anchor="middle" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Grouped-query (GQA)</text>
+<text x="360" y="46" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">query heads</text>
+<circle cx="264" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="290" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="316" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="342" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="368" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="394" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="420" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="446" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<text x="360" y="168" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">key/value heads (cached)</text>
+<line x1="264" y1="78" x2="303.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="290" y1="78" x2="303.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="316" y1="78" x2="303.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="342" y1="78" x2="303.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="291.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<line x1="368" y1="78" x2="407.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="394" y1="78" x2="407.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="420" y1="78" x2="407.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="446" y1="78" x2="407.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="395.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="250" y="186" width="220" height="70" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="360" y="212" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">8 K/V heads in a</text>
+<text x="360" y="230" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">32-query-head model</text>
+<text x="360" y="248" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">128 KiB per token</text>
+<text x="600" y="26" text-anchor="middle" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Multi-query (MQA)</text>
+<text x="600" y="46" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">query heads</text>
+<circle cx="504" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="530" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="556" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="582" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="608" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="634" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="660" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<circle cx="686" cy="68" r="10" style="fill:var(--surface);stroke:var(--fg);stroke-width:1.5"/>
+<text x="600" y="168" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">key/value heads (cached)</text>
+<line x1="504" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="530" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="556" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="582" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="608" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="634" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="660" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<line x1="686" y1="78" x2="595.0" y2="128" style="stroke:var(--muted);stroke-width:1.2;"/>
+<rect x="583.0" y="128" width="24" height="24" rx="3" style="fill:var(--c3);fill-opacity:0.7;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="490" y="186" width="220" height="70" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="600" y="212" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1 K/V head in a</text>
+<text x="600" y="230" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">32-query-head model</text>
+<text x="600" y="248" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">16 KiB per token</text>
+<text x="360" y="290" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Drawn with 8 query heads for space. Llama 3 8B has 32 query heads and 8 K/V heads.</text>
+<text x="360" y="312" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Cache per token = 2 (K and V) x 32 layers x K/V heads x 128 x 2 bytes.</text>
+</svg>

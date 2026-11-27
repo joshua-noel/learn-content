@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Write-ahead log bytes per inserted row grow with each index</title>
+<desc id="d">Horizontal bars for six cases of inserting 200,000 rows: no index, one index on a counting column, and one to four indexes on random columns. The log bytes per row rise from 80 with no index to 381 with four random indexes.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Log bytes written per inserted row (200,000 rows, PostgreSQL 16.2)</text>
+<text x="180" y="75" font-size="14" text-anchor="end" style="fill:var(--fg)">no index</text>
+<rect x="190" y="56" width="88" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="288" y="77" font-size="14" text-anchor="start" style="fill:var(--fg)">80 bytes</text>
+<text x="180" y="121" font-size="14" text-anchor="end" style="fill:var(--fg)">id (sequential)</text>
+<rect x="190" y="102" width="161.7" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="361.7" y="123" font-size="14" text-anchor="start" style="fill:var(--fg)">147 bytes</text>
+<text x="180" y="167" font-size="14" text-anchor="end" style="fill:var(--fg)">a (random)</text>
+<rect x="190" y="148" width="171.6" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="371.6" y="169" font-size="14" text-anchor="start" style="fill:var(--fg)">156 bytes</text>
+<text x="180" y="213" font-size="14" text-anchor="end" style="fill:var(--fg)">a, b</text>
+<rect x="190" y="194" width="254.1" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="454.1" y="215" font-size="14" text-anchor="start" style="fill:var(--fg)">231 bytes</text>
+<text x="180" y="259" font-size="14" text-anchor="end" style="fill:var(--fg)">a, b, c</text>
+<rect x="190" y="240" width="336.6" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="536.6" y="261" font-size="14" text-anchor="start" style="fill:var(--fg)">306 bytes</text>
+<text x="180" y="305" font-size="14" text-anchor="end" style="fill:var(--fg)">a, b, c, d</text>
+<rect x="190" y="286" width="419.1" height="30" rx="2" style="fill:var(--c4);stroke:none" fill-opacity="0.85"/>
+<text x="619.1" y="307" font-size="14" text-anchor="start" style="fill:var(--fg)">381 bytes</text>
+<text x="360" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">Each random-key index adds about 75 bytes per row to the log.</text>
+</svg>

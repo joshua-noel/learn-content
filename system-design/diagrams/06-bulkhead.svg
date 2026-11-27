@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">A shared worker pool versus a bulkhead</title>
+<desc id="d">Left: one shared pool of 200 workers. Hung payment calls fill it and browse requests wait, so only 72.8 percent of browse requests succeed. Right: 160 browse workers and 40 payment workers. Hung payment calls fill only their own pool, and browse success is 100 percent.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<text x="175" y="28" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">One shared pool</text>
+<rect x="20" y="50" width="310" height="150" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="175.0" y="115" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Pool of 200</text>
+<text x="175.0" y="137" font-size="13" text-anchor="middle" style="fill:var(--muted)">payment calls hold workers</text>
+<rect x="20" y="230" width="310" height="80" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="175" y="262" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Browse success: 72.8%</text>
+<text x="175" y="286" font-size="13" text-anchor="middle" style="fill:currentColor">9,054 browse requests gave up</text>
+<text x="545" y="28" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">Bulkhead</text>
+<rect x="390" y="50" width="200" height="150" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="490.0" y="115" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Browse</text>
+<text x="490.0" y="137" font-size="13" text-anchor="middle" style="fill:var(--muted)">160 workers</text>
+<rect x="600" y="50" width="100" height="150" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="650.0" y="115" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Pay</text>
+<text x="650.0" y="137" font-size="13" text-anchor="middle" style="fill:var(--muted)">40</text>
+<rect x="390" y="230" width="310" height="80" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="545" y="262" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Browse success: 100%</text>
+<text x="545" y="286" font-size="13" text-anchor="middle" style="fill:currentColor">payment hangs only in its own pool</text>
+<text x="360" y="350" font-size="14" text-anchor="middle" style="fill:var(--muted)">Payment provider hangs 1 second per call. 900 requests per second, 30% need payment.</text>
+</svg>

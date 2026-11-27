@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t d">
+<title id="t">A read through the leader: five steps, and the two wrong answers they prevent</title>
+<desc id="d">Five steps of a linearizable read through the Raft leader. Step 1: the leader has committed an entry of its own term. Step 2: it saves its commit index as readIndex. Step 3: it exchanges heartbeats with a majority. Step 4: it waits until its state machine has applied up to readIndex. Step 5: it answers. Step 1 prevents a new leader from answering 0, older than a committed write. Step 3 prevents a deposed leader from answering 1 after x equals 2 was committed. The answers are from the toy Raft of the lecture.</desc>
+<defs><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c5)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Step</text>
+<text x="470" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Skipping it gives</text>
+<rect x="20" y="40" width="430" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="235" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1. Committed an entry of my own term?</text>
+<text x="235" y="81" font-size="13" text-anchor="middle" style="fill:var(--muted)">the no-op of the new term</text>
+<line x1="452" y1="67" x2="480" y2="67" style="stroke:var(--c5);stroke-width:2" marker-end="url(#ah-c5)"/>
+<rect x="486" y="40" width="214" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="593" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">answer 0</text>
+<text x="593" y="81" font-size="13" text-anchor="middle" style="fill:var(--muted)">(misses x=1, committed)</text>
+<rect x="20" y="106" width="430" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="235" y="129" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2. Save the commit index as readIndex</text>
+<text x="235" y="147" font-size="13" text-anchor="middle" style="fill:var(--muted)">the lower bound for the answer</text>
+<text x="486" y="138" font-size="13" text-anchor="start" style="fill:var(--muted)">no wrong answer of its own</text>
+<rect x="20" y="172" width="430" height="54" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="235" y="195" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3. Heartbeats: does a majority still follow me?</text>
+<text x="235" y="213" font-size="13" text-anchor="middle" style="fill:var(--muted)">no leader of a higher term exists</text>
+<line x1="452" y1="199" x2="480" y2="199" style="stroke:var(--c5);stroke-width:2" marker-end="url(#ah-c5)"/>
+<rect x="486" y="172" width="214" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="593" y="195" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">answer 1</text>
+<text x="593" y="213" font-size="13" text-anchor="middle" style="fill:var(--muted)">(misses x=2, committed)</text>
+<rect x="20" y="238" width="430" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="235" y="261" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4. Wait until applied index &gt;= readIndex</text>
+<text x="235" y="279" font-size="13" text-anchor="middle" style="fill:var(--muted)">the state machine is current enough</text>
+<text x="486" y="270" font-size="13" text-anchor="start" style="fill:var(--muted)">no wrong answer of its own</text>
+<rect x="20" y="304" width="430" height="54" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="235" y="327" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5. Run the query and answer</text>
+<text x="235" y="345" font-size="13" text-anchor="middle" style="fill:var(--muted)">no log entry, no disk write</text>
+<text x="486" y="336" font-size="13" text-anchor="start" style="fill:var(--muted)">no wrong answer of its own</text>
+<text x="20" y="384" font-size="13" text-anchor="start" style="fill:var(--muted)">Answers from the lecture's toy Raft. Real etcd serves linearizable reads this way by default.</text>
+</svg>

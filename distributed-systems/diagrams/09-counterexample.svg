@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-labelledby="t d">
+<title id="t">A model checker returns the shortest path to a state that breaks the invariant</title>
+<desc id="d">Two-phase commit with three resource managers, and a coordinator that commits after one vote. The shortest counterexample has 5 steps: RM0 prepares; TM hears RM0; RM1 aborts by itself; TM commits; RM0 gets Commit. In the last state resource manager 0 has committed and resource manager 1 has aborted.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">The shortest path to a broken invariant: 5 steps from the start</text>
+<rect x="20" y="50" width="118" height="74" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="79" y="74" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">step 1</text>
+<text x="79" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">RM0</text>
+<text x="79" y="110" font-size="13" text-anchor="middle" style="fill:var(--muted)">prepares</text>
+<line x1="140" y1="87" x2="163.5" y2="87" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="165.5" y="50" width="118" height="74" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="224.5" y="74" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">step 2</text>
+<text x="224.5" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">TM</text>
+<text x="224.5" y="110" font-size="13" text-anchor="middle" style="fill:var(--muted)">hears RM0</text>
+<line x1="285.5" y1="87" x2="309" y2="87" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="311" y="50" width="118" height="74" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="370" y="74" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">step 3</text>
+<text x="370" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">RM1</text>
+<text x="370" y="110" font-size="13" text-anchor="middle" style="fill:var(--muted)">aborts alone</text>
+<line x1="431" y1="87" x2="454.5" y2="87" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="456.5" y="50" width="118" height="74" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="515.5" y="74" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">step 4</text>
+<text x="515.5" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">TM</text>
+<text x="515.5" y="110" font-size="13" text-anchor="middle" style="fill:var(--muted)">commits</text>
+<line x1="576.5" y1="87" x2="600" y2="87" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="602" y="50" width="118" height="74" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="661" y="74" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">step 5</text>
+<text x="661" y="92" font-size="13" text-anchor="middle" style="fill:var(--muted)">RM0</text>
+<text x="661" y="110" font-size="13" text-anchor="middle" style="fill:var(--muted)">gets Commit</text>
+<rect x="20" y="150" width="680" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="360" y="173.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">The last state breaks the invariant</text>
+<text x="360" y="191.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">resource manager 0 has committed, resource manager 1 has aborted</text>
+<text x="20" y="232" font-size="13" text-anchor="start" style="fill:var(--muted)">Breadth-first search finds the shortest such path, so each step of it matters.</text>
+<text x="20" y="252" font-size="13" text-anchor="start" style="fill:var(--muted)">Colors: the first four steps are messages and decisions; the last step breaks atomicity.</text>
+</svg>

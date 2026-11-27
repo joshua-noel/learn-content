@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Loss against model size at a fixed budget</title>
+<desc id="d">A curve of predicted loss against parameters, from a fitted formula, at the fixed budget of 5.76e23 FLOPs. The curve is U-shaped and flat near its bottom. Its minimum is near 72 billion parameters. Chinchilla's 70 billion parameters sits at the bottom. A 280-billion model, Gopher's size, placed on this budget with 343 billion tokens, sits on the right arm about 0.019 nats higher.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="320" x2="690" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="30" x2="70" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="97.6111" y1="320" x2="97.6111" y2="325" stroke="var(--border)" stroke-width="1.5"/>
+<text x="97.6111" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">10B</text>
+<line x1="382.526" y1="320" x2="382.526" y2="325" stroke="var(--border)" stroke-width="1.5"/>
+<text x="382.526" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">100B</text>
+<line x1="667.44" y1="320" x2="667.44" y2="325" stroke="var(--border)" stroke-width="1.5"/>
+<text x="667.44" y="342" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1T</text>
+<line x1="65" y1="320" x2="70" y2="320" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="325" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1.96</text>
+<line x1="65" y1="247.5" x2="70" y2="247.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="252.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2.00</text>
+<line x1="65" y1="175" x2="70" y2="175" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="180" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2.04</text>
+<line x1="65" y1="102.5" x2="70" y2="102.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="107.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2.08</text>
+<line x1="65" y1="30" x2="70" y2="30" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="35" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2.12</text>
+<text x="380" y="366" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">parameters N (tokens D = C / 6N)</text>
+<text x="10" y="18" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">predicted loss, nats per token</text>
+<path d="M 70 202.643 L 75.1667 206.216 L 80.3333 209.708 L 85.5 213.121 L 90.6667 216.456 L 95.8333 219.712 L 101 222.892 L 106.167 225.995 L 111.333 229.021 L 116.5 231.973 L 121.667 234.85 L 126.833 237.652 L 132 240.381 L 137.167 243.037 L 142.333 245.621 L 147.5 248.132 L 152.667 250.572 L 157.833 252.941 L 163 255.239 L 168.167 257.467 L 173.333 259.626 L 178.5 261.716 L 183.667 263.736 L 188.833 265.689 L 194 267.573 L 199.167 269.389 L 204.333 271.139 L 209.5 272.821 L 214.667 274.437 L 219.833 275.986 L 225 277.469 L 230.167 278.887 L 235.333 280.239 L 240.5 281.526 L 245.667 282.748 L 250.833 283.905 L 256 284.997 L 261.167 286.025 L 266.333 286.989 L 271.5 287.889 L 276.667 288.725 L 281.833 289.497 L 287 290.206 L 292.167 290.851 L 297.333 291.433 L 302.5 291.951 L 307.667 292.406 L 312.833 292.798 L 318 293.127 L 323.167 293.392 L 328.333 293.594 L 333.5 293.734 L 338.667 293.81 L 343.833 293.823 L 349 293.772 L 354.167 293.659 L 359.333 293.482 L 364.5 293.241 L 369.667 292.937 L 374.833 292.57 L 380 292.138 L 385.167 291.643 L 390.333 291.083 L 395.5 290.459 L 400.667 289.771 L 405.833 289.018 L 411 288.201 L 416.167 287.318 L 421.333 286.369 L 426.5 285.356 L 431.667 284.276 L 436.833 283.13 L 442 281.918 L 447.167 280.638 L 452.333 279.292 L 457.5 277.878 L 462.667 276.397 L 467.833 274.847 L 473 273.228 L 478.167 271.541 L 483.333 269.784 L 488.5 267.957 L 493.667 266.06 L 498.833 264.092 L 504 262.052 L 509.167 259.941 L 514.333 257.758 L 519.5 255.501 L 524.667 253.171 L 529.833 250.767 L 535 248.289 L 540.167 245.735 L 545.333 243.106 L 550.5 240.4 L 555.667 237.617 L 560.833 234.756 L 566 231.816 L 571.167 228.797 L 576.333 225.699 L 581.5 222.519 L 586.667 219.259 L 591.833 215.916 L 597 212.49 L 602.167 208.98 L 607.333 205.385 L 612.5 201.705 L 617.667 197.938 L 622.833 194.084 L 628 190.142 L 633.167 186.11 L 638.333 181.989 L 643.5 177.776 L 648.667 173.471 L 653.833 169.073 L 659 164.58 L 664.167 159.993 L 669.333 155.309 L 674.5 150.527 L 679.667 145.647 L 684.833 140.667 L 690 135.586" stroke="var(--c5)" stroke-width="3" fill="none"/>
+<circle cx="342.304" cy="293.825" r="7" fill="var(--accent)" fill-opacity="0.9" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="354.304" y="279.825" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--accent)" font-weight="600">optimum 72B</text>
+<circle cx="509.927" cy="259.624" r="7" fill="var(--c4)" fill-opacity="0.9" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="505.927" y="245.624" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor">280B (Gopher size)</text>
+<circle cx="338.392" cy="293.807" r="5" fill="var(--c4)" fill-opacity="0.9" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="328.392" y="281.807" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor">Chinchilla 70B</text>
+<text x="10" y="388" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">A fitted formula (the Besiroglu et al. refit), not measured points.</text>
+</svg>

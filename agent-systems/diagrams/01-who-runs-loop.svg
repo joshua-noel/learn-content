@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Who runs the loop: your code or the provider</title>
+<desc id="d">Two lanes. In the client loop, your code calls the model, receives a tool_use response, runs the tool, and calls again. In the server loop, the provider runs the tool inside one request and may return a paused turn at an iteration limit, which your code must send back to continue.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="10" y="10" width="700" height="170" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="20" y="27" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="20">Client tool: your code owns the loop</tspan></text>
+<rect x="30" y="60" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="95.0" y="83.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">your code</tspan></text>
+<text x="95.0" y="103.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">while loop</tspan></text>
+<rect x="300" y="60" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="365.0" y="83.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="365.0">model API</tspan></text>
+<text x="365.0" y="103.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="365.0">one call</tspan></text>
+<rect x="560" y="60" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="625.0" y="83.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625.0">your tool</tspan></text>
+<text x="625.0" y="103.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="625.0">runs here</tspan></text>
+<polyline points="160,80 300,80" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="230" y="72" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="230">request</tspan></text>
+<polyline points="300,100 160,100" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="230" y="126" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="230">tool_use</tspan></text>
+<polyline points="160,138 560,138 560,116" fill="none" stroke="var(--c2)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah-c2)"/>
+<text x="360" y="156" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">you run it, append tool_result, call again</tspan></text>
+<rect x="10" y="200" width="700" height="170" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="20" y="217" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="20">Server tool: the provider owns the loop</tspan></text>
+<rect x="30" y="250" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="95.0" y="273.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="95.0">your code</tspan></text>
+<text x="95.0" y="293.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="95.0">one request</tspan></text>
+<rect x="300" y="250" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="365.0" y="273.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="365.0">model API</tspan></text>
+<text x="365.0" y="293.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="365.0">loops inside</tspan></text>
+<rect x="560" y="250" width="130" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="625.0" y="273.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="625.0">server tool</tspan></text>
+<text x="625.0" y="293.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="625.0">provider runs it</tspan></text>
+<polyline points="160,270 300,270" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="230" y="262" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="230">request</tspan></text>
+<polyline points="430,270 560,270" fill="none" stroke="var(--c2)" stroke-width="2" marker-end="url(#ah-c2)"/>
+<polyline points="560,290 430,290" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<polyline points="300,296 160,296" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="230" y="322" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="230">final answer, or paused turn</tspan></text>
+<text x="360" y="352" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">On a paused turn your code sends the conversation back to continue.</tspan></text>
+</svg>

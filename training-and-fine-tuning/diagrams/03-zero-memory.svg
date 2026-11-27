@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" font-family="sans-serif">
+<title>Memory per GPU for a 7.5 billion parameter model under ZeRO</title>
+<desc>Four horizontal bars show model-state memory per GPU with 64-way data parallelism: 120 GB with plain data parallelism, 31.4 GB when optimizer states are sharded, 16.6 GB when gradients are also sharded, and 1.9 GB when parameters are sharded too. Each bar is split into parameters, gradients and optimizer state.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="20" y="54" font-size="15" text-anchor="start" fill="currentColor">plain data parallel</text>
+<rect x="190" y="30" width="55" height="34" rx="2" fill="var(--c2)" fill-opacity="0.4" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="245" y="30" width="55" height="34" rx="2" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<rect x="300" y="30" width="330" height="34" rx="2" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="638" y="54" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">120.0 GB</text>
+<text x="20" y="112" font-size="15" text-anchor="start" fill="currentColor">shard optimizer state</text>
+<rect x="190" y="88" width="55" height="34" rx="2" fill="var(--c2)" fill-opacity="0.4" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="245" y="88" width="55" height="34" rx="2" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<rect x="300" y="88" width="5.15625" height="34" rx="2" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="313.156" y="112" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">31.4 GB</text>
+<text x="20" y="170" font-size="15" text-anchor="start" fill="currentColor">+ shard gradients</text>
+<rect x="190" y="146" width="55" height="34" rx="2" fill="var(--c2)" fill-opacity="0.4" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="245" y="146" width="0.859375" height="34" rx="2" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<rect x="245.859" y="146" width="5.15625" height="34" rx="2" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="259.016" y="170" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">16.6 GB</text>
+<text x="20" y="228" font-size="15" text-anchor="start" fill="currentColor">+ shard parameters</text>
+<rect x="190" y="204" width="0.859375" height="34" rx="2" fill="var(--c2)" fill-opacity="0.4" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="190.859" y="204" width="0.859375" height="34" rx="2" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<rect x="191.719" y="204" width="5.15625" height="34" rx="2" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="204.875" y="228" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">1.9 GB</text>
+<text x="190" y="272" font-size="14" text-anchor="start" fill="var(--c2)">parameters</text>
+<text x="300" y="272" font-size="14" text-anchor="start" fill="var(--c3)">gradients</text>
+<text x="400" y="272" font-size="14" text-anchor="start" fill="var(--c4)">optimizer state</text>
+<text x="20" y="305" font-size="14" text-anchor="start" fill="var(--muted)">16 bytes per parameter (2 + 2 + 12); 7.5B parameters; 64 GPUs. Activations not included.</text>
+</svg>

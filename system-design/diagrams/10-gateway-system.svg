@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t d">
+<title id="t">The LLM gateway</title>
+<desc id="d">Teams' applications call one endpoint. Inside the gateway a request is authenticated, checked against limits on tokens per minute, open streams and dollar budget, looked up in an exact-match cache, routed with a breaker per provider, and metered as tokens stream. Routing goes to two providers that someone else runs and to the organization's own model servers. Counters for limits sit in a shared store. Metering writes usage events to a ledger and logs and metrics to a log store.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="10" y="38" width="125" height="56" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="72.5" y="62" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Teams' apps</text>
+<text x="72.5" y="80" font-size="13" text-anchor="middle" style="fill:var(--muted)">one key each</text>
+<rect x="10" y="104" width="125" height="48" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="72.5" y="124" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Counters</text>
+<text x="72.5" y="142" font-size="13" text-anchor="middle" style="fill:var(--muted)">tokens, budgets</text>
+<rect x="150" y="14" width="300" height="340" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="160" y="33" font-size="13" text-anchor="start" style="fill:var(--muted)">Gateway (ours)</text>
+<rect x="170" y="44" width="260" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="64.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Authenticate</text>
+<text x="300" y="82.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">key to team and models</text>
+<rect x="170" y="104" width="260" height="48" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="124.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Limit</text>
+<text x="300" y="142.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">tokens, streams, budget</text>
+<line x1="300" y1="92" x2="300" y2="104" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="170" y="164" width="260" height="48" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="184.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Cache</text>
+<text x="300" y="202.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">exact match, per team</text>
+<line x1="300" y1="152" x2="300" y2="164" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="170" y="224" width="260" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="244.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Route</text>
+<text x="300" y="262.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">breaker per provider</text>
+<line x1="300" y1="212" x2="300" y2="224" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="170" y="284" width="260" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="300" y="304.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Meter</text>
+<text x="300" y="322.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">count tokens as they stream</text>
+<line x1="300" y1="272" x2="300" y2="284" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="135" y1="66" x2="170" y2="66" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="135" y1="128" x2="170" y2="128" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4"/>
+<rect x="500" y="64" width="200" height="56" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="600" y="88.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Provider A</text>
+<text x="600" y="106.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">not ours</text>
+<rect x="500" y="150" width="200" height="56" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="600" y="174.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Provider B</text>
+<text x="600" y="192.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">not ours</text>
+<rect x="500" y="236" width="200" height="56" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600" y="260" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Own model servers</text>
+<text x="600" y="278" font-size="13" text-anchor="middle" style="fill:var(--muted)">continuous batching</text>
+<path d="M430,248 L470,248" style="fill:none;stroke:var(--fg);stroke-width:2"/>
+<path d="M470,92 L470,264" style="fill:none;stroke:var(--fg);stroke-width:2"/>
+<path d="M470,92 L500,92" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<path d="M470,178 L500,178" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<path d="M470,264 L500,264" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<rect x="150" y="400" width="150" height="52" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="225" y="422" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Usage ledger</text>
+<text x="225" y="440" font-size="13" text-anchor="middle" style="fill:var(--muted)">one row per request</text>
+<rect x="315" y="400" width="135" height="52" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="382.5" y="422" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Logs, metrics</text>
+<text x="382.5" y="440" font-size="13" text-anchor="middle" style="fill:var(--muted)">no prompt bodies</text>
+<path d="M230,332 L220,400" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<path d="M370,332 L380,400" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<text x="20" y="488" font-size="13" text-anchor="start" style="fill:var(--muted)">Dashed outline: run by someone else.</text>
+<text x="20" y="508" font-size="13" text-anchor="start" style="fill:var(--muted)">Metering reads the provider's usage block when each stream ends.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t d">
+<title id="t">What each PostgreSQL 16.2 isolation level allowed in my runs</title>
+<desc id="d">A grid of seven anomalies against three isolation levels. At Read Committed the dirty read is prevented and the other six are allowed. At Repeatable Read the first three are prevented, the lost update ends in a serialization error, and read skew is prevented, but write skew and the read-only anomaly are allowed. At Serializable every one is prevented or ends in a serialization error.</desc>
+<defs></defs>
+<text x="305" y="34" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Read Committed</text>
+<text x="305" y="52" font-size="13" text-anchor="middle" style="fill:var(--fg)"></text>
+<text x="455" y="34" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Repeatable Read</text>
+<text x="455" y="52" font-size="13" text-anchor="middle" style="fill:var(--fg)"></text>
+<text x="605" y="34" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Serializable</text>
+<text x="605" y="52" font-size="13" text-anchor="middle" style="fill:var(--fg)"></text>
+<text x="218" y="90" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">dirty read</text>
+<rect x="236" y="66" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="305" y="89" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<rect x="386" y="66" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="455" y="89" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<rect x="536" y="66" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="89" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<text x="218" y="134" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">non-repeatable read</text>
+<rect x="236" y="110" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="133" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="110" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="455" y="133" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<rect x="536" y="110" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="133" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<text x="218" y="178" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">phantom</text>
+<rect x="236" y="154" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="177" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="154" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="455" y="177" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<rect x="536" y="154" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="177" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<text x="218" y="222" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">lost update</text>
+<rect x="236" y="198" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="221" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="198" width="138" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="455" y="221" font-size="14" text-anchor="middle" style="fill:var(--fg)">error 40001</text>
+<rect x="536" y="198" width="138" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="221" font-size="14" text-anchor="middle" style="fill:var(--fg)">error 40001</text>
+<text x="218" y="266" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">read skew</text>
+<rect x="236" y="242" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="265" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="242" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="455" y="265" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<rect x="536" y="242" width="138" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="265" font-size="14" text-anchor="middle" style="fill:var(--fg)">prevented</text>
+<text x="218" y="310" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">write skew</text>
+<rect x="236" y="286" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="309" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="286" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="455" y="309" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="536" y="286" width="138" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="309" font-size="14" text-anchor="middle" style="fill:var(--fg)">error 40001</text>
+<text x="218" y="354" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">read-only anomaly</text>
+<rect x="236" y="330" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="305" y="353" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="386" y="330" width="138" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.28"/>
+<text x="455" y="353" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">happens</text>
+<rect x="536" y="330" width="138" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="605" y="353" font-size="14" text-anchor="middle" style="fill:var(--fg)">error 40001</text>
+<text x="360" y="392" font-size="13" text-anchor="middle" style="fill:var(--muted)">Happens: the anomaly occurred. Prevented: it did not, by waiting or by versions.</text>
+<text x="360" y="412" font-size="13" text-anchor="middle" style="fill:var(--muted)">Error 40001: the database refused one transaction, which the application must retry.</text>
+<text x="360" y="432" font-size="13" text-anchor="middle" style="fill:var(--muted)">Read Uncommitted behaved like Read Committed in every run. One run per cell.</text>
+</svg>

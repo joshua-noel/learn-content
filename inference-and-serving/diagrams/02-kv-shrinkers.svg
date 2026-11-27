@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" font-family="system-ui, sans-serif">
+  <title>Cache bytes per token under different layouts</title>
+  <desc>Two sets of horizontal bars, in kibibytes per token with 16-bit numbers unless stated. Top set, the Llama 3 8B shape with 32 layers: multi-head 512, grouped-query with 8 key-value heads 128, grouped-query with an 8-bit cache 64, multi-query 16. Bottom set, the DeepSeek-V2 shape with 60 layers and 128 heads of 128: multi-head 3,840, grouped-query with 8 key-value heads 240, latent attention 67.5. Each set has its own scale.</desc>
+  <text x="14.0" y="30.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">Llama 3 8B shape, 32 layers</text>
+  <text x="240.0" y="61.0" text-anchor="end" font-size="14" fill="currentColor">multi-head, 32 KV heads</text>
+  <rect x="250.0" y="44.0" width="330.0" height="24.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="590.0" y="61.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">512 KiB</text>
+  <text x="240.0" y="95.0" text-anchor="end" font-size="14" fill="currentColor">grouped-query, 8 KV heads</text>
+  <rect x="250.0" y="78.0" width="82.5" height="24.0" rx="3" fill="var(--c3)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="342.5" y="95.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">128 KiB</text>
+  <text x="240.0" y="129.0" text-anchor="end" font-size="14" fill="currentColor">grouped-query + 8-bit cache</text>
+  <rect x="250.0" y="112.0" width="41.2" height="24.0" rx="3" fill="var(--c3)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="301.2" y="129.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">64 KiB</text>
+  <text x="240.0" y="163.0" text-anchor="end" font-size="14" fill="currentColor">multi-query, 1 KV head</text>
+  <rect x="250.0" y="146.0" width="10.3" height="24.0" rx="3" fill="var(--c3)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="270.3" y="163.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">16 KiB</text>
+  <text x="14.0" y="205.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">DeepSeek-V2 shape, 60 layers (its own scale)</text>
+  <text x="240.0" y="236.0" text-anchor="end" font-size="14" fill="currentColor">multi-head, 128 heads</text>
+  <rect x="250.0" y="219.0" width="330.0" height="24.0" rx="3" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="590.0" y="236.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">3,840 KiB</text>
+  <text x="240.0" y="270.0" text-anchor="end" font-size="14" fill="currentColor">grouped-query, 8 KV heads</text>
+  <rect x="250.0" y="253.0" width="20.6" height="24.0" rx="3" fill="var(--c3)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="280.6" y="270.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">240 KiB</text>
+  <text x="240.0" y="304.0" text-anchor="end" font-size="14" fill="currentColor">latent attention (MLA)</text>
+  <rect x="250.0" y="287.0" width="5.8" height="24.0" rx="3" fill="var(--c3)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="265.8" y="304.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">67.5 KiB</text>
+  <text x="14.0" y="360.0" text-anchor="start" font-size="13" fill="var(--muted)">Outline: the multi-head baseline of each set. Solid: smaller layouts.</text>
+</svg>

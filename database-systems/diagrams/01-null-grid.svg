@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Which customers does each condition keep?</title>
+<desc id="d">A grid of four customers against four conditions on city. Each cell says true, false or unknown. A row is kept only when the cell says true. Cy, whose city is NULL, is never kept except by IS DISTINCT FROM.</desc>
+<defs></defs>
+<text x="20" y="56" font-size="13" text-anchor="start" style="fill:var(--muted)">city is:</text>
+<text x="221" y="42" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">= 'Oslo'</text>
+<text x="363" y="42" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">&lt;&gt; 'Oslo'</text>
+<text x="505" y="42" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">NOT IN</text>
+<text x="505" y="60" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">('Lima', NULL)</text>
+<text x="647" y="42" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">IS DISTINCT</text>
+<text x="647" y="60" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">FROM 'Oslo'</text>
+<text x="20" y="106" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Ada (Oslo)</text>
+<rect x="156" y="80" width="130" height="42" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="221" y="106" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">true: kept</text>
+<rect x="298" y="80" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="363" y="106" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<rect x="440" y="80" width="130" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="505" y="106" font-size="14" text-anchor="middle" style="fill:var(--fg)">unknown</text>
+<rect x="582" y="80" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="647" y="106" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<text x="20" y="156" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Bo (Lima)</text>
+<rect x="156" y="130" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="221" y="156" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<rect x="298" y="130" width="130" height="42" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="363" y="156" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">true: kept</text>
+<rect x="440" y="130" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="505" y="156" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<rect x="582" y="130" width="130" height="42" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="647" y="156" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">true: kept</text>
+<text x="20" y="206" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Cy (NULL)</text>
+<rect x="156" y="180" width="130" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="221" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">unknown</text>
+<rect x="298" y="180" width="130" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="363" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">unknown</text>
+<rect x="440" y="180" width="130" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="505" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">unknown</text>
+<rect x="582" y="180" width="130" height="42" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="647" y="206" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">true: kept</text>
+<text x="20" y="256" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Di (Oslo)</text>
+<rect x="156" y="230" width="130" height="42" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.22"/>
+<text x="221" y="256" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">true: kept</text>
+<rect x="298" y="230" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="363" y="256" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<rect x="440" y="230" width="130" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="505" y="256" font-size="14" text-anchor="middle" style="fill:var(--fg)">unknown</text>
+<rect x="582" y="230" width="130" height="42" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.0"/>
+<text x="647" y="256" font-size="14" text-anchor="middle" style="fill:var(--fg)">false</text>
+<text x="360" y="304" font-size="13" text-anchor="middle" style="fill:var(--muted)">NULL = unknown, so neither = nor &lt;&gt; keeps Cy. A filter keeps a row only when the condition is true.</text>
+</svg>

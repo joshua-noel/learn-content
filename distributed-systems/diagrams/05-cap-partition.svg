@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">In a partition, the isolated replica must refuse or risk a stale answer</title>
+<desc id="d">Three replicas of a register. Replica A cannot reach B or C. A client writes 1 through B, which has C with it, and the write completes. Another client then reads at A. A service that needs a majority refuses the read, and its history stays linearizable. A service that always answers returns 0, an answer older than a completed write, and its history is not linearizable. Results of the toy in the lecture.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">The partition</text>
+<rect x="20" y="40" width="170" height="120" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="30" y="59" font-size="13" text-anchor="start" style="fill:var(--muted)">isolated side</text>
+<rect x="48" y="80" width="110" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="103" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica A</text>
+<text x="103" y="119" font-size="13" text-anchor="middle" style="fill:var(--muted)">x = 0</text>
+<rect x="250" y="40" width="440" height="120" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="260" y="59" font-size="13" text-anchor="start" style="fill:var(--muted)">majority side</text>
+<rect x="280" y="80" width="110" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="335" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica B</text>
+<text x="335" y="119" font-size="13" text-anchor="middle" style="fill:var(--muted)">x = 1</text>
+<rect x="470" y="80" width="110" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="525" y="101" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica C</text>
+<text x="525" y="119" font-size="13" text-anchor="middle" style="fill:var(--muted)">x = 1</text>
+<line x1="392" y1="105" x2="468" y2="105" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)" marker-start="url(#ah-c4)"/>
+<line x1="192" y1="105" x2="248" y2="105" style="stroke:var(--c5);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="212" y1="97" x2="228" y2="113" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="212" y1="113" x2="228" y2="97" style="stroke:var(--c5);stroke-width:3"/>
+<text x="335" y="176" font-size="13" text-anchor="middle" style="fill:var(--muted)">client 1 writes 1 through B: completes at time 5</text>
+<text x="103" y="176" font-size="13" text-anchor="middle" style="fill:var(--muted)">client 2 reads at A, time 10</text>
+<rect x="20" y="200" width="330" height="70" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="185" y="231.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Needs a majority to answer</text>
+<text x="185" y="249.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">consistent, not available</text>
+<text x="30" y="296" font-size="14" text-anchor="start" style="fill:var(--fg)">requests refused: 1</text>
+<text x="30" y="320" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">the read returned: nothing (refused)</text>
+<text x="30" y="344" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">history linearizable: True</text>
+<rect x="370" y="200" width="330" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="535" y="231.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Always answers</text>
+<text x="535" y="249.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">available, not consistent</text>
+<text x="380" y="296" font-size="14" text-anchor="start" style="fill:var(--fg)">requests refused: 0</text>
+<text x="380" y="320" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">the read returned: 0</text>
+<text x="380" y="344" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">history linearizable: False</text>
+<text x="20" y="388" font-size="13" text-anchor="start" style="fill:var(--muted)">My toy: three replicas, a majority of two. The checker of this lecture gives the verdicts.</text>
+</svg>

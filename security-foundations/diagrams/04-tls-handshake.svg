@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 496" font-family="system-ui, sans-serif">
+  <title>A TLS 1.3 handshake, step by step</title>
+  <desc>A client and a server exchange messages. First, in the clear, the client sends a hello with a key share and the server answers with a hello and its own key share. After that every message is encrypted. The server sends its certificate, a signature over the whole handshake, and a MAC over the whole handshake. The client checks that the certificate chains to a trusted root, that the name matches, and the signature and MAC. The client sends its own MAC. Then both sides exchange application data, encrypted and authenticated.</desc>
+  <defs><marker id="m-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="60" y="8" width="160" height="40" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="140" y="32.9" text-anchor="middle" font-size="14" fill="currentColor">Client</text>
+  <rect x="500" y="8" width="160" height="40" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="580" y="32.9" text-anchor="middle" font-size="14" fill="currentColor">Server</text>
+  <line x1="140" y1="48" x2="140" y2="452" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="580" y1="48" x2="580" y2="452" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="360" y="77" text-anchor="middle" font-size="14" fill="currentColor">ClientHello + key share</text>
+  <line x1="140" y1="86" x2="580" y2="86" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="360" y="121" text-anchor="middle" font-size="14" fill="currentColor">ServerHello + key share</text>
+  <line x1="580" y1="130" x2="140" y2="130" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="360" y="169" text-anchor="middle" font-size="14" fill="currentColor">Certificate</text>
+  <line x1="580" y1="178" x2="140" y2="178" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <text x="360" y="209" text-anchor="middle" font-size="14" fill="currentColor">CertificateVerify: a signature over the handshake</text>
+  <line x1="580" y1="218" x2="140" y2="218" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <text x="360" y="249" text-anchor="middle" font-size="14" fill="currentColor">Finished: a MAC over the handshake</text>
+  <line x1="580" y1="258" x2="140" y2="258" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <rect x="40" y="284" width="300" height="70" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="190" y="307" text-anchor="middle" font-size="14" fill="currentColor">Client checks</text>
+  <text x="190" y="324.2" text-anchor="middle" font-size="13" fill="var(--muted)">chain to a trusted root, name,</text>
+  <text x="190" y="341.1" text-anchor="middle" font-size="13" fill="var(--muted)">signature and MAC</text>
+  <text x="360" y="380" text-anchor="middle" font-size="14" fill="currentColor">Finished: a MAC over the handshake</text>
+  <line x1="140" y1="389" x2="580" y2="389" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <text x="360" y="418" text-anchor="middle" font-size="14" fill="currentColor">Application data, encrypted and authenticated</text>
+  <line x1="140" y1="427" x2="580" y2="427" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <line x1="580" y1="442" x2="140" y2="442" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <line x1="20" y1="476" x2="60" y2="476" stroke="var(--muted)" stroke-width="2"/>
+  <text x="68" y="480" text-anchor="start" font-size="13" fill="currentColor">in the clear</text>
+  <line x1="190" y1="476" x2="230" y2="476" stroke="var(--c5)" stroke-width="2"/>
+  <text x="238" y="480" text-anchor="start" font-size="13" fill="currentColor">protected by keys from the exchange</text>
+</svg>

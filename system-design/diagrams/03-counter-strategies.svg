@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Final count after 800 increments of one counter, by strategy</title>
+<desc id="d">Horizontal bars of the final count out of 800. The atomic update, the Repeatable Read with retry, and the SELECT FOR UPDATE reach 800. The read-then-write at Read Committed loses most updates and reports no error. Repeatable Read with five tries gives up on many increments.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Final count (800 increments, 8 threads, one hot row)</text>
+<text x="20" y="80" font-size="14" text-anchor="start" style="fill:var(--fg)">Atomic UPDATE n = n + 1</text>
+<rect x="290" y="56" width="200" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="498" y="80" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">800</text>
+<text x="20" y="130" font-size="14" text-anchor="start" style="fill:var(--fg)">Read, then write (Read Committed)</text>
+<rect x="290" y="106" width="34" height="34" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="332" y="130" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">136</text>
+<text x="20" y="180" font-size="14" text-anchor="start" style="fill:var(--fg)">Repeatable Read, retry until commit</text>
+<rect x="290" y="156" width="200" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="498" y="180" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">800, 414 retries</text>
+<text x="20" y="230" font-size="14" text-anchor="start" style="fill:var(--fg)">Repeatable Read, at most 5 tries</text>
+<rect x="290" y="206" width="142" height="34" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="440" y="230" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">568, 194 retries, 232 gave up</text>
+<text x="20" y="280" font-size="14" text-anchor="start" style="fill:var(--fg)">SELECT ... FOR UPDATE, then write</text>
+<rect x="290" y="256" width="200" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="498" y="280" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">800</text>
+<line x1="290" y1="48" x2="290" y2="306" style="stroke:var(--fg);stroke-width:1.5"/>
+</svg>

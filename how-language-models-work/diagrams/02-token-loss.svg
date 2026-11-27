@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Loss for each token of one sentence</title>
+<desc id="d">Bar chart of the negative log probability, in nats, that GPT-2 small gave to each actual token of the sentence The cat sat on the mat. The values are 3.28, 9.22, 6.85, 1.49, 0.87, 5.76 and 2.89. The average is 4.34. A uniform guess over 50,257 tokens would score 10.82 on every token.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="300" x2="700" y2="300" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="50" x2="70" y2="300" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="64" y1="300" x2="70" y2="300" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="305" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="64" y1="237.5" x2="70" y2="237.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="242.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">3</text>
+<line x1="64" y1="175" x2="70" y2="175" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="180" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">6</text>
+<line x1="64" y1="112.5" x2="70" y2="112.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="117.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">9</text>
+<line x1="64" y1="50" x2="70" y2="50" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="55" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">12</text>
+<text x="10" y="30" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Loss in nats = −ln(probability of the actual token)</text>
+<rect x="96.25" y="231.706" width="60" height="68.2938" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="126.25" y="225.706" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">3.28</text>
+<text x="126.25" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">The</text>
+<rect x="182.5" y="107.873" width="60" height="192.127" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="212.5" y="101.873" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">9.22</text>
+<text x="212.5" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣cat</text>
+<rect x="268.75" y="157.406" width="60" height="142.594" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="298.75" y="151.406" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">6.84</text>
+<text x="298.75" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣sat</text>
+<rect x="355" y="268.901" width="60" height="31.0989" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="385" y="262.901" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">1.49</text>
+<text x="385" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣on</text>
+<rect x="441.25" y="281.881" width="60" height="18.119" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="471.25" y="275.881" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.87</text>
+<text x="471.25" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣the</text>
+<rect x="527.5" y="179.975" width="60" height="120.025" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="557.5" y="173.975" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">5.76</text>
+<text x="557.5" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣mat</text>
+<rect x="613.75" y="239.771" width="60" height="60.2294" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="643.75" y="233.771" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">2.89</text>
+<text x="643.75" y="322" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">.</text>
+<line x1="70" y1="209.645" x2="700" y2="209.645" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="700" y="203.645" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--accent)" font-weight="600">mean 4.34</text>
+<line x1="70" y1="74.4811" x2="700" y2="74.4811" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="700" y="68.4811" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">uniform guess 10.82</text>
+<text x="10" y="385" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">␣ marks a leading space. Start marker: end-of-text token.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t d">
+<title id="t">A voting member that never starts raises the quorum; a learner does not</title>
+<desc id="d">Two cases on a three-member cluster after one old member fails. Left: a fourth member was added as a voting member and never started. Four voters need three up, only two are up, and writes stop. Right: the fourth member was added as a learner. It does not vote, so the cluster still needs two of three voters, two are up, and writes continue.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Added as a voting member</text>
+<rect x="20" y="44" width="150" height="46" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="95" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n1</text>
+<text x="95" y="81" font-size="13" text-anchor="middle" style="fill:var(--muted)">up</text>
+<rect x="20" y="102" width="150" height="46" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="95" y="121" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n2</text>
+<text x="95" y="139" font-size="13" text-anchor="middle" style="fill:var(--muted)">up</text>
+<rect x="20" y="160" width="150" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.14"/>
+<text x="95" y="179" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n3</text>
+<text x="95" y="197" font-size="13" text-anchor="middle" style="fill:var(--muted)">failed</text>
+<rect x="190" y="102" width="150" height="46" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.08"/>
+<text x="265" y="121" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n4</text>
+<text x="265" y="139" font-size="13" text-anchor="middle" style="fill:var(--muted)">not started</text>
+<text x="190" y="96" font-size="13" text-anchor="start" style="fill:var(--muted)">votes: yes</text>
+<text x="370" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Added as a learner</text>
+<rect x="370" y="44" width="150" height="46" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="445" y="63" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n1</text>
+<text x="445" y="81" font-size="13" text-anchor="middle" style="fill:var(--muted)">up</text>
+<rect x="370" y="102" width="150" height="46" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="445" y="121" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n2</text>
+<text x="445" y="139" font-size="13" text-anchor="middle" style="fill:var(--muted)">up</text>
+<rect x="370" y="160" width="150" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.14"/>
+<text x="445" y="179" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n3</text>
+<text x="445" y="197" font-size="13" text-anchor="middle" style="fill:var(--muted)">failed</text>
+<rect x="540" y="102" width="150" height="46" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.08"/>
+<text x="615" y="121" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">n4</text>
+<text x="615" y="139" font-size="13" text-anchor="middle" style="fill:var(--muted)">learner, unstarted</text>
+<text x="540" y="96" font-size="13" text-anchor="start" style="fill:var(--muted)">votes: no</text>
+<rect x="20" y="236" width="330" height="64" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="185" y="264.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Needs 3 of 4 voters, only 2 are up</text>
+<text x="185" y="282.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">writes stop</text>
+<rect x="370" y="236" width="330" height="64" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="535" y="264.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Needs 2 of 3 voters, 2 are up</text>
+<text x="535" y="282.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">writes continue</text>
+<text x="20" y="330" font-size="13" text-anchor="start" style="fill:var(--muted)">Then, on the right: start the learner, let it catch up, promote it, remove the dead member.</text>
+<text x="20" y="350" font-size="13" text-anchor="start" style="fill:var(--muted)">Results of a real etcd 3.7.4 cluster, as in the lecture's run.</text>
+</svg>

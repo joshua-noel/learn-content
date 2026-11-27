@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Input size grows on every model call</title>
+<desc id="d">Five stacked bars, one per model call. Each bar is the full input the model receives: the fixed start in context color, model outputs in model color, tool results in data color. The bars grow from 1,040 to 5,960 tokens. The five calls together process 16,170 input tokens.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<text x="140" y="56" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="140">call 1</tspan></text>
+<text x="140" y="72" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="140">1,040</tspan></text>
+<rect x="150" y="40" width="93.6" height="34" fill="var(--c4)"/>
+<text x="140" y="112" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="140">call 2</tspan></text>
+<text x="140" y="128" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="140">1,960</tspan></text>
+<rect x="150" y="96" width="93.6" height="34" fill="var(--c4)"/>
+<rect x="243.6" y="96" width="6.3" height="34" fill="var(--c1)"/>
+<rect x="249.9" y="96" width="76.5" height="34" fill="var(--c3)"/>
+<text x="140" y="168" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="140">call 3</tspan></text>
+<text x="140" y="184" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="140">3,425</tspan></text>
+<rect x="150" y="152" width="93.6" height="34" fill="var(--c4)"/>
+<rect x="243.6" y="152" width="12.15" height="34" fill="var(--c1)"/>
+<rect x="255.75" y="152" width="202.5" height="34" fill="var(--c3)"/>
+<text x="140" y="224" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="140">call 4</tspan></text>
+<text x="140" y="240" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="140">3,785</tspan></text>
+<rect x="150" y="208" width="93.6" height="34" fill="var(--c4)"/>
+<rect x="243.6" y="208" width="17.55" height="34" fill="var(--c1)"/>
+<rect x="261.15" y="208" width="229.5" height="34" fill="var(--c3)"/>
+<text x="140" y="280" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="140">call 5</tspan></text>
+<text x="140" y="296" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="140">5,960</tspan></text>
+<rect x="150" y="264" width="93.6" height="34" fill="var(--c4)"/>
+<rect x="243.6" y="264" width="24.3" height="34" fill="var(--c1)"/>
+<rect x="267.9" y="264" width="418.5" height="34" fill="var(--c3)"/>
+<line x1="150" y1="28" x2="150" y2="300" stroke="var(--border)" stroke-width="1.5"/>
+<text x="420" y="322" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="420">input tokens the model must read on that call</tspan></text>
+<rect x="150" y="340" width="16" height="16" fill="var(--c4)"/>
+<text x="172" y="353" font-size="13" text-anchor="start" fill="currentColor"><tspan x="172">start: system, tools, user</tspan></text>
+<rect x="387.20000000000005" y="340" width="16" height="16" fill="var(--c1)"/>
+<text x="409.20000000000005" y="353" font-size="13" text-anchor="start" fill="currentColor"><tspan x="409.20000000000005">model output</tspan></text>
+<rect x="523.6" y="340" width="16" height="16" fill="var(--c3)"/>
+<text x="545.6" y="353" font-size="13" text-anchor="start" fill="currentColor"><tspan x="545.6">tool results</tspan></text>
+<text x="700" y="32" font-size="14" text-anchor="end" fill="currentColor" font-weight="600"><tspan x="700">sum of all five bars = 16,170</tspan></text>
+</svg>

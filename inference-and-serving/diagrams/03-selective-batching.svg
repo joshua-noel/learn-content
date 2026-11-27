@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui, sans-serif">
+  <title>Padded batch against selective batching</title>
+  <desc>Left: three requests padded to a rectangle of 3 rows by 4 token slots, 12 slots for 6 real tokens; the 6 padded slots are waste. Right: the 6 real tokens packed into one row of 6 for the layers that treat tokens separately, then split by request for attention, each request reading its own cache of 5, 9 and 2 tokens.</desc>
+  <text x="14.0" y="24.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">Padded: 12 slots, 6 real</text>
+  <text x="14.0" y="62.0" text-anchor="start" font-size="13" fill="var(--muted)">request 1</text>
+  <rect x="100.0" y="44.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="117.0" y="65.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <rect x="138.0" y="44.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="155.0" y="65.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <rect x="176.0" y="44.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="193.0" y="65.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <rect x="214.0" y="44.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="231.0" y="65.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <text x="14.0" y="102.0" text-anchor="start" font-size="13" fill="var(--muted)">request 2</text>
+  <rect x="100.0" y="84.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="117.0" y="105.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <rect x="138.0" y="84.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="155.0" y="105.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <rect x="176.0" y="84.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="193.0" y="105.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <rect x="214.0" y="84.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="231.0" y="105.0" text-anchor="middle" font-size="13" fill="var(--muted)">pad</text>
+  <text x="14.0" y="142.0" text-anchor="start" font-size="13" fill="var(--muted)">request 3</text>
+  <rect x="100.0" y="124.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="117.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <rect x="138.0" y="124.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="155.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <rect x="176.0" y="124.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="193.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <rect x="214.0" y="124.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="231.0" y="145.0" text-anchor="middle" font-size="13" fill="currentColor">tok</text>
+  <text x="14.0" y="206.0" text-anchor="start" font-size="13" fill="var(--muted)">Real token: prompt or decode token. Dashed: padding, computed for nothing.</text>
+  <text x="14.0" y="232.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">Selective batching</text>
+  <text x="14.0" y="252.0" text-anchor="start" font-size="13" fill="var(--muted)">token-wise layers (linear, norm, activation): one packed row</text>
+  <rect x="14.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="31.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">1</text>
+  <rect x="62.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="79.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">2</text>
+  <rect x="110.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="127.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">3</text>
+  <rect x="148.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="165.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">3</text>
+  <rect x="186.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="203.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">3</text>
+  <rect x="224.0" y="262.0" width="34.0" height="32.0" rx="3" fill="var(--surface)" stroke="var(--c1)" stroke-width="2.5"/>
+  <text x="241.0" y="283.0" text-anchor="middle" font-size="13" fill="currentColor">3</text>
+  <text x="14.0" y="318.0" text-anchor="start" font-size="13" fill="var(--muted)">attention: split by request, each against its own cache</text>
+  <rect x="14.0" y="328.0" width="70.0" height="24.0" rx="2" fill="var(--c3)" stroke="var(--c3)" stroke-width="1"/>
+  <text x="90.0" y="345.0" text-anchor="start" font-size="13" fill="currentColor">1: 5</text>
+  <rect x="148.0" y="328.0" width="126.0" height="24.0" rx="2" fill="var(--c3)" stroke="var(--c3)" stroke-width="1"/>
+  <text x="280.0" y="345.0" text-anchor="start" font-size="13" fill="currentColor">2: 9</text>
+  <rect x="338.0" y="328.0" width="28.0" height="24.0" rx="2" fill="var(--c3)" stroke="var(--c3)" stroke-width="1"/>
+  <text x="372.0" y="345.0" text-anchor="start" font-size="13" fill="currentColor">3: 2</text>
+  <text x="400.0" y="62.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">token slots computed in the token-wise layers</text>
+  <text x="400.0" y="86.0" text-anchor="start" font-size="14" fill="currentColor">padded: 12   ragged: 6</text>
+  <text x="400.0" y="116.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">key and value positions scored</text>
+  <text x="400.0" y="140.0" text-anchor="start" font-size="14" fill="currentColor">padded: 39   ragged: 22</text>
+  <text x="400.0" y="168.0" text-anchor="start" font-size="13" fill="var(--muted)">Both give the same answers (difference 1.8e-07).</text>
+</svg>

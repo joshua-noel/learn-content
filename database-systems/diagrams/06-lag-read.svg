@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 352" role="img" aria-labelledby="t d">
+<title id="t">A read right after a write, with and without waiting for the log position</title>
+<desc id="d">A time axis from 0 to 320 milliseconds. At 0 the primary commits Bob's seat. The standby has a 300 millisecond apply delay. A read at once returns nothing. A read that first waits until the standby has replayed the commit's log position returns Bob after 355 milliseconds and 6 polls.</desc>
+<defs></defs>
+<text x="20" y="78" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">primary</text>
+<text x="20" y="168" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">standby</text>
+<text x="20" y="252" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">client</text>
+<line x1="120" y1="90" x2="560" y2="90" style="stroke:var(--border);stroke-width:2"/>
+<line x1="120" y1="180" x2="560" y2="180" style="stroke:var(--border);stroke-width:2"/>
+<line x1="120" y1="262" x2="560" y2="262" style="stroke:var(--border);stroke-width:2"/>
+<rect x="112" y="60" width="160" height="32" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="192" y="80.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">COMMIT, LSN noted</text>
+<rect x="430.5" y="148" width="160" height="32" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="510.5" y="168.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">replayed: visible</text>
+<rect x="140" y="148" width="240" height="32" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.1"/>
+<text x="260" y="168.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">WAL received, apply delayed</text>
+<rect x="114.2" y="214" width="130" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="179.2" y="236" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">read: no row</text>
+<circle cx="120" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="185.083" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="250.167" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="315.25" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="380.333" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<circle cx="445.417" cy="262" r="4" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="1.0"/>
+<rect x="430.5" y="272" width="160" height="34" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="510.5" y="294" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">read: bob</text>
+<text x="510.5" y="340" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">355 ms, 6 polls</text>
+<text x="120" y="322" font-size="13" text-anchor="middle" style="fill:var(--muted)">0 ms</text>
+<text x="230" y="322" font-size="13" text-anchor="middle" style="fill:var(--muted)">100 ms</text>
+<text x="340" y="322" font-size="13" text-anchor="middle" style="fill:var(--muted)">200 ms</text>
+<text x="450" y="322" font-size="13" text-anchor="middle" style="fill:var(--muted)">300 ms</text>
+<text x="270" y="236" font-size="13" text-anchor="start" style="fill:var(--muted)">polls: replayed past the commit?</text>
+</svg>

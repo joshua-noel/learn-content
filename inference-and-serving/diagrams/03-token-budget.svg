@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" data-interactive="prefill-budget">
+<title>How a token budget splits a long prompt</title>
+<desc>Three rows, each a sequence of forward passes drawn with width proportional to time. With the whole 6,000-token prompt in one pass, the pass takes 322 milliseconds and the 40 users who are decoding get no token during it. With a budget of 2,048 tokens the prompt takes three passes of about 109 milliseconds. With a budget of 512 it takes 13 passes of 27 milliseconds. In every pass the 40 decoding users each get one token.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="20" y="42" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Whole prompt: one 6,040-token pass</text>
+<rect x="20" y="50" width="624.2942857142857" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="20" y="50" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M644.3 84 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<text x="700" y="42" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">decoding users wait 322 ms</text>
+<text x="20" y="122" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Budget 2,048: 3 passes</text>
+<rect x="20" y="130" width="210.66" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="20" y="130" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M230.7 164 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="232.16" y="130" width="210.66" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="232.16" y="130" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M442.8 164 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="444.32" y="130" width="208.1342857142857" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="444.32" y="130" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M652.5 164 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<text x="700" y="122" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">wait 109 ms between tokens</text>
+<text x="20" y="202" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Budget 512: 13 passes</text>
+<rect x="20" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="20" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M71.5 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="73.03999999999999" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="73.03999999999999" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M124.6 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="126.07999999999998" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="126.07999999999998" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M177.6 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="179.11999999999998" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="179.11999999999998" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M230.7 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="232.15999999999997" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="232.15999999999997" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M283.7 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="285.2" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="285.2" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M336.7 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="338.24" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="338.24" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M389.8 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="391.28000000000003" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="391.28000000000003" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M442.8 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="444.32000000000005" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="444.32000000000005" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M495.9 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="497.36000000000007" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="497.36000000000007" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M548.9 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="550.4000000000001" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="550.4000000000001" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M601.9 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="603.44" y="210" width="51.54" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="603.44" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M655.0 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<rect x="656.48" y="210" width="37.5514285714285" height="34" rx="2" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<rect x="656.48" y="210" width="4" height="34" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<path d="M694.0 244 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<text x="700" y="202" text-anchor="end" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">wait 27 ms between tokens</text>
+<path d="M20 268 v10" style="stroke:var(--accent);stroke-width:2.5"/>
+<text x="32" y="278" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">a token reaches the decoding users</text>
+<rect x="300" y="268" width="12" height="12" rx="0" style="fill:var(--c2);fill-opacity:0.9;stroke:none;stroke-width:1.5;"/>
+<text x="318" y="278" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">their 40 tokens</text>
+<rect x="430" y="268" width="12" height="12" rx="0" style="fill:var(--c1);fill-opacity:0.45;stroke:var(--c1);stroke-width:1.5;"/>
+<text x="448" y="278" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">a chunk of the long prompt</text>
+</svg>

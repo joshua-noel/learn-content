@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui, sans-serif">
+  <title>The write pipeline: five steps, three ways to stop</title>
+  <desc>A message passes five steps: filter, extract, find rivals, decide, store. The filter refuses secrets. Extraction that finds no key stores nothing. The decision step keeps a write as a candidate, not served, when its source is untrusted or has lower authority than the current entry; otherwise the newer write supersedes the old one and is served. Filter, decide and the precedence rule are harness code; extraction is a model call; rivals and the served store are durable state.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="8.0" y="30.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="70.0" y="63.2" text-anchor="middle" font-size="15" fill="currentColor">1 filter</text>
+  <line x1="134.0" y1="58.0" x2="152.0" y2="58.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="154.0" y="30.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="216.0" y="63.2" text-anchor="middle" font-size="15" fill="currentColor">2 extract</text>
+  <line x1="280.0" y1="58.0" x2="298.0" y2="58.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="30.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="362.0" y="63.2" text-anchor="middle" font-size="15" fill="currentColor">3 find rivals</text>
+  <line x1="426.0" y1="58.0" x2="444.0" y2="58.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="446.0" y="30.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="508.0" y="63.2" text-anchor="middle" font-size="15" fill="currentColor">4 decide</text>
+  <line x1="572.0" y1="58.0" x2="590.0" y2="58.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="592.0" y="30.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="654.0" y="63.2" text-anchor="middle" font-size="15" fill="currentColor">5 store</text>
+  <line x1="70.0" y1="88.0" x2="70.0" y2="128.0" stroke="var(--c6)" stroke-width="2"/>
+  <rect x="8.0" y="130.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="70.0" y="153.9" text-anchor="middle" font-size="14" fill="currentColor">secret:</text>
+  <text x="70.0" y="171.9" text-anchor="middle" font-size="14" fill="currentColor">refused</text>
+  <line x1="216.0" y1="88.0" x2="216.0" y2="128.0" stroke="var(--c6)" stroke-width="2"/>
+  <rect x="154.0" y="130.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="216.0" y="153.9" text-anchor="middle" font-size="14" fill="currentColor">no key:</text>
+  <text x="216.0" y="171.9" text-anchor="middle" font-size="14" fill="currentColor">not stored</text>
+  <line x1="508.0" y1="88.0" x2="508.0" y2="128.0" stroke="var(--c6)" stroke-width="2"/>
+  <rect x="440.0" y="130.0" width="136.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="508.0" y="153.9" text-anchor="middle" font-size="14" fill="currentColor">untrusted or lower</text>
+  <text x="508.0" y="171.9" text-anchor="middle" font-size="14" fill="currentColor">rank: candidate</text>
+  <rect x="592.0" y="130.0" width="124.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="654.0" y="153.9" text-anchor="middle" font-size="14" fill="currentColor">served:</text>
+  <text x="654.0" y="171.9" text-anchor="middle" font-size="14" fill="currentColor">newest, top rank</text>
+  <line x1="654.0" y1="88.0" x2="654.0" y2="128.0" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360.0" y="232.0" text-anchor="middle" font-size="14" fill="currentColor">Keep the loser where it can be audited. Never serve an untrusted write alone.</text>
+  <text x="360.0" y="260.0" text-anchor="middle" font-size="14" fill="var(--muted)">The extractor can miss a key or pick the wrong one: test it on your own messages.</text>
+</svg>

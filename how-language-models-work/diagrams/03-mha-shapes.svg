@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="system-ui, sans-serif">
+  <title>Tensor shapes through multi-head causal attention</title>
+  <desc>Six steps with the shape after each: the input (batch, positions, width); queries, keys and values cut into heads; the score table per head; the masked, softmaxed weights; the weighted values; and the merged output, which has the input's shape again. Example: batch 2, 5 positions, width 64, 4 heads of 16.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="300.0" y="14.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="312.0" y="41.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, T, d)</text>
+  <text x="500.0" y="41.0" text-anchor="start" font-size="15" fill="currentColor">(2, 5, 64)</text>
+  <text x="12.0" y="41.0" text-anchor="start" font-size="14" fill="currentColor">input x</text>
+  <line x1="500.0" y1="60.0" x2="500.0" y2="76.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="78.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="312.0" y="105.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, h, T, d_h)</text>
+  <text x="500.0" y="105.0" text-anchor="start" font-size="15" fill="currentColor">(2, 4, 5, 16)</text>
+  <text x="12.0" y="105.0" text-anchor="start" font-size="14" fill="currentColor">one matrix gives q, k, v; split</text>
+  <text x="12.0" y="121.0" text-anchor="start" font-size="14" fill="currentColor">the width into heads</text>
+  <line x1="500.0" y1="124.0" x2="500.0" y2="140.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="142.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="312.0" y="169.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, h, T, T)</text>
+  <text x="500.0" y="169.0" text-anchor="start" font-size="15" fill="currentColor">(2, 4, 5, 5)</text>
+  <text x="12.0" y="169.0" text-anchor="start" font-size="14" fill="currentColor">scores = q kᵀ / √d_h</text>
+  <line x1="500.0" y1="188.0" x2="500.0" y2="204.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="206.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="312.0" y="233.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, h, T, T)</text>
+  <text x="500.0" y="233.0" text-anchor="start" font-size="15" fill="currentColor">(2, 4, 5, 5)</text>
+  <text x="12.0" y="233.0" text-anchor="start" font-size="14" fill="currentColor">mask above the diagonal, softmax</text>
+  <text x="12.0" y="249.0" text-anchor="start" font-size="14" fill="currentColor">over the last axis</text>
+  <line x1="500.0" y1="252.0" x2="500.0" y2="268.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="270.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="312.0" y="297.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, h, T, d_h)</text>
+  <text x="500.0" y="297.0" text-anchor="start" font-size="15" fill="currentColor">(2, 4, 5, 16)</text>
+  <text x="12.0" y="297.0" text-anchor="start" font-size="14" fill="currentColor">weights @ v</text>
+  <line x1="500.0" y1="316.0" x2="500.0" y2="332.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300.0" y="334.0" width="404.0" height="44.0" rx="6" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="312.0" y="361.0" text-anchor="start" font-size="15" font-weight="600" fill="currentColor">(B, T, d)</text>
+  <text x="500.0" y="361.0" text-anchor="start" font-size="15" fill="currentColor">(2, 5, 64)</text>
+  <text x="12.0" y="361.0" text-anchor="start" font-size="14" fill="currentColor">put the heads side by side,</text>
+  <text x="12.0" y="377.0" text-anchor="start" font-size="14" fill="currentColor">multiply by W_O</text>
+</svg>

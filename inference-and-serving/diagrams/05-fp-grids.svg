@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img">
+<title>The 4-bit integer grid and the E2M1 grid, both scaled to a block maximum of 6</title>
+<desc>Two number lines from minus 6 to 6. The 4-bit integer grid has 15 levels spaced evenly, 6 sevenths apart. The E2M1 floating-point grid has 15 levels at zero, plus or minus 0.5, 1, 1.5, 2, 3, 4 and 6, so they crowd near zero and spread out near the ends. Floating-point formats put more levels where small values are and fewer where the largest are.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="60.0" y="42.0" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">4-bit integers: 15 levels, evenly spaced</text>
+<line x1="60.0" y1="80.0" x2="680.0" y2="80.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<line x1="60.0" y1="66.0" x2="60.0" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="104.3" y1="66.0" x2="104.3" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="148.6" y1="66.0" x2="148.6" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="192.9" y1="66.0" x2="192.9" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="237.1" y1="66.0" x2="237.1" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="281.4" y1="66.0" x2="281.4" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="325.7" y1="66.0" x2="325.7" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="370.0" y1="66.0" x2="370.0" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="414.3" y1="66.0" x2="414.3" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="458.6" y1="66.0" x2="458.6" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="502.9" y1="66.0" x2="502.9" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="547.1" y1="66.0" x2="547.1" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="591.4" y1="66.0" x2="591.4" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="635.7" y1="66.0" x2="635.7" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="680.0" y1="66.0" x2="680.0" y2="94.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<text x="60.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">-6</text>
+<text x="215.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">-3</text>
+<text x="370.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<text x="525.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">3</text>
+<text x="680.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">6</text>
+<text x="60.0" y="147.0" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">E2M1 (the FP4 element of MXFP4 and NVFP4): 15 levels</text>
+<line x1="60.0" y1="185.0" x2="680.0" y2="185.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<line x1="60.0" y1="171.0" x2="60.0" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="163.3" y1="171.0" x2="163.3" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="215.0" y1="171.0" x2="215.0" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="266.7" y1="171.0" x2="266.7" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="292.5" y1="171.0" x2="292.5" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="318.3" y1="171.0" x2="318.3" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="344.2" y1="171.0" x2="344.2" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="370.0" y1="171.0" x2="370.0" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="395.8" y1="171.0" x2="395.8" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="421.7" y1="171.0" x2="421.7" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="447.5" y1="171.0" x2="447.5" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="473.3" y1="171.0" x2="473.3" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="525.0" y1="171.0" x2="525.0" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="576.7" y1="171.0" x2="576.7" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<line x1="680.0" y1="171.0" x2="680.0" y2="199.0" style="stroke:var(--c5);stroke-width:3;stroke-opacity:1.0;"/>
+<text x="60.0" y="223.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">-6</text>
+<text x="215.0" y="223.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">-3</text>
+<text x="370.0" y="223.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<text x="525.0" y="223.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">3</text>
+<text x="680.0" y="223.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">6</text>
+<text x="60.0" y="245.0" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Numbers under the lines are values after dividing by the block scale.</text>
+</svg>

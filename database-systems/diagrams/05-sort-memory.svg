@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" role="img" aria-labelledby="t d">
+<title id="t">The same ORDER BY at three memory settings</title>
+<desc id="d">Three horizontal bars. A top-10 query sorts in 26 kilobytes of memory with a top-N heapsort. A full sort at the default 4 megabyte limit writes 5,952 kilobytes to disk with an external merge, marked as a spill. At 64 megabytes the full sort runs in 15,520 kilobytes of memory with a quicksort.</desc>
+<defs></defs>
+<text x="20" y="46" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">ten biggest orders</text>
+<text x="20" y="64" font-size="13" text-anchor="start" style="fill:var(--muted)">top-N heapsort</text>
+<rect x="250" y="28" width="3" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="265" y="51" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">26 kB in memory</text>
+<text x="20" y="110" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">all orders, 4 MB limit</text>
+<text x="20" y="128" font-size="13" text-anchor="start" style="fill:var(--muted)">external merge</text>
+<rect x="250" y="92" width="95.8763" height="34" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="357.876" y="115" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">5,952 kB on disk</text>
+<text x="20" y="174" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">all orders, 64 MB limit</text>
+<text x="20" y="192" font-size="13" text-anchor="start" style="fill:var(--muted)">quicksort</text>
+<rect x="250" y="156" width="250" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="512" y="179" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">15,520 kB in memory</text>
+<text x="360" y="226" font-size="13" text-anchor="middle" style="fill:var(--muted)">Bars share one scale. The alert color marks a sort that spilled to disk.</text>
+<text x="360" y="244" font-size="13" text-anchor="middle" style="fill:var(--muted)">One run, PostgreSQL 16.2.</text>
+</svg>

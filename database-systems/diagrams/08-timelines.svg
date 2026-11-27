@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Timelines: each recovery from the archive starts a new branch of history</title>
+<desc id="d">Four horizontal lines, one per timeline. Timeline 1 is the primary's own history. Timeline 2 branched from timeline 1 at log position 0/A000000: no recovery target specified. Timeline 3 branched from timeline 2 at log position 0/902A748: at restore point "before_cleanup". Timeline 4 branched from timeline 3 at log position 0/8000090: at restore point "end_of_load".</desc>
+<defs></defs>
+<text x="20" y="65" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeline 1</text>
+<line x1="120" y1="60" x2="690" y2="60" style="stroke:var(--c3);stroke-width:4"/>
+<text x="20" y="145" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeline 2</text>
+<line x1="120" y1="140" x2="547.5" y2="140" style="stroke:var(--border);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="547.5" y1="140" x2="690" y2="140" style="stroke:var(--c3);stroke-width:4"/>
+<line x1="547.5" y1="60" x2="547.5" y2="140" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4"/>
+<circle cx="547.5" cy="140" r="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="440" y="128" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">from 1 at 0/A000000</text>
+<text x="440" y="162" font-size="13" text-anchor="start" style="fill:var(--muted)">no recovery target specified</text>
+<text x="20" y="225" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeline 3</text>
+<line x1="120" y1="220" x2="406.477" y2="220" style="stroke:var(--border);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="406.477" y1="220" x2="690" y2="220" style="stroke:var(--c3);stroke-width:4"/>
+<line x1="406.477" y1="140" x2="406.477" y2="220" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4"/>
+<circle cx="406.477" cy="220" r="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="418.477" y="208" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">from 2 at 0/902A748</text>
+<text x="418.477" y="242" font-size="13" text-anchor="start" style="fill:var(--muted)">restore point "before_cleanup"</text>
+<text x="20" y="305" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timeline 4</text>
+<line x1="120" y1="300" x2="262.501" y2="300" style="stroke:var(--border);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="262.501" y1="300" x2="690" y2="300" style="stroke:var(--c3);stroke-width:4"/>
+<line x1="262.501" y1="220" x2="262.501" y2="300" style="stroke:var(--muted);stroke-width:2" stroke-dasharray="6 4"/>
+<circle cx="262.501" cy="300" r="6" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="1.0"/>
+<text x="274.501" y="288" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">from 3 at 0/8000090</text>
+<text x="274.501" y="322" font-size="13" text-anchor="start" style="fill:var(--muted)">restore point "end_of_load"</text>
+<text x="360" y="356" font-size="13" text-anchor="middle" style="fill:var(--muted)">Position along the log, left to right. Each branch has its own history file in the archive.</text>
+</svg>

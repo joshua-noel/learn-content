@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" font-family="sans-serif">
+<title>Final loss against LoRA rank for a rank-2 target</title>
+<desc>Bars show the final loss of a small LoRA fit to a target whose true update has rank 2. With no update the loss is 2.23. Rank 1 reaches 0.743, close to the best possible 0.734 for a rank-1 update. Ranks 2, 4, 8 and 64 all reach essentially zero.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="40" y1="230" x2="700" y2="230" stroke="var(--fg)" stroke-width="1.5"/>
+<rect x="60" y="53.0942" width="80" height="176.906" rx="3" fill="var(--c3)" fill-opacity="0.5" stroke="var(--c3)" stroke-width="2"/>
+<text x="100" y="45.0942" font-size="14" text-anchor="middle" fill="currentColor">2.235</text>
+<text x="100" y="254" font-size="15" text-anchor="middle" fill="currentColor">none</text>
+<text x="100" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">no training</text>
+<rect x="158" y="171.148" width="80" height="58.8525" rx="3" fill="var(--c3)" fill-opacity="0.5" stroke="var(--c3)" stroke-width="2"/>
+<text x="198" y="163.148" font-size="14" text-anchor="middle" fill="currentColor">0.743</text>
+<text x="198" y="254" font-size="15" text-anchor="middle" fill="currentColor">r = 1</text>
+<text x="198" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">128 params</text>
+<text x="296" y="222" font-size="14" text-anchor="middle" fill="currentColor">≈ 0</text>
+<text x="296" y="254" font-size="15" text-anchor="middle" fill="currentColor">r = 2</text>
+<text x="296" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">256 params</text>
+<text x="394" y="222" font-size="14" text-anchor="middle" fill="currentColor">≈ 0</text>
+<text x="394" y="254" font-size="15" text-anchor="middle" fill="currentColor">r = 4</text>
+<text x="394" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">512 params</text>
+<text x="492" y="222" font-size="14" text-anchor="middle" fill="currentColor">≈ 0</text>
+<text x="492" y="254" font-size="15" text-anchor="middle" fill="currentColor">r = 8</text>
+<text x="492" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">1,024 params</text>
+<text x="590" y="222" font-size="14" text-anchor="middle" fill="currentColor">≈ 0</text>
+<text x="590" y="254" font-size="15" text-anchor="middle" fill="currentColor">r = 64</text>
+<text x="590" y="274" font-size="13" text-anchor="middle" fill="var(--muted)">8,192 params</text>
+<line x1="40" y1="171.915" x2="700" y2="171.915" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="165.915" font-size="14" text-anchor="end" fill="currentColor">best rank-1: 0.734</text>
+<text x="360" y="26" font-size="14" text-anchor="middle" fill="var(--muted)">loss (mean squared error); full matrix has 4,096 weights</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t d">
+<title id="t">Fan-out turns a rare slow call into a common slow page</title>
+<desc id="d">A bar chart of the chance that at least one call is slow when each call is slow 1 percent of the time: 1 call 1.0 percent, 5 calls 4.9 percent, 20 calls 18.2 percent, 100 calls 63.4 percent.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<text x="20" y="30" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Chance a page is slow (each call slow 1% of the time)</text>
+<rect x="90" y="267.14285714285717" width="90" height="2.857142857142857" rx="6" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="135" y="259.14285714285717" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">1.0%</text>
+<text x="135" y="292" font-size="15" text-anchor="middle" style="fill:currentColor">1 call</text>
+<rect x="240" y="256.0" width="90" height="14.000000000000002" rx="6" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="285" y="248.0" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">4.9%</text>
+<text x="285" y="292" font-size="15" text-anchor="middle" style="fill:currentColor">5 calls</text>
+<rect x="390" y="218.0" width="90" height="52.0" rx="6" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="435" y="210.0" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">18.2%</text>
+<text x="435" y="292" font-size="15" text-anchor="middle" style="fill:currentColor">20 calls</text>
+<rect x="540" y="88.85714285714286" width="90" height="181.14285714285714" rx="6" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="585" y="80.85714285714286" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">63.4%</text>
+<text x="585" y="292" font-size="15" text-anchor="middle" style="fill:currentColor">100 calls</text>
+<line x1="60" y1="270" x2="680" y2="270" style="stroke:var(--fg);stroke-width:1.5"/>
+<text x="690" y="60" font-size="15" text-anchor="end" style="fill:var(--muted)">P = 1 - 0.99^n</text>
+</svg>

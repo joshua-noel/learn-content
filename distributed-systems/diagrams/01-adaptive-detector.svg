@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" role="img" aria-labelledby="t d">
+<title id="t">A detector that adapts to the network keeps its false alarms steady; a fixed timeout does not</title>
+<desc id="d">Six failure detectors compared on two simulated networks, a LAN and a slower WAN with a wide delay tail. Left: false alarms per healthy hour, for the LAN and for the WAN. Right: the mean time to notice a real crash. A fixed 0.3 second timeout gives 9 false alarms on the LAN and 175 on the WAN. A phi accrual detector with threshold 8 gives 6 on the WAN but 170 on the LAN. Adding a one second margin gives about 2 on both, with notice times of about 1.4 seconds. These are results of my seeded simulation.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">False alarms per healthy hour</text>
+<text x="480" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Seconds to notice a crash</text>
+<text x="20" y="48" font-size="13" text-anchor="start" style="fill:var(--muted)">Top bar of each pair: LAN. Bottom bar: WAN.</text>
+<text x="20" y="88" font-size="13" text-anchor="start" style="fill:var(--fg)">fixed 0.3 s</text>
+<rect x="280" y="68" width="4.5" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="290.5" y="81" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">9</text>
+<rect x="480" y="68" width="12" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="498" y="81" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.25</text>
+<rect x="280" y="88" width="87.5" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="373.5" y="101" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">175</text>
+<rect x="480" y="88" width="11.04" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="497.04" y="101" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.23</text>
+<text x="20" y="144" font-size="13" text-anchor="start" style="fill:var(--fg)">fixed 1 s</text>
+<rect x="280" y="124" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="137" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3.4</text>
+<rect x="480" y="124" width="45.6" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="531.6" y="137" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.95</text>
+<rect x="280" y="144" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="157" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3.2</text>
+<rect x="480" y="144" width="44.64" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="530.64" y="157" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.93</text>
+<text x="20" y="200" font-size="13" text-anchor="start" style="fill:var(--fg)">phi 3</text>
+<rect x="280" y="180" width="95.2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="381.2" y="193" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">190.4</text>
+<rect x="480" y="180" width="4.8" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="490.8" y="193" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.10</text>
+<rect x="280" y="200" width="96.3" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="382.3" y="213" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">192.6</text>
+<rect x="480" y="200" width="11.04" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="497.04" y="213" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.23</text>
+<text x="20" y="256" font-size="13" text-anchor="start" style="fill:var(--fg)">phi 8</text>
+<rect x="280" y="236" width="85.1" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="371.1" y="249" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">170.2</text>
+<rect x="480" y="236" width="6.72" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="492.72" y="249" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.14</text>
+<rect x="280" y="256" width="3.2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="289.2" y="269" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">6.4</text>
+<rect x="480" y="256" width="19.2" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="505.2" y="269" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.40</text>
+<text x="20" y="312" font-size="13" text-anchor="start" style="fill:var(--fg)">phi 8, 1 s pause, std &gt;= 50 ms</text>
+<rect x="280" y="292" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="305" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2.2</text>
+<rect x="480" y="292" width="64.32" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="550.32" y="305" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1.34</text>
+<rect x="280" y="312" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="325" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1.4</text>
+<rect x="480" y="312" width="67.2" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="553.2" y="325" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">1.40</text>
+<text x="20" y="368" font-size="13" text-anchor="start" style="fill:var(--fg)">timeout doubles after each mistake</text>
+<rect x="280" y="348" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="361" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">4</text>
+<rect x="480" y="348" width="112.8" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="598.8" y="361" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2.35</text>
+<rect x="280" y="368" width="2" height="15" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="288" y="381" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">4</text>
+<rect x="480" y="368" width="111.84" height="15" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="597.84" y="381" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2.33</text>
+<text x="20" y="438" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: a heartbeat every 100 ms, 12 freezes an hour, 0.5% loss.</text>
+<text x="20" y="456" font-size="13" text-anchor="start" style="fill:var(--muted)">Mean of 5 seeds; notice time from 300 random crashes.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="system-ui, sans-serif">
+  <title>Goodput per GPU for replicas of 4 and of 8 GPUs</title>
+  <desc>Four groups of two bars, requests per second per GPU. One replica alone with a one-second first-token objective: 0.81 for 4 GPUs and 1.03 for 8. With a five-second objective: 1.44 and 1.34. Sixteen GPUs behind a least-loaded router, one second: 1.41 for four replicas of 4 and 1.22 for two of 8. Five seconds: 1.56 and 1.41. A router pools the queues, so the narrow replicas win in the fleet.</desc>
+  <text x="14.0" y="26.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Requests per second per GPU within both objectives</text>
+  <rect x="400.0" y="12.0" width="16.0" height="16.0" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="422.0" y="26.0" text-anchor="start" font-size="13" fill="currentColor">replicas of 4 GPUs</text>
+  <rect x="560.0" y="12.0" width="16.0" height="16.0" rx="2" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="582.0" y="26.0" text-anchor="start" font-size="13" fill="currentColor">of 8 GPUs</text>
+  <line x1="40.0" y1="285.0" x2="700.0" y2="285.0" stroke="var(--muted)" stroke-width="1.5"/>
+  <rect x="62.0" y="179.4" width="52.0" height="105.6" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="126.0" y="150.9" width="52.0" height="134.1" rx="2" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="88.0" y="171.4" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">0.81</text>
+  <text x="152.0" y="142.9" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.03</text>
+  <text x="120.0" y="307.0" text-anchor="middle" font-size="13" fill="currentColor">one replica</text>
+  <text x="120.0" y="325.0" text-anchor="middle" font-size="13" fill="var(--muted)">first token 1 s</text>
+  <rect x="227.0" y="98.1" width="52.0" height="186.9" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="291.0" y="110.3" width="52.0" height="174.7" rx="2" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="253.0" y="90.1" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.44</text>
+  <text x="317.0" y="102.3" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.34</text>
+  <text x="285.0" y="307.0" text-anchor="middle" font-size="13" fill="currentColor">one replica</text>
+  <text x="285.0" y="325.0" text-anchor="middle" font-size="13" fill="var(--muted)">first token 5 s</text>
+  <rect x="392.0" y="102.2" width="52.0" height="182.8" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="456.0" y="126.6" width="52.0" height="158.4" rx="2" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="418.0" y="94.2" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.41</text>
+  <text x="482.0" y="118.6" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.22</text>
+  <text x="450.0" y="307.0" text-anchor="middle" font-size="13" fill="currentColor">16-GPU fleet</text>
+  <text x="450.0" y="325.0" text-anchor="middle" font-size="13" fill="var(--muted)">first token 1 s</text>
+  <rect x="557.0" y="81.9" width="52.0" height="203.1" rx="2" fill="var(--c4)" stroke="var(--c4)" stroke-width="2"/>
+  <rect x="621.0" y="102.2" width="52.0" height="182.8" rx="2" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="583.0" y="73.9" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.56</text>
+  <text x="647.0" y="94.2" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">1.41</text>
+  <text x="615.0" y="307.0" text-anchor="middle" font-size="13" fill="currentColor">16-GPU fleet</text>
+  <text x="615.0" y="325.0" text-anchor="middle" font-size="13" fill="var(--muted)">first token 5 s</text>
+</svg>

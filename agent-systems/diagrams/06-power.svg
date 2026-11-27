@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Tasks needed to detect a 5-point gain, by trials per task</title>
+  <desc>With assumed inputs, detecting a 5 point gain with 80 percent power needs about 699 tasks at one trial per task, 196 at five, 133 at ten, and never fewer than about 71, however many trials are run. The curve flattens at a floor set by how much the two versions differ from task to task.</desc>
+  <line x1="120.0" y1="250.0" x2="690.0" y2="250.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="112.0" y="255.0" text-anchor="end" font-size="13" fill="currentColor">0</text>
+  <line x1="120.0" y1="197.5" x2="690.0" y2="197.5" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="112.0" y="202.5" text-anchor="end" font-size="13" fill="currentColor">200</text>
+  <line x1="120.0" y1="145.0" x2="690.0" y2="145.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="112.0" y="150.0" text-anchor="end" font-size="13" fill="currentColor">400</text>
+  <line x1="120.0" y1="92.5" x2="690.0" y2="92.5" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="112.0" y="97.5" text-anchor="end" font-size="13" fill="currentColor">600</text>
+  <line x1="120.0" y1="40.0" x2="690.0" y2="40.0" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="112.0" y="45.0" text-anchor="end" font-size="13" fill="currentColor">800</text>
+  <text x="120.0" y="274.0" text-anchor="middle" font-size="13" fill="currentColor">1</text>
+  <text x="405.0" y="274.0" text-anchor="middle" font-size="13" fill="currentColor">10</text>
+  <text x="690.0" y="274.0" text-anchor="middle" font-size="13" fill="currentColor">100</text>
+  <text x="405.0" y="304.0" text-anchor="middle" font-size="14" fill="currentColor">trials per task (log scale)</text>
+  <text x="14.0" y="24.0" text-anchor="start" font-size="14" fill="currentColor">tasks needed</text>
+  <line x1="120.0" y1="231.5" x2="690.0" y2="231.5" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="132.0" y="223.5" text-anchor="start" font-size="13" fill="currentColor">floor ≈ 71 tasks</text>
+  <polyline points="120.0,66.6 205.8,149.0 256.0,176.5 319.2,198.5 405.0,215.0 490.8,223.2 604.2,228.2 690.0,229.8" fill="none" stroke="var(--c3)" stroke-width="3"/>
+  <circle cx="120.0" cy="66.6" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="205.8" cy="149.0" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="256.0" cy="176.5" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="319.2" cy="198.5" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="405.0" cy="215.0" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="490.8" cy="223.2" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="604.2" cy="228.2" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="229.8" r="5" fill="var(--c3)" stroke="none" stroke-width="1.5"/>
+  <text x="132.0" y="70.6" text-anchor="start" font-size="13" fill="currentColor">699</text>
+  <text x="331.2" y="190.5" text-anchor="start" font-size="13" fill="currentColor">196</text>
+  <text x="417.0" y="207.0" text-anchor="start" font-size="13" fill="currentColor">133</text>
+  <text x="132.0" y="24.0" text-anchor="start" font-size="13" fill="var(--muted)">assumed: task-level spread 0.15, within-task variance 0.10 (mine)</text>
+</svg>

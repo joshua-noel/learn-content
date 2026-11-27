@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img">
+<title>Block tables and copy-on-write</title>
+<desc>Two samples, A1 and A2, share one 7-token prompt stored in physical blocks 0 and 1 with a reference count of 2 each. When A1 writes its next token, physical block 1 is still shared, so a copy is made as block 2 and block 1's count drops to 1. A1 now points to blocks 0 and 2. A2 points to blocks 0 and 1 and writes in place.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="120" y="24" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">A1 block table</text>
+<text x="120" y="168" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">A2 block table</text>
+<rect x="30" y="36" width="180" height="34" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="120.0" y="57.55" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">logical 0  -&gt;  phys 0</text>
+<rect x="30" y="76" width="180" height="34" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="120.0" y="97.55" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">logical 1  -&gt;  phys 2</text>
+<rect x="30" y="180" width="180" height="34" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="120.0" y="201.55" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">logical 0  -&gt;  phys 0</text>
+<rect x="30" y="220" width="180" height="34" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="120.0" y="241.55" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">logical 1  -&gt;  phys 1</text>
+<text x="540" y="24" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Physical blocks (4 slots each)</text>
+<rect x="380" y="40" width="150" height="40" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<rect x="386" y="46" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="421" y="46" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="456" y="46" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="491" y="46" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="455" y="98" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">phys 0, refs = 2 </text>
+<rect x="370" y="130" width="150" height="40" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<rect x="376" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="411" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="446" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="481" y="136" width="31" height="28" rx="3" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<text x="445" y="188" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">phys 1, refs = 1 (A2 only)</text>
+<rect x="550" y="130" width="150" height="40" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;"/>
+<rect x="556" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="591" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="626" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<rect x="661" y="136" width="31" height="28" rx="3" style="fill:var(--c3);fill-opacity:0.6;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="625" y="188" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">phys 2, refs = 1 (A1 only)</text>
+<path d="M210 53 L380 58" style="fill:none;stroke:var(--muted);stroke-width:1.5;" marker-end="url(#ah)"/>
+<path d="M210 93 L550 142" style="fill:none;stroke:var(--muted);stroke-width:1.5;" marker-end="url(#ah)"/>
+<path d="M210 197 L270 197 L270 80 L380 62" style="fill:none;stroke:var(--muted);stroke-width:1.5;" marker-end="url(#ah)"/>
+<path d="M210 237 L260 237 L260 160 L370 152" style="fill:none;stroke:var(--muted);stroke-width:1.5;" marker-end="url(#ah)"/>
+<text x="560" y="215" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">A1 wrote: block 1 was shared,</text>
+<text x="560" y="233" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">so it was copied to block 2</text>
+<text x="560" y="251" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">and refs on block 1 fell 2 to 1.</text>
+<text x="360" y="312" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Block 0 is still shared by both samples. Only the block being written is ever copied.</text>
+</svg>

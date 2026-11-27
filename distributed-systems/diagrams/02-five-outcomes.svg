@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">One attempt has five outcomes, and the client sees silence in four of them</title>
+<desc id="d">Horizontal bars for the five outcomes of one call attempt under my assumptions of 5 percent request loss, 5 percent reply loss and a 1 percent server crash. The reply arrives in 89 percent. In the other 10.65 percent the client sees only silence: the request was lost, or the server crashed before doing the work, or the server crashed after doing the work, or the reply was lost. In about half of the silent cases the work was done.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">What can happen to one attempt</text>
+<text x="20" y="44" font-size="13" text-anchor="start" style="fill:var(--muted)">My assumptions: 5% request loss, 5% reply loss, 1% server crash.</text>
+<text x="20" y="80" font-size="14" text-anchor="start" style="fill:var(--fg)">Reply arrives</text>
+<rect x="290" y="62" width="178.695" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="476.695" y="81" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">89.35%  the call worked</text>
+<text x="20" y="122" font-size="14" text-anchor="start" style="fill:var(--fg)">Request lost</text>
+<rect x="290" y="104" width="10" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="308" y="123" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">5.00%  work not done</text>
+<text x="20" y="164" font-size="14" text-anchor="start" style="fill:var(--fg)">Server crashes before the effect</text>
+<rect x="290" y="146" width="2" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="300" y="165" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.48%  work not done</text>
+<text x="20" y="206" font-size="14" text-anchor="start" style="fill:var(--fg)">Server crashes after the effect</text>
+<rect x="290" y="188" width="2" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="300" y="207" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.48%  work DONE</text>
+<text x="20" y="248" font-size="14" text-anchor="start" style="fill:var(--fg)">Reply lost</text>
+<rect x="290" y="230" width="9.405" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="307.405" y="249" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">4.70%  work DONE</text>
+<rect x="20" y="284" width="680" height="56" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="360" y="308.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Silent for the client: 10.65%. In 48.6% of those cases the work was done.</text>
+<text x="360" y="326.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">So a timeout cannot mean "it did not happen".</text>
+</svg>

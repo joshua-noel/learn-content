@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" font-family="system-ui, sans-serif">
+  <title>A package's path to production: where it can be changed, and the control for each stage</title>
+  <desc>A table of seven stages. The author or maintainer can publish a backdoor, as in the xz case; the control is a small surface and review. The release tarball can differ from the repository; the control is to rebuild and compare. The build pipeline can run a moved action tag, as in tj-actions; the control is pinning to a commit and a minimal token. The index can answer for the wrong name; the control is index order and exact names. A mirror can serve other bytes; the control is a hash pin. The installer runs the impostor's code on import; the control is the same hash pin and a hash-checked install. In production you may not know what is inside; the control is an SBOM and triage with reasons.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Stage</text>
+  <text x="212" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">What can go wrong</text>
+  <text x="472" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Control</text>
+  <rect x="12" y="34" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="102" y="60.9" text-anchor="middle" font-size="14" fill="currentColor">Author</text>
+  <rect x="212" y="34" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="52.1" text-anchor="middle" font-size="13" fill="currentColor">a trusted maintainer</text>
+  <text x="332" y="69" text-anchor="middle" font-size="13" fill="currentColor">publishes a backdoor (xz)</text>
+  <rect x="472" y="34" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="52.1" text-anchor="middle" font-size="13" fill="currentColor">small surface, review,</text>
+  <text x="590" y="69" text-anchor="middle" font-size="13" fill="currentColor">fast response</text>
+  <rect x="12" y="86" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="102" y="112.9" text-anchor="middle" font-size="14" fill="currentColor">Release</text>
+  <rect x="212" y="86" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="104.1" text-anchor="middle" font-size="13" fill="currentColor">the tarball differs from</text>
+  <text x="332" y="121" text-anchor="middle" font-size="13" fill="currentColor">the repository (xz)</text>
+  <rect x="472" y="86" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="104.1" text-anchor="middle" font-size="13" fill="currentColor">rebuild from source</text>
+  <text x="590" y="121" text-anchor="middle" font-size="13" fill="currentColor">and compare</text>
+  <rect x="12" y="138" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="102" y="164.9" text-anchor="middle" font-size="14" fill="currentColor">Build pipeline</text>
+  <rect x="212" y="138" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="156.1" text-anchor="middle" font-size="13" fill="currentColor">an action tag is moved</text>
+  <text x="332" y="173" text-anchor="middle" font-size="13" fill="currentColor">(tj-actions)</text>
+  <rect x="472" y="138" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="156.1" text-anchor="middle" font-size="13" fill="currentColor">lock or pin actions,</text>
+  <text x="590" y="173" text-anchor="middle" font-size="13" fill="currentColor">minimal token</text>
+  <rect x="12" y="190" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="102" y="216.9" text-anchor="middle" font-size="14" fill="currentColor">Index</text>
+  <rect x="212" y="190" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="208.1" text-anchor="middle" font-size="13" fill="currentColor">a higher version of</text>
+  <text x="332" y="225" text-anchor="middle" font-size="13" fill="currentColor">our name appears</text>
+  <rect x="472" y="190" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="208.1" text-anchor="middle" font-size="13" fill="currentColor">index order,</text>
+  <text x="590" y="225" text-anchor="middle" font-size="13" fill="currentColor">exact names</text>
+  <rect x="12" y="242" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="102" y="268.9" text-anchor="middle" font-size="14" fill="currentColor">Mirror</text>
+  <rect x="212" y="242" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="260.1" text-anchor="middle" font-size="13" fill="currentColor">other bytes under</text>
+  <text x="332" y="277" text-anchor="middle" font-size="13" fill="currentColor">the same version</text>
+  <rect x="472" y="242" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="260.1" text-anchor="middle" font-size="13" fill="currentColor">hash pin, hash-checked</text>
+  <text x="590" y="277" text-anchor="middle" font-size="13" fill="currentColor">install</text>
+  <rect x="12" y="294" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="102" y="320.9" text-anchor="middle" font-size="14" fill="currentColor">Install</text>
+  <rect x="212" y="294" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="312.1" text-anchor="middle" font-size="13" fill="currentColor">the impostor's code</text>
+  <text x="332" y="329" text-anchor="middle" font-size="13" fill="currentColor">runs on import</text>
+  <rect x="472" y="294" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="312.1" text-anchor="middle" font-size="13" fill="currentColor">lockfile</text>
+  <text x="590" y="329" text-anchor="middle" font-size="13" fill="currentColor">with hashes</text>
+  <rect x="12" y="346" width="180" height="44" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="102" y="372.9" text-anchor="middle" font-size="14" fill="currentColor">Production</text>
+  <rect x="212" y="346" width="240" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="332" y="364.1" text-anchor="middle" font-size="13" fill="currentColor">nobody knows what</text>
+  <text x="332" y="381" text-anchor="middle" font-size="13" fill="currentColor">is inside</text>
+  <rect x="472" y="346" width="236" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="590" y="364.1" text-anchor="middle" font-size="13" fill="currentColor">SBOM, triage</text>
+  <text x="590" y="381" text-anchor="middle" font-size="13" fill="currentColor">with reasons</text>
+</svg>

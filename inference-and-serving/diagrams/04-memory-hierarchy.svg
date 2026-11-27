@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img">
+<title>GPU memory levels: small and fast, large and slow</title>
+<desc>Three memory levels of an A100-class system from the FlashAttention paper. On-chip SRAM holds 192 KB per multiprocessor, about 20 MB in total, at roughly 19 TB/s. HBM holds 40 to 80 GB at 1.5 to 2.0 TB/s. Host DRAM holds over 1 TB at 12.8 GB/s. Bar length shows bandwidth on a logarithmic scale.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<text x="20" y="24" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">Level</text>
+<text x="300" y="24" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;font-weight:bold;">Bandwidth (bar length: log scale)</text>
+<text x="20" y="62" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">On-chip SRAM</text>
+<text x="20" y="84" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">192 KB per SM, about 20 MB total</text>
+<rect x="300" y="46" width="280.9842421221334" height="38" rx="3" style="fill:var(--accent);fill-opacity:0.5;stroke:var(--accent);stroke-width:1.5;"/>
+<text x="588.9842421221334" y="71" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">about 19 TB/s</text>
+<text x="20" y="134" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">HBM (GPU main memory)</text>
+<text x="20" y="156" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">40 to 80 GB</text>
+<rect x="300" y="118" width="203.9694959279552" height="38" rx="3" style="fill:var(--c4);fill-opacity:0.5;stroke:var(--c4);stroke-width:1.5;"/>
+<text x="511.9694959279552" y="143" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">1.5 to 2.0 TB/s</text>
+<text x="20" y="206" text-anchor="start" style="font-size:15px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Host DRAM</text>
+<text x="20" y="228" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">over 1 TB</text>
+<rect x="300" y="190" width="45.151510563559434" height="38" rx="3" style="fill:var(--muted);fill-opacity:0.5;stroke:var(--muted);stroke-width:1.5;"/>
+<text x="353.15151056355944" y="215" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">12.8 GB/s</text>
+<text x="360" y="262" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">Moving data costs more than computing on it. Keep it in the small, fast level.</text>
+</svg>

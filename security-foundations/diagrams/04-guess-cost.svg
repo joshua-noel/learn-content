@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui, sans-serif">
+  <title>How many password guesses per second each hash allows, on one machine</title>
+  <desc>A bar chart on a logarithmic axis, measured by the author on one busy machine, six runs. SHA-256 allowed 0.61 million to 1.05 million guesses per second. Argon2id at the OWASP minimum allowed 19 to 23 per second. scrypt with N equal to 2 to the 17 allowed 1.2 to 1.8 per second. A fast hash is 26,722 to 773,484 times cheaper to guess against than a password hash.</desc>
+  <text x="12" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Guesses per second on one CPU (log scale, my machine, 6 runs)</text>
+  <text x="12" y="69" text-anchor="start" font-size="14" fill="currentColor">SHA-256</text>
+  <rect x="262" y="52" width="305.386" height="26" rx="3" fill="var(--c6)"/>
+  <text x="575.386" y="70" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">0.61 to 1.05M</text>
+  <text x="12" y="123" text-anchor="start" font-size="14" fill="currentColor">Argon2id, OWASP minimum</text>
+  <rect x="262" y="106" width="87.2897" height="26" rx="3" fill="var(--c6)"/>
+  <text x="357.29" y="124" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">19 to 23</text>
+  <text x="12" y="177" text-anchor="start" font-size="14" fill="currentColor">scrypt, N=2^17</text>
+  <rect x="262" y="160" width="32.7411" height="26" rx="3" fill="var(--c6)"/>
+  <text x="302.741" y="178" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">1.2 to 1.8</text>
+  <line x1="262" y1="216" x2="592" y2="216" stroke="var(--border)" stroke-width="2"/>
+  <line x1="285.571" y1="216" x2="285.571" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="285.571" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">1</text>
+  <line x1="332.714" y1="216" x2="332.714" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="332.714" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">10</text>
+  <line x1="379.857" y1="216" x2="379.857" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="379.857" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">100</text>
+  <line x1="427" y1="216" x2="427" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="427" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">1,000</text>
+  <line x1="474.143" y1="216" x2="474.143" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="474.143" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">10,000</text>
+  <line x1="521.286" y1="216" x2="521.286" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="521.286" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">100,000</text>
+  <line x1="568.429" y1="216" x2="568.429" y2="222" stroke="var(--border)" stroke-width="2"/>
+  <text x="568.429" y="240" text-anchor="middle" font-size="13" fill="var(--muted)">1M</text>
+  <text x="12" y="280" text-anchor="start" font-size="13" fill="var(--muted)">Bar ends at the median run. Each tick is 10 times more.</text>
+</svg>

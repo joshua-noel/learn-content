@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="system-ui, sans-serif">
+  <title>Parcel data-flow diagram with trust boundaries</title>
+  <desc>A file-sharing service drawn as a data-flow diagram. A visitor in the internet zone sends requests to the API and gets responses. Inside the Parcel zone the API reads and writes a database, a file store and a log store, and a thumbnailer reads and writes the file store. The API also sends notifications to an email provider in a third zone. Three flows cross a trust boundary. Seven flows carry bytes chosen by an attacker and are drawn in the hostile color; they include the API's answer to the visitor, which can echo a file name.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="6" y="40" width="134" height="330" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="18" y="60" text-anchor="start" font-size="13" fill="var(--muted)">Internet</text>
+  <rect x="166" y="12" width="402" height="392" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="178" y="32" text-anchor="start" font-size="13" fill="var(--muted)">Parcel (ours)</text>
+  <rect x="594" y="250" width="120" height="160" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="606" y="270" text-anchor="start" font-size="13" fill="var(--muted)">Third party</text>
+  <rect x="16" y="180" width="114" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="73" y="203.8" text-anchor="middle" font-size="14" fill="currentColor">Visitor</text>
+  <text x="73" y="222" text-anchor="middle" font-size="14" fill="currentColor">browser</text>
+  <rect x="182" y="180" width="92" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="228" y="212.9" text-anchor="middle" font-size="14" fill="currentColor">API</text>
+  <rect x="424" y="40" width="132" height="52" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="490" y="70.9" text-anchor="middle" font-size="14" fill="currentColor">Thumbnailer</text>
+  <rect x="424" y="116" width="132" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="490" y="137.8" text-anchor="middle" font-size="14" fill="currentColor">File store</text>
+  <text x="490" y="156" text-anchor="middle" font-size="14" fill="currentColor">uploads</text>
+  <rect x="424" y="206" width="132" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="490" y="227.8" text-anchor="middle" font-size="14" fill="currentColor">Database</text>
+  <text x="490" y="246" text-anchor="middle" font-size="14" fill="currentColor">users, shares</text>
+  <rect x="424" y="296" width="132" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="490" y="317.8" text-anchor="middle" font-size="14" fill="currentColor">Log store</text>
+  <text x="490" y="336" text-anchor="middle" font-size="14" fill="currentColor">events</text>
+  <rect x="604" y="296" width="100" height="56" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="654" y="319.8" text-anchor="middle" font-size="14" fill="currentColor">Email</text>
+  <text x="654" y="338" text-anchor="middle" font-size="14" fill="currentColor">provider</text>
+  <line x1="130" y1="196" x2="182" y2="196" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="182" y1="222" x2="130" y2="222" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="274" y1="192" x2="424" y2="222" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="424" y1="236" x2="274" y2="210" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="274" y1="184" x2="424" y2="148" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="472" y1="116" x2="472" y2="92" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <line x1="508" y1="92" x2="508" y2="116" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="274" y1="228" x2="424" y2="318" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <path d="M228,236 L228,384 L654,384 L654,352" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <text x="156" y="190" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">1</text>
+  <text x="156" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">2</text>
+  <text x="342" y="196" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">3</text>
+  <text x="372" y="248" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">4</text>
+  <text x="352" y="160" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">5</text>
+  <text x="460" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">6</text>
+  <text x="520" y="108" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">7</text>
+  <text x="392" y="282" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">8</text>
+  <text x="440" y="376" text-anchor="middle" font-size="13" font-weight="bold" fill="var(--fg)">9</text>
+  <line x1="20" y1="424" x2="60" y2="424" stroke="var(--c6)" stroke-width="2"/>
+  <text x="68" y="428" text-anchor="start" font-size="13" fill="currentColor">carries attacker-chosen bytes</text>
+  <line x1="300" y1="424" x2="340" y2="424" stroke="var(--muted)" stroke-width="2"/>
+  <text x="348" y="428" text-anchor="start" font-size="13" fill="currentColor">other data</text>
+  <text x="440" y="428" text-anchor="start" font-size="13" fill="var(--muted)">dashed outline: trust boundary</text>
+</svg>

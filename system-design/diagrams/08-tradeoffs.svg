@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Three designs for the ticket sale compared</title>
+<desc id="d">A table of three designs. A direct: 1400 rejected holds, 9.3 percent, 4 second maximum wait, 11520 server hours. B waiting room: 0 rejected, 7.5 second longest wait, 3.75 second median wait, 5760 server hours. C partitioned: 0 rejected if no section exceeds 80 percent of demand, no wait, 18000 server hours.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<rect x="200" y="20" width="160" height="44" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="280.0" y="47.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">A  Direct</text>
+<rect x="370" y="20" width="165" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="452.5" y="47.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">B  Waiting room</text>
+<rect x="545" y="20" width="160" height="44" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.25"/>
+<text x="625.0" y="47.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">C  Partitioned</text>
+<text x="20" y="108" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Rejected holds</text>
+<rect x="200" y="76" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="280.0" y="104" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">1,400 (9.3%)</text>
+<rect x="370" y="76" width="165" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="452.5" y="104" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">0</text>
+<rect x="545" y="76" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="625.0" y="104" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">0 (750 if 85% hot)</text>
+<text x="20" y="166" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Buyer wait</text>
+<rect x="200" y="134" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="280.0" y="162" font-size="14" text-anchor="middle" style="fill:currentColor">up to 4 s</text>
+<rect x="370" y="134" width="165" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="452.5" y="162" font-size="14" text-anchor="middle" style="fill:currentColor">up to 7.5 s</text>
+<rect x="545" y="134" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="625.0" y="162" font-size="14" text-anchor="middle" style="fill:currentColor">none</text>
+<text x="20" y="224" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Median wait</text>
+<rect x="200" y="192" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="280.0" y="220" font-size="14" text-anchor="middle" style="fill:currentColor">3.4 s in queue</text>
+<rect x="370" y="192" width="165" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="452.5" y="220" font-size="14" text-anchor="middle" style="fill:currentColor">3.75 s</text>
+<rect x="545" y="192" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="625.0" y="220" font-size="14" text-anchor="middle" style="fill:currentColor">none</text>
+<text x="20" y="282" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Server-hours / month</text>
+<rect x="200" y="250" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="280.0" y="278" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">11,520</text>
+<rect x="370" y="250" width="165" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="452.5" y="278" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">5,760</text>
+<rect x="545" y="250" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="625.0" y="278" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">18,000</text>
+<text x="20" y="340" font-size="14" text-anchor="start" font-weight="bold" style="fill:currentColor">Breaks when</text>
+<rect x="200" y="308" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="280.0" y="336" font-size="14" text-anchor="middle" style="fill:currentColor">demand &gt; 400/s</text>
+<rect x="370" y="308" width="165" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="452.5" y="329" font-size="14" text-anchor="middle" style="fill:currentColor">buyers give up</text>
+<text x="452.5" y="347" font-size="14" text-anchor="middle" style="fill:currentColor">waiting</text>
+<rect x="545" y="308" width="160" height="50" rx="6" style="fill:var(--surface);stroke:var(--border);stroke-width:1.5" fill-opacity="1"/>
+<text x="625.0" y="336" font-size="14" text-anchor="middle" style="fill:currentColor">one section &gt; 80%</text>
+<text x="360" y="385" font-size="13" text-anchor="middle" style="fill:var(--muted)">Model results for 15,000 buyers in 30 seconds, one primary doing 400 holds per second.</text>
+</svg>

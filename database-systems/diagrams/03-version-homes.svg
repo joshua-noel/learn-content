@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Where old row versions live in three systems</title>
+<desc id="d">PostgreSQL keeps old and new versions side by side in the table and removes dead ones with vacuum. MySQL InnoDB updates the row in place and keeps earlier versions in an undo log that purge cleans. SQLite in write-ahead-log mode appends changes to a log, and a reader sees the database file plus the log up to the point where it started.</desc>
+<defs></defs>
+<text x="125" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">PostgreSQL 16</text>
+<rect x="20" y="52" width="210" height="96" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="87" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">table page</text>
+<text x="125" y="105" font-size="13" text-anchor="middle" style="fill:var(--muted)">old version (xmax set)</text>
+<text x="125" y="123" font-size="13" text-anchor="middle" style="fill:var(--muted)">new version</text>
+<rect x="20" y="170" width="210" height="96" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="205" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">cleanup</text>
+<text x="125" y="223" font-size="13" text-anchor="middle" style="fill:var(--muted)">VACUUM removes dead</text>
+<text x="125" y="241" font-size="13" text-anchor="middle" style="fill:var(--muted)">versions, frees space</text>
+<text x="360" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">MySQL 8.4 InnoDB</text>
+<rect x="255" y="52" width="210" height="96" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="87" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">clustered index row</text>
+<text x="360" y="105" font-size="13" text-anchor="middle" style="fill:var(--muted)">newest version,</text>
+<text x="360" y="123" font-size="13" text-anchor="middle" style="fill:var(--muted)">updated in place</text>
+<rect x="255" y="170" width="210" height="96" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="196" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">undo log</text>
+<text x="360" y="214" font-size="13" text-anchor="middle" style="fill:var(--muted)">earlier versions,</text>
+<text x="360" y="232" font-size="13" text-anchor="middle" style="fill:var(--muted)">rebuilt on demand</text>
+<text x="360" y="250" font-size="13" text-anchor="middle" style="fill:var(--muted)">purge discards them</text>
+<text x="595" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">SQLite, WAL mode</text>
+<rect x="490" y="52" width="210" height="96" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="595" y="96" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">database file</text>
+<text x="595" y="114" font-size="13" text-anchor="middle" style="fill:var(--muted)">last checkpointed pages</text>
+<rect x="490" y="170" width="210" height="96" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="595" y="196" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">write-ahead log</text>
+<text x="595" y="214" font-size="13" text-anchor="middle" style="fill:var(--muted)">newer pages, appended;</text>
+<text x="595" y="232" font-size="13" text-anchor="middle" style="fill:var(--muted)">reader sees it up to</text>
+<text x="595" y="250" font-size="13" text-anchor="middle" style="fill:var(--muted)">its start point</text>
+<text x="360" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">Same goal in all three: a reader works from a fixed view while writers continue.</text>
+<text x="360" y="360" font-size="13" text-anchor="middle" style="fill:var(--muted)">Sources: PostgreSQL 16, MySQL 8.4 and SQLite manuals; only PostgreSQL was run here.</text>
+</svg>

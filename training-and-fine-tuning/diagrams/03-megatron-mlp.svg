@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" font-family="sans-serif">
+<title>One Transformer MLP split over two GPUs, Megatron style</title>
+<desc>The input X goes to both GPUs. On each GPU the first matrix holds half of the columns of A, so GeLU can be applied locally. The second matrix holds the matching half of the rows of B. The two partial outputs are summed with one all-reduce.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="128" width="70" height="50" rx="6" fill="var(--c1)" fill-opacity="0.18" stroke="var(--c1)" stroke-width="2"/>
+<text x="45" y="149" font-size="15" text-anchor="middle" fill="currentColor">X</text>
+<text x="45" y="168" font-size="13" text-anchor="middle" fill="var(--muted)">input</text>
+<rect x="112" y="30" width="420" height="110" rx="10" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="2"/>
+<text x="122" y="52" font-size="14" text-anchor="start" fill="var(--muted)">GPU 1</text>
+<rect x="132" y="64" width="110" height="56" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="187" y="88" font-size="15" text-anchor="middle" fill="currentColor">X · A1</text>
+<text x="187" y="107" font-size="13" text-anchor="middle" fill="var(--muted)">column slice</text>
+<rect x="262" y="64" width="100" height="56" rx="6" fill="var(--c1)" fill-opacity="0.18" stroke="var(--c1)" stroke-width="2"/>
+<text x="312" y="88" font-size="15" text-anchor="middle" fill="currentColor">GeLU</text>
+<text x="312" y="107" font-size="13" text-anchor="middle" fill="var(--muted)">local</text>
+<rect x="382" y="64" width="130" height="56" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="447" y="88" font-size="15" text-anchor="middle" fill="currentColor">· B1</text>
+<text x="447" y="107" font-size="13" text-anchor="middle" fill="var(--muted)">row slice</text>
+<line x1="242" y1="92" x2="262" y2="92" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="362" y1="92" x2="382" y2="92" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="80" y1="153" x2="132" y2="92" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="112" y="170" width="420" height="110" rx="10" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="2"/>
+<text x="122" y="192" font-size="14" text-anchor="start" fill="var(--muted)">GPU 2</text>
+<rect x="132" y="204" width="110" height="56" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="187" y="228" font-size="15" text-anchor="middle" fill="currentColor">X · A2</text>
+<text x="187" y="247" font-size="13" text-anchor="middle" fill="var(--muted)">column slice</text>
+<rect x="262" y="204" width="100" height="56" rx="6" fill="var(--c1)" fill-opacity="0.18" stroke="var(--c1)" stroke-width="2"/>
+<text x="312" y="228" font-size="15" text-anchor="middle" fill="currentColor">GeLU</text>
+<text x="312" y="247" font-size="13" text-anchor="middle" fill="var(--muted)">local</text>
+<rect x="382" y="204" width="130" height="56" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="447" y="228" font-size="15" text-anchor="middle" fill="currentColor">· B2</text>
+<text x="447" y="247" font-size="13" text-anchor="middle" fill="var(--muted)">row slice</text>
+<line x1="242" y1="232" x2="262" y2="232" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="362" y1="232" x2="382" y2="232" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="80" y1="153" x2="132" y2="232" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="580" y="128" width="120" height="50" rx="6" fill="var(--c6)" fill-opacity="0.18" stroke="var(--c6)" stroke-width="2"/>
+<text x="640" y="149" font-size="15" text-anchor="middle" fill="currentColor">all-reduce</text>
+<text x="640" y="168" font-size="13" text-anchor="middle" fill="var(--muted)">sum Z1 + Z2</text>
+<line x1="512" y1="92" x2="600" y2="128" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="512" y1="232" x2="600" y2="178" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<text x="360" y="312" font-size="15" text-anchor="middle" fill="currentColor">One all-reduce per MLP in the forward pass, and one in the backward pass.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="system-ui, sans-serif">
+  <title>The authorization code flow with PKCE, and a thief who copied the code</title>
+  <desc>Three lifelines: the client, a thief, and the authorization server. Step 1: the client sends an authorization request that carries the code challenge, which is the SHA-256 hash of its secret verifier. Step 2: the authorization server redirects back to the client with a code; the thief copies the code from the redirect. Step 3: the client sends the code and the verifier to the token endpoint and gets a token. Step 4: the thief sends the code without the verifier and is refused, because the hash of what it sent does not match the challenge.</desc>
+  <defs><marker id="m-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="5" y="10" width="170" height="40" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="90" y="34.9" text-anchor="middle" font-size="14" fill="currentColor">Client</text>
+  <line x1="90" y1="50" x2="90" y2="408" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="275" y="10" width="170" height="40" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="360" y="34.9" text-anchor="middle" font-size="14" fill="currentColor">Thief</text>
+  <line x1="360" y1="50" x2="360" y2="408" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="545" y="10" width="170" height="40" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="630" y="34.9" text-anchor="middle" font-size="14" fill="currentColor">Authorization server</text>
+  <line x1="630" y1="50" x2="630" y2="408" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="94" y1="104" x2="626" y2="104" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="102" y="90" text-anchor="start" font-size="13" fill="currentColor">1  request + code_challenge</text>
+  <line x1="626" y1="168" x2="94" y2="168" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="618" y="154" text-anchor="end" font-size="13" fill="currentColor">2  redirect carries the code</text>
+  <circle cx="360" cy="168" r="7" fill="var(--c6)"/>
+  <text x="374" y="192" text-anchor="start" font-size="13" fill="currentColor">thief copies the code</text>
+  <line x1="94" y1="244" x2="626" y2="244" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="102" y="230" text-anchor="start" font-size="13" fill="currentColor">3  code + code_verifier</text>
+  <line x1="626" y1="276" x2="94" y2="276" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <text x="618" y="290" text-anchor="end" font-size="13" fill="currentColor">token issued: the hash matches</text>
+  <line x1="364" y1="342" x2="626" y2="342" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="372" y="328" text-anchor="start" font-size="13" fill="currentColor">4  code, no verifier</text>
+  <line x1="626" y1="380" x2="364" y2="380" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <text x="618" y="400" text-anchor="end" font-size="13" fill="currentColor">refused: the hash does not match</text>
+</svg>

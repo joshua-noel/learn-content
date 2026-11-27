@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" font-family="sans-serif">
+<title>How 8,192 GPUs are arranged for Llama 3 405B</title>
+<desc>Nested boxes. Eight GPUs in a server form a tensor-parallel group connected by fast links. Sixteen such groups in a chain form a pipeline of 16 stages. Sixty-four copies of that pipeline form the data-parallel dimension. 8 times 16 times 64 equals 8,192 GPUs.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="10" y="20" width="700" height="300" rx="12" fill="var(--c6)" fill-opacity="0.06" stroke="var(--c6)" stroke-width="2"/>
+<text x="24" y="44" font-size="14" text-anchor="start" fill="currentColor" font-weight="bold">Data parallel: 64 copies of the whole pipeline</text>
+<rect x="30" y="60" width="660" height="190" rx="10" fill="var(--c6)" fill-opacity="0.1" stroke="var(--c6)" stroke-width="2"/>
+<text x="44" y="82" font-size="14" text-anchor="start" fill="currentColor" font-weight="bold">One copy: pipeline parallel, 16 stages of consecutive layers</text>
+<rect x="46" y="96" width="88" height="80" rx="6" fill="var(--c6)" fill-opacity="0.14" stroke="var(--c6)" stroke-width="2"/>
+<text x="90" y="116" font-size="14" text-anchor="middle" fill="currentColor">stage 1</text>
+<rect x="54" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="72" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="90" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="108" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="54" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="72" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="90" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="108" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<line x1="136" y1="136" x2="142" y2="136" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="144" y="96" width="88" height="80" rx="6" fill="var(--c6)" fill-opacity="0.14" stroke="var(--c6)" stroke-width="2"/>
+<text x="188" y="116" font-size="14" text-anchor="middle" fill="currentColor">stage 2</text>
+<rect x="152" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="170" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="188" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="206" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="152" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="170" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="188" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="206" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<line x1="234" y1="136" x2="240" y2="136" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="242" y="96" width="88" height="80" rx="6" fill="var(--c6)" fill-opacity="0.14" stroke="var(--c6)" stroke-width="2"/>
+<text x="286" y="116" font-size="14" text-anchor="middle" fill="currentColor">stage 3</text>
+<rect x="250" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="268" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="286" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="304" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="250" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="268" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="286" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="304" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<line x1="332" y1="136" x2="338" y2="136" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="340" y="96" width="88" height="80" rx="6" fill="var(--c6)" fill-opacity="0.14" stroke="var(--c6)" stroke-width="2"/>
+<text x="384" y="116" font-size="14" text-anchor="middle" fill="currentColor">stage 4</text>
+<rect x="348" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="366" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="384" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="402" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="348" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="366" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="384" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="402" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<line x1="430" y1="136" x2="436" y2="136" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="438" y="96" width="88" height="80" rx="6" fill="var(--c6)" fill-opacity="0.14" stroke="var(--c6)" stroke-width="2"/>
+<text x="482" y="116" font-size="14" text-anchor="middle" fill="currentColor">stage 5</text>
+<rect x="446" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="464" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="482" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="500" y="128" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="446" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="464" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="482" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<rect x="500" y="148" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.5" stroke="var(--c2)" stroke-width="1"/>
+<text x="540" y="142" font-size="14" text-anchor="start" fill="var(--muted)">… to stage 16</text>
+<text x="60" y="204" font-size="14" text-anchor="start" fill="currentColor">Each stage: 8 GPUs in one server, tensor parallel on the fastest links</text>
+<text x="60" y="230" font-size="14" text-anchor="start" fill="var(--muted)">8 × 16 × 64 = 8,192 GPUs · 16M tokens per batch · 43% MFU</text>
+<text x="24" y="282" font-size="14" text-anchor="start" fill="var(--muted)">Group order, inner to outer: tensor, context (size 1 here), pipeline, data.</text>
+<text x="24" y="304" font-size="14" text-anchor="start" fill="var(--muted)">Data parallel uses FSDP: optimizer state and gradients are sharded across the 64 copies.</text>
+</svg>

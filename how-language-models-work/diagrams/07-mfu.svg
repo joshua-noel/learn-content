@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">Model FLOPs utilization of large training runs</title>
+<desc id="d">Horizontal bars of utilization, the share of a chip's peak matrix arithmetic that goes into the model's required operations. GPT-3 21.3 percent, Gopher 32.5, Megatron-Turing NLG 30.2, PaLM 46.2, LLaMA 65B 49.6 percent by my arithmetic from its reported throughput, and Llama 3 405B 43, 41 and 38 percent at three scales. Reported values are drawn in the model color; my arithmetic in the highlight color.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10.0" y="24.0" font-size="15" font-weight="600" text-anchor="start" fill="currentColor">Share of peak arithmetic spent on the model's own operations</text>
+<text x="280.0" y="67.0" font-size="14" text-anchor="end" fill="currentColor">GPT-3 (V100)</text>
+<rect x="290.0" y="50.0" width="119.3" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="417.3" y="68.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">21.3%</text>
+<text x="280.0" y="107.0" font-size="14" text-anchor="end" fill="currentColor">Gopher (TPU v3)</text>
+<rect x="290.0" y="90.0" width="182.0" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="480.0" y="108.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">32.5%</text>
+<text x="280.0" y="147.0" font-size="14" text-anchor="end" fill="currentColor">Megatron-Turing NLG (A100)</text>
+<rect x="290.0" y="130.0" width="169.1" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="467.1" y="148.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">30.2%</text>
+<text x="280.0" y="187.0" font-size="14" text-anchor="end" fill="currentColor">PaLM 540B (TPU v4)</text>
+<rect x="290.0" y="170.0" width="258.7" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="556.7" y="188.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">46.2%</text>
+<text x="280.0" y="227.0" font-size="14" text-anchor="end" fill="currentColor">LLaMA 65B (A100), my arithmetic</text>
+<rect x="290.0" y="210.0" width="277.8" height="24.0" rx="4" fill="var(--accent)" fill-opacity="0.4" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="575.8" y="228.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">49.6%</text>
+<text x="280.0" y="267.0" font-size="14" text-anchor="end" fill="currentColor">Llama 3 405B, 8,192 GPUs</text>
+<rect x="290.0" y="250.0" width="240.8" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="538.8" y="268.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">43%</text>
+<text x="280.0" y="307.0" font-size="14" text-anchor="end" fill="currentColor">Llama 3 405B, 16,384 GPUs</text>
+<rect x="290.0" y="290.0" width="229.6" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="527.6" y="308.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">41%</text>
+<text x="280.0" y="347.0" font-size="14" text-anchor="end" fill="currentColor">Llama 3 405B, 128K context</text>
+<rect x="290.0" y="330.0" width="212.8" height="24.0" rx="4" fill="var(--c4)" fill-opacity="0.4" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="510.8" y="348.0" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">38%</text>
+<line x1="290.0" y1="40.0" x2="290.0" y2="362.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="10.0" y="386.0" font-size="14" text-anchor="start" fill="var(--muted)">Reported by the papers (2020 to 2024), except the accent bar: my arithmetic.</text>
+</svg>

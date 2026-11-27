@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t d">
+<title id="t">Layout of one model request, from stable to changing</title>
+<desc id="d">A vertical stack of the parts of a request from top to bottom: tool definitions, system instructions, memory facts, conversation history, retrieved passages, tool results, and the user's current message. The top parts are stable and can be cached. The passages and tool results are untrusted data. A curve on the right shows the shape of how well a model uses information by position: strong at the start, weak in the middle, strong at the end.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="170" y="24" width="290" height="44" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="315.0" y="41.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">Tool definitions</tspan></text>
+<text x="315.0" y="61.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">you write; stable</tspan></text>
+<rect x="170" y="74" width="290" height="44" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="315.0" y="91.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">System instructions</tspan></text>
+<text x="315.0" y="111.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">you write; stable</tspan></text>
+<rect x="170" y="124" width="290" height="46" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+<text x="315.0" y="142.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">Memory facts</tspan></text>
+<text x="315.0" y="162.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">loaded from a store</tspan></text>
+<rect x="170" y="176" width="290" height="62" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+<text x="315.0" y="202.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">Conversation history</tspan></text>
+<text x="315.0" y="222.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">grows every step</tspan></text>
+<rect x="170" y="244" width="290" height="70" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="315.0" y="274.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">Retrieved passages</tspan></text>
+<text x="315.0" y="294.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">ranked evidence</tspan></text>
+<rect x="170" y="320" width="290" height="62" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+<text x="315.0" y="346.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">Tool results</tspan></text>
+<text x="315.0" y="366.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">newest last</tspan></text>
+<rect x="170" y="388" width="290" height="46" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+<text x="315.0" y="406.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="315.0">User's current message</tspan></text>
+<text x="315.0" y="426.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="315.0">the question</tspan></text>
+<line x1="162" y1="173" x2="468" y2="173" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="156" y="177" font-size="13" text-anchor="end" fill="var(--accent)" font-weight="600"><tspan x="156">cache</tspan><tspan x="156" dy="16.25">mark</tspan></text>
+<polyline points="40,40 40,424" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="40" y="18" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="40">stable</tspan></text>
+<text x="40" y="442" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="40">changes</tspan><tspan x="40" dy="16.25">every step</tspan></text>
+<rect x="166" y="240" width="298" height="146" rx="10" fill="none" stroke="var(--c6)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="158" y="313.0" font-size="13" text-anchor="end" fill="var(--c6)" font-weight="600"><tspan x="158">untrusted</tspan><tspan x="158" dy="16.25">data</tspan></text>
+<polyline points="670.0,24.0 669.4,34.2 668.4,44.5 666.9,54.8 664.7,65.0 661.6,75.2 657.4,85.5 651.7,95.8 644.4,106.0 635.2,116.2 624.0,126.5 610.9,136.8 596.2,147.0 580.2,157.2 563.6,167.5 547.2,177.8 531.9,188.0 518.8,198.2 508.6,208.5 502.2,218.8 500.0,229.0 502.2,239.2 508.6,249.5 518.8,259.8 531.9,270.0 547.2,280.2 563.6,290.5 580.2,300.8 596.2,311.0 610.9,321.2 624.0,331.5 635.2,341.8 644.4,352.0 651.7,362.2 657.4,372.5 661.6,382.8 664.7,393.0 666.9,403.2 668.4,413.5 669.4,423.8 670.0,434.0" fill="none" stroke="var(--c1)" stroke-width="3"/>
+<text x="600" y="456" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="600">how well the model uses</tspan><tspan x="600" dy="16.25">what is there, by position</tspan></text>
+<text x="600" y="490" font-size="13" text-anchor="middle" fill="var(--muted)" font-style="italic"><tspan x="600">illustrative shape only</tspan></text>
+<line x1="500" y1="18" x2="500" y2="438" stroke="var(--border)" stroke-width="1"/>
+</svg>

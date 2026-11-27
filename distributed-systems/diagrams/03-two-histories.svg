@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" role="img" aria-labelledby="t d">
+<title id="t">After an asynchronous failover the old primary holds writes the new primary never saw</title>
+<desc id="d">Two log lanes. The shared prefix of eight entries is on both the old primary and the new primary. The old primary also has three more entries that it acknowledged to clients but had not yet sent. The new primary, promoted without them, appends two entries of its own. When the old primary comes back, its extra entries conflict with the new history and are overwritten: those acknowledged writes are lost for good.</desc>
+<defs></defs>
+<text x="20" y="90" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Old primary</text>
+<text x="20" y="108" font-size="13" text-anchor="start" style="fill:var(--muted)">crashed, returns</text>
+<text x="20" y="220" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">New primary</text>
+<text x="20" y="238" font-size="13" text-anchor="start" style="fill:var(--muted)">promoted at crash</text>
+<rect x="196" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="215" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="196" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="215" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1</text>
+<rect x="238" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="257" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="238" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="257" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2</text>
+<rect x="280" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="299" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="280" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="299" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3</text>
+<rect x="322" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="341" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<rect x="322" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="341" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4</text>
+<rect x="364" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="383" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<rect x="364" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="383" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5</text>
+<rect x="406" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="425" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6</text>
+<rect x="406" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="425" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6</text>
+<rect x="448" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="467" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7</text>
+<rect x="448" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="467" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7</text>
+<rect x="490" y="86" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="509" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">8</text>
+<rect x="490" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="509" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">8</text>
+<rect x="532" y="86" width="38" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="551" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">9</text>
+<rect x="574" y="86" width="38" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="593" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">10</text>
+<rect x="616" y="86" width="38" height="34" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.2"/>
+<text x="635" y="108" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">11</text>
+<rect x="532" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="551" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">9'</text>
+<rect x="574" y="216" width="38" height="34" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="593" y="238" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">10'</text>
+<text x="532" y="62" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">acknowledged to clients,</text>
+<text x="532" y="78" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">never copied</text>
+<text x="532" y="270" font-size="13" text-anchor="start" style="fill:var(--fg)">new writes on</text>
+<text x="532" y="286" font-size="13" text-anchor="start" style="fill:var(--fg)">the new history</text>
+<rect x="190" y="70" width="340" height="196" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="360" y="150" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--muted)">shared history</text>
+<text x="360" y="170" font-size="13" text-anchor="middle" style="fill:var(--muted)">(same entries, same order)</text>
+<rect x="20" y="306" width="680" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="360" y="325" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">The three entries on the old primary are overwritten on its return.</text>
+<text x="360" y="343" font-size="13" text-anchor="middle" style="fill:var(--muted)">PostgreSQL's pg_rewind finds where the histories split and copies the new one over.</text>
+</svg>

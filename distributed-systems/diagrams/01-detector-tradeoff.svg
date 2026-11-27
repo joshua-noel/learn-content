@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">A short timeout gives many false alarms; a long one is slow to notice a crash</title>
+<desc id="d">Two bar charts for four timeouts of 0.15, 0.3, 1 and 3 seconds. Left: false alarms per healthy hour, from about 198 at the shortest timeout down to under one at the longest. Right: the mean time to notice a real crash, which grows with the timeout. These are results of a seeded simulation with stated assumptions.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">False alarms per healthy hour</text>
+<text x="380" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Time to notice a real crash</text>
+<text x="20" y="78" font-size="14" text-anchor="start" style="fill:var(--fg)">timeout 0.15 s</text>
+<rect x="130" y="60" width="130" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="268" y="79" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">198.4</text>
+<rect x="500" y="60" width="5.37889" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="513.379" y="79" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.11 s</text>
+<text x="380" y="79" font-size="14" text-anchor="start" style="fill:var(--muted)">0.15 s</text>
+<text x="20" y="134" font-size="14" text-anchor="start" style="fill:var(--fg)">timeout 0.3 s</text>
+<rect x="130" y="116" width="5.9627" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="143.963" y="135" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">9.1</text>
+<rect x="500" y="116" width="12.9905" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="520.991" y="135" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.26 s</text>
+<text x="380" y="135" font-size="14" text-anchor="start" style="fill:var(--muted)">0.3 s</text>
+<text x="20" y="190" font-size="14" text-anchor="start" style="fill:var(--fg)">timeout 1 s</text>
+<rect x="130" y="172" width="2.09677" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="140.097" y="191" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">3.2</text>
+<rect x="500" y="172" width="48.5115" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="556.512" y="191" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.96 s</text>
+<text x="380" y="191" font-size="14" text-anchor="start" style="fill:var(--muted)">1 s</text>
+<text x="20" y="246" font-size="14" text-anchor="start" style="fill:var(--fg)">timeout 3 s</text>
+<rect x="130" y="228" width="2" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="140" y="247" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">0.6</text>
+<rect x="500" y="228" width="150" height="26" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="658" y="247" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">2.96 s</text>
+<text x="380" y="247" font-size="14" text-anchor="start" style="fill:var(--muted)">3 s</text>
+<text x="20" y="300" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: heartbeat every 100 ms, 12 server freezes an hour, 0.5% loss. Seeds 0 to 9.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Most requests each limiter admitted in any 10 seconds</title>
+<desc id="d">Test: 100 requests in the last 5 seconds of one window and 100 in the first 5 seconds of the next, limit 100 per 10 seconds. Fixed window admitted 200 in some 10-second span. Sliding log admitted 100. Sliding counter admitted 150. Token bucket with burst 100 admitted 199, and with burst 20 admitted 119. The part above 100 is what the limiter failed to stop.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Most admitted in any 10 seconds, limit 100</text>
+<text x="20" y="80" font-size="14" text-anchor="start" style="fill:var(--fg)">Fixed window (2 numbers)</text>
+<rect x="280" y="62" width="200" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<rect x="480" y="62" width="200" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="688" y="81" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">200</text>
+<text x="20" y="124" font-size="14" text-anchor="start" style="fill:var(--fg)">Sliding log (up to 100)</text>
+<rect x="280" y="106" width="200" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="488" y="125" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">100</text>
+<text x="20" y="168" font-size="14" text-anchor="start" style="fill:var(--fg)">Sliding counter (3 numbers)</text>
+<rect x="280" y="150" width="200" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<rect x="480" y="150" width="100" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="588" y="169" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">150</text>
+<text x="20" y="212" font-size="14" text-anchor="start" style="fill:var(--fg)">Token bucket, burst 100 (2)</text>
+<rect x="280" y="194" width="200" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<rect x="480" y="194" width="198" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="686" y="213" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">199</text>
+<text x="20" y="256" font-size="14" text-anchor="start" style="fill:var(--fg)">Token bucket, burst 20 (2)</text>
+<rect x="280" y="238" width="200" height="26" rx="2" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.4"/>
+<rect x="480" y="238" width="38" height="26" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.4"/>
+<text x="526" y="257" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">119</text>
+<line x1="480" y1="54" x2="480" y2="276" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="480" y="46" font-size="13" text-anchor="middle" style="fill:var(--muted)">limit 100</text>
+<text x="20" y="300" font-size="13" text-anchor="start" style="fill:var(--muted)">Test: 100 requests in the last 5 s of one window, then 100 in the first 5 s of the next.</text>
+<text x="20" y="318" font-size="13" text-anchor="start" style="fill:var(--muted)">The part above the limit is what the limiter failed to stop. Numbers are from my simulation.</text>
+</svg>

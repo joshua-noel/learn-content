@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t d">
+<title id="t">Is this row version visible to my snapshot?</title>
+<desc id="d">A decision flow. If the creating transaction is not seen by the snapshot, the version is invisible. Otherwise, if the version has a deleting transaction that the snapshot sees, it is invisible. Otherwise it is visible. A deleting transaction that aborted, or that the snapshot does not see, does not count.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="220" y="20" width="280" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="44" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">A row version</text>
+<text x="360" y="62" font-size="13" text-anchor="middle" style="fill:var(--muted)">with xmin and xmax</text>
+<line x1="360" y1="76" x2="360" y2="110" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="190" y="110" width="340" height="64" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="138" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Does my snapshot see xmin?</text>
+<text x="360" y="156" font-size="13" text-anchor="middle" style="fill:var(--muted)">finished and committed before it, or mine</text>
+<line x1="530" y1="142" x2="600" y2="142" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="600" y="112" width="100" height="60" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="650" y="138" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">invisible</text>
+<text x="650" y="156" font-size="13" text-anchor="middle" style="fill:var(--muted)">no</text>
+<line x1="360" y1="174" x2="360" y2="220" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="372" y="204" font-size="13" text-anchor="start" style="fill:var(--muted)">yes</text>
+<rect x="190" y="220" width="340" height="64" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="248" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Is xmax set, and does my</text>
+<text x="360" y="266" font-size="13" text-anchor="middle" style="fill:var(--muted)">snapshot see that transaction commit?</text>
+<line x1="530" y1="252" x2="600" y2="252" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="600" y="222" width="100" height="60" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="650" y="248" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">invisible</text>
+<text x="650" y="266" font-size="13" text-anchor="middle" style="fill:var(--muted)">yes: deleted</text>
+<line x1="360" y1="284" x2="360" y2="330" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="372" y="314" font-size="13" text-anchor="start" style="fill:var(--muted)">no</text>
+<rect x="250" y="330" width="220" height="56" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="354" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">visible</text>
+<text x="360" y="372" font-size="13" text-anchor="middle" style="fill:var(--muted)">this is the version I read</text>
+<text x="360" y="414" font-size="13" text-anchor="middle" style="fill:var(--muted)">xmax unset, aborted, or committed after my snapshot all mean: not deleted for me.</text>
+</svg>

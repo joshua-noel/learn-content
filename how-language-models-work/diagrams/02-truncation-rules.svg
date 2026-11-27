@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 575" font-family="system-ui, sans-serif">
+  <title>How many tokens each truncation rule keeps</title>
+  <desc>Three panels, one per table: a peaked table, a wide table, and the wide table at temperature 1.5. Each panel has one bar per rule, on a logarithmic axis from 1 to 10,000 tokens. Top-k keeps a fixed count. Top-p and min-p adapt to the shape of the table; min-p stays small when the table is wide, while top-p grows to thousands of tokens at high temperature.</desc>
+  <text x="12.0" y="30.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">"To be, or not to"  at temperature 1.0</text>
+  <text x="12.0" y="58.0" text-anchor="start" font-size="14" fill="currentColor">top-k 50</text>
+  <rect x="128.0" y="44.0" width="156.9" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="292.9" y="58.0" text-anchor="start" font-size="14" fill="currentColor">50 tokens, 100% of mass</text>
+  <text x="12.0" y="82.0" text-anchor="start" font-size="14" fill="currentColor">top-k 10</text>
+  <rect x="128.0" y="68.0" width="94.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="230.0" y="82.0" text-anchor="start" font-size="14" fill="currentColor">10 tokens, 99% of mass</text>
+  <text x="12.0" y="106.0" text-anchor="start" font-size="14" fill="currentColor">top-p 0.9</text>
+  <rect x="128.0" y="92.0" width="4.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="140.0" y="106.0" text-anchor="start" font-size="14" fill="currentColor">1 token, 98% of mass</text>
+  <text x="12.0" y="130.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.05</text>
+  <rect x="128.0" y="116.0" width="4.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="140.0" y="130.0" text-anchor="start" font-size="14" fill="currentColor">1 token, 98% of mass</text>
+  <text x="12.0" y="154.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.1</text>
+  <rect x="128.0" y="140.0" width="4.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="140.0" y="154.0" text-anchor="start" font-size="14" fill="currentColor">1 token, 98% of mass</text>
+  <text x="12.0" y="196.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">"The cat sat on the"  at temperature 1.0</text>
+  <text x="12.0" y="224.0" text-anchor="start" font-size="14" fill="currentColor">top-k 50</text>
+  <rect x="128.0" y="210.0" width="156.9" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="292.9" y="224.0" text-anchor="start" font-size="14" fill="currentColor">50 tokens, 64% of mass</text>
+  <text x="12.0" y="248.0" text-anchor="start" font-size="14" fill="currentColor">top-k 10</text>
+  <rect x="128.0" y="234.0" width="94.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="230.0" y="248.0" text-anchor="start" font-size="14" fill="currentColor">10 tokens, 41% of mass</text>
+  <text x="12.0" y="272.0" text-anchor="start" font-size="14" fill="currentColor">top-p 0.9</text>
+  <rect x="128.0" y="258.0" width="263.7" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="399.7" y="272.0" text-anchor="start" font-size="14" fill="currentColor">769 tokens, 90% of mass</text>
+  <text x="12.0" y="296.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.05</text>
+  <rect x="128.0" y="282.0" width="135.6" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="271.6" y="296.0" text-anchor="start" font-size="14" fill="currentColor">29 tokens, 57% of mass</text>
+  <text x="12.0" y="320.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.1</text>
+  <rect x="128.0" y="306.0" width="117.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="253.0" y="320.0" text-anchor="start" font-size="14" fill="currentColor">18 tokens, 50% of mass</text>
+  <text x="12.0" y="362.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">"The cat sat on the"  at temperature 1.5</text>
+  <text x="12.0" y="390.0" text-anchor="start" font-size="14" fill="currentColor">top-k 50</text>
+  <rect x="128.0" y="376.0" width="156.9" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="292.9" y="390.0" text-anchor="start" font-size="14" fill="currentColor">50 tokens, 23% of mass</text>
+  <text x="12.0" y="414.0" text-anchor="start" font-size="14" fill="currentColor">top-k 10</text>
+  <rect x="128.0" y="400.0" width="94.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="230.0" y="414.0" text-anchor="start" font-size="14" fill="currentColor">10 tokens, 11% of mass</text>
+  <text x="12.0" y="438.0" text-anchor="start" font-size="14" fill="currentColor">top-p 0.9</text>
+  <rect x="128.0" y="424.0" width="353.7" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="489.7" y="438.0" text-anchor="start" font-size="14" fill="currentColor">7,687 tokens, 90% of mass</text>
+  <text x="12.0" y="462.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.05</text>
+  <rect x="128.0" y="448.0" width="185.2" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="321.2" y="462.0" text-anchor="start" font-size="14" fill="currentColor">103 tokens, 30% of mass</text>
+  <text x="12.0" y="486.0" text-anchor="start" font-size="14" fill="currentColor">min-p 0.1</text>
+  <rect x="128.0" y="472.0" width="151.0" height="18.0" rx="3" fill="var(--c5)" stroke="var(--c5)" stroke-width="1"/>
+  <text x="287.0" y="486.0" text-anchor="start" font-size="14" fill="currentColor">43 tokens, 22% of mass</text>
+  <line x1="128.0" y1="506.0" x2="488.0" y2="506.0" stroke="var(--border)" stroke-width="1"/>
+  <line x1="128.0" y1="506.0" x2="128.0" y2="511.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="128.0" y="528.0" text-anchor="middle" font-size="13" fill="var(--muted)">1</text>
+  <line x1="218.0" y1="506.0" x2="218.0" y2="511.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="218.0" y="528.0" text-anchor="middle" font-size="13" fill="var(--muted)">10</text>
+  <line x1="308.0" y1="506.0" x2="308.0" y2="511.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="308.0" y="528.0" text-anchor="middle" font-size="13" fill="var(--muted)">100</text>
+  <line x1="398.0" y1="506.0" x2="398.0" y2="511.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="398.0" y="528.0" text-anchor="middle" font-size="13" fill="var(--muted)">1,000</text>
+  <line x1="488.0" y1="506.0" x2="488.0" y2="511.0" stroke="var(--border)" stroke-width="1"/>
+  <text x="488.0" y="528.0" text-anchor="middle" font-size="13" fill="var(--muted)">10,000</text>
+  <text x="308.0" y="548.0" text-anchor="middle" font-size="13" fill="var(--muted)">tokens kept (log scale)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">How much of a 60-second burst met enough capacity, by when scale-out was ready</title>
+<desc id="d">Five bars. If new capacity is ready at once, 100 percent of the burst met enough capacity. Ready after 30 seconds: 63.3 percent. Ready after 60, 180 or 420 seconds: 26.7 percent, because the burst was over or the new servers arrived after it.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Share of burst requests that met capacity (my model)</text>
+<text x="20" y="77" font-size="14" text-anchor="start" style="fill:var(--fg)">Ready at once</text>
+<rect x="250" y="52" width="380" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="638" y="76" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">100.0%</text>
+<text x="20" y="125" font-size="14" text-anchor="start" style="fill:var(--fg)">Ready 30 s after start</text>
+<rect x="250" y="100" width="240.54" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="498.54" y="124" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">63.3%</text>
+<text x="20" y="173" font-size="14" text-anchor="start" style="fill:var(--fg)">Ready 60 s after start</text>
+<rect x="250" y="148" width="101.46" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="359.46" y="172" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">26.7%</text>
+<text x="20" y="221" font-size="14" text-anchor="start" style="fill:var(--fg)">Ready 180 s after start</text>
+<rect x="250" y="196" width="101.46" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="359.46" y="220" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">26.7%</text>
+<text x="20" y="269" font-size="14" text-anchor="start" style="fill:var(--fg)">Ready 420 s after start</text>
+<rect x="250" y="244" width="101.46" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="359.46" y="268" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">26.7%</text>
+<line x1="250" y1="46" x2="250" y2="296" style="stroke:var(--fg);stroke-width:1.5"/>
+<text x="250" y="316" font-size="13" text-anchor="middle" style="fill:var(--muted)">0%</text>
+<text x="630" y="316" font-size="13" text-anchor="middle" style="fill:var(--muted)">100%</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img">
+<title>What one decode step moves</title>
+<desc>A block diagram. GPU memory holds the model weights, 16 gigabytes, and the key-value cache. For every new token the GPU reads all the weights across a 2 terabyte per second link into its math units, which do 16 billion floating point operations. The read takes 8 milliseconds and the math takes 0.05 milliseconds. One token comes out.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="30" y="30" width="300" height="210" rx="6" style="fill:none;stroke:var(--border);stroke-width:1.5;stroke-dasharray:5 4;"/>
+<text x="180" y="52" text-anchor="middle" style="font-size:14px;fill:var(--muted);font-family:sans-serif;">GPU memory (HBM)</text>
+<rect x="50" y="70" width="260" height="80" rx="6" style="fill:var(--c4);fill-opacity:0.35;stroke:var(--c4);stroke-width:1.5;"/>
+<text x="180.0" y="105.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Model weights</text>
+<text x="180.0" y="123.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">8B parameters x 2 bytes = 16 GB</text>
+<rect x="50" y="165" width="260" height="60" rx="6" style="fill:var(--c3);fill-opacity:0.35;stroke:var(--c3);stroke-width:1.5;"/>
+<text x="180.0" y="190.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">KV cache</text>
+<text x="180.0" y="208.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">grows by one token per step</text>
+<line x1="330" y1="110" x2="450" y2="110" style="stroke:var(--fg);stroke-width:2.5;" marker-end="url(#ah)"/>
+<text x="390" y="94" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">read 16 GB</text>
+<text x="390" y="132" text-anchor="middle" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">8 ms at 2 TB/s</text>
+<rect x="450" y="70" width="150" height="80" rx="6" style="fill:var(--accent);fill-opacity:0.25;stroke:var(--accent);stroke-width:1.5;"/>
+<text x="525.0" y="96.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">Math units</text>
+<text x="525.0" y="114.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">16 GFLOP</text>
+<text x="525.0" y="132.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">0.05 ms</text>
+<rect x="600" y="175" width="100" height="50" rx="6" style="fill:var(--c2);fill-opacity:0.5;stroke:var(--c2);stroke-width:1.5;"/>
+<text x="650.0" y="204.9" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">1 token</text>
+<line x1="580" y1="150" x2="640" y2="175" style="stroke:var(--fg);stroke-width:1.5;" marker-end="url(#ah)"/>
+<text x="465" y="200" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">Memory time is 150x the math time.</text>
+<text x="465" y="220" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">The GPU mostly waits.</text>
+</svg>

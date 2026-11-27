@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui, sans-serif">
+  <title>Input cost of the five-call run under four layouts</title>
+  <desc>Bars in base-token equivalents: a stable start with append-only caching costs 7,960; no caching costs 16,170; a timestamp near the top with two breakpoints costs 17,332 and with one breakpoint 20,212. The last two cost more than not caching at all because every call pays the cache-write premium and little or nothing is read. Assumed price multipliers: write 1.25, read 0.05.</desc>
+  <line x1="526.0" y1="20.0" x2="526.0" y2="236.0" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="526.0" y="14.0" text-anchor="middle" font-size="13" fill="currentColor">no caching = 16,170</text>
+  <text x="218.0" y="66.0" text-anchor="end" font-size="14" fill="currentColor">stable start, append only</text>
+  <rect x="230.0" y="46.0" width="145.7" height="30.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="389.7" y="67.0" text-anchor="start" font-size="14" fill="currentColor">7,960</text>
+  <text x="218.0" y="118.0" text-anchor="end" font-size="14" fill="currentColor">no caching</text>
+  <rect x="230.0" y="98.0" width="296.0" height="30.0" rx="3" fill="var(--c4)" stroke="var(--c4)" stroke-width="1"/>
+  <text x="540.0" y="119.0" text-anchor="start" font-size="14" fill="currentColor">16,170</text>
+  <text x="218.0" y="170.0" text-anchor="end" font-size="14" fill="currentColor">timestamp, 2 breakpoints</text>
+  <rect x="230.0" y="150.0" width="317.3" height="30.0" rx="3" fill="var(--c6)" stroke="var(--c6)" stroke-width="1"/>
+  <text x="561.3" y="171.0" text-anchor="start" font-size="14" fill="currentColor">17,332</text>
+  <text x="218.0" y="222.0" text-anchor="end" font-size="14" fill="currentColor">timestamp, 1 breakpoint</text>
+  <rect x="230.0" y="202.0" width="370.0" height="30.0" rx="3" fill="var(--c6)" stroke="var(--c6)" stroke-width="1"/>
+  <text x="614.0" y="223.0" text-anchor="start" font-size="14" fill="currentColor">20,212</text>
+  <text x="415.0" y="276.0" text-anchor="middle" font-size="14" fill="currentColor">base-token equivalents (lower is cheaper)</text>
+</svg>

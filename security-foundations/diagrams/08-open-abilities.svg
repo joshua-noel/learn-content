@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 324" font-family="system-ui, sans-serif">
+  <title>Abilities a compromised thumbnailer keeps under five layers of isolation</title>
+  <desc>Five horizontal bars, one for each layer from lecture 6. The bar counts the abilities still open: nine with the service user and environment, eight with a scrubbed environment, four with namespaces added, two with a Landlock file rule added, and one with a process limit added. The bars are in the alert hue.</desc>
+  <text x="12" y="20" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Layer</text>
+  <text x="300" y="20" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Abilities still open (of 9)</text>
+  <text x="12" y="58" text-anchor="start" font-size="14" fill="currentColor">A same user and environment</text>
+  <rect x="300" y="40" width="324" height="26" rx="3" fill="var(--c6)"/>
+  <text x="634" y="59" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">9</text>
+  <text x="12" y="102" text-anchor="start" font-size="14" fill="currentColor">B + scrubbed environment</text>
+  <rect x="300" y="84" width="288" height="26" rx="3" fill="var(--c6)"/>
+  <text x="598" y="103" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">8</text>
+  <text x="12" y="146" text-anchor="start" font-size="14" fill="currentColor">C + namespaces</text>
+  <rect x="300" y="128" width="144" height="26" rx="3" fill="var(--c6)"/>
+  <text x="454" y="147" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">4</text>
+  <text x="12" y="190" text-anchor="start" font-size="14" fill="currentColor">D + Landlock file rule</text>
+  <rect x="300" y="172" width="72" height="26" rx="3" fill="var(--c6)"/>
+  <text x="382" y="191" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">2</text>
+  <text x="12" y="234" text-anchor="start" font-size="14" fill="currentColor">E + 32-task cgroup limit</text>
+  <rect x="300" y="216" width="36" height="26" rx="3" fill="var(--c6)"/>
+  <text x="346" y="235" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">1</text>
+  <text x="12" y="278" text-anchor="start" font-size="13" fill="var(--muted)">From lecture 6's run on one kernel; this lecture copies the table and did not re-run it.</text>
+</svg>

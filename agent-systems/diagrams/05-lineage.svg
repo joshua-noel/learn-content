@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Deleting one memory reaches what can be traced</title>
+  <desc>Inside one tenant boundary, a memory row is linked to its embedding by a cascade rule and to a summary by a recorded list of source ids, so deleting the memory removes both. Copies with no recorded lineage, such as log lines, evaluation tasks and backups, are found only by a checklist. A second tenant sits outside the boundary and is untouched.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker></defs>
+  <rect x="8.0" y="14.0" width="440.0" height="300.0" rx="6" fill="var(--surface)" stroke="var(--border)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="24.0" y="40.0" text-anchor="start" font-size="14" font-weight="700" fill="currentColor">tenant: alice (row-level policy)</text>
+  <rect x="30.0" y="70.0" width="150.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="105.0" y="93.9" text-anchor="middle" font-size="14" fill="currentColor">memory m1</text>
+  <text x="105.0" y="111.9" text-anchor="middle" font-size="14" fill="currentColor">deleted by forget()</text>
+  <rect x="260.0" y="60.0" width="170.0" height="50.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="345.0" y="80.9" text-anchor="middle" font-size="14" fill="currentColor">embedding</text>
+  <text x="345.0" y="98.9" text-anchor="middle" font-size="14" fill="currentColor">cascade: deleted</text>
+  <rect x="260.0" y="130.0" width="170.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="345.0" y="153.9" text-anchor="middle" font-size="14" fill="currentColor">summary S1</text>
+  <text x="345.0" y="171.9" text-anchor="middle" font-size="14" fill="currentColor">source_ids [m1, m2]</text>
+  <line x1="182.0" y1="90.0" x2="258.0" y2="86.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="182.0" y1="106.0" x2="258.0" y2="150.0" stroke="var(--muted)" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="30.0" y="230.0" width="400.0" height="62.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="230.0" y="256.9" text-anchor="middle" font-size="14" fill="currentColor">no lineage: found only by checklist</text>
+  <text x="230.0" y="274.9" text-anchor="middle" font-size="14" fill="currentColor">logs, traces, eval tasks, exports, backups</text>
+  <line x1="105.0" y1="128.0" x2="105.0" y2="228.0" stroke="var(--c6)" stroke-width="2" marker-end="url(#r)"/>
+  <rect x="480.0" y="70.0" width="232.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="596.0" y="93.9" text-anchor="middle" font-size="14" fill="currentColor">tenant: bob</text>
+  <text x="596.0" y="111.9" text-anchor="middle" font-size="14" fill="currentColor">rows unchanged</text>
+  <text x="596.0" y="170.0" text-anchor="middle" font-size="14" fill="currentColor">Policy: each tenant sees</text>
+  <text x="596.0" y="190.0" text-anchor="middle" font-size="14" fill="currentColor">only its own rows;</text>
+  <text x="596.0" y="210.0" text-anchor="middle" font-size="14" fill="currentColor">no tenant set sees none.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">Compaction replaces the old log with a snapshot; a follower that needs discarded entries is sent the snapshot</title>
+<desc id="d">The leader's log is shown as a snapshot of the state up to some index, followed by a few retained entries and the newest entries. etcd takes a snapshot every 20 applied entries and keeps 5 older entries for slow followers. A follower that stopped at an early index needs entries that no longer exist, so the leader sends it the snapshot, which replaces the follower's whole log. The indexes are illustrative. In the lecture's run on Windows the leader sent the snapshot and the follower could not apply it: the rename of the received file was denied.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Leader's log: older entries are deleted; a snapshot every 20 applied entries</text>
+<rect x="20" y="40" width="300" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="170" y="64.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Snapshot</text>
+<text x="170" y="82.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the state as of the last included index</text>
+<rect x="326" y="40" width="130" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="391" y="64" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5 retained</text>
+<text x="391" y="82" font-size="13" text-anchor="middle" style="fill:var(--muted)">for slow ones</text>
+<rect x="462" y="40" width="44" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="484" y="73.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="510" y="40" width="44" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="532" y="73.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="558" y="40" width="44" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="580" y="73.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="606" y="40" width="44" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="628" y="73.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<rect x="654" y="40" width="44" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="676" y="73.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)"></text>
+<text x="462" y="118" font-size="13" text-anchor="start" style="fill:var(--muted)">newest entries</text>
+<text x="20" y="168" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">A follower that was down</text>
+<rect x="20" y="182" width="120" height="56" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="80" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">has entry 10</text>
+<rect x="146" y="182" width="230" height="56" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.14"/>
+<text x="261" y="215" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">needs entry 11: gone</text>
+<line x1="260" y1="98" x2="260" y2="180" style="stroke:var(--c4);stroke-width:2.5" marker-end="url(#ah-c4)"/>
+<text x="274" y="146" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">sends the snapshot</text>
+<rect x="20" y="262" width="680" height="46" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="360" y="281" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">In the protocol: the follower loads the snapshot and continues after it</text>
+<text x="360" y="299" font-size="13" text-anchor="middle" style="fill:var(--muted)">the snapshot carries the last included index and term, for the next consistency check</text>
+<rect x="20" y="320" width="680" height="46" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="360" y="339" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">In my run on Windows: the follower's apply failed</text>
+<text x="360" y="357" font-size="13" text-anchor="middle" style="fill:var(--muted)">the leader sent the snapshot; the rename of the received file was denied</text>
+</svg>

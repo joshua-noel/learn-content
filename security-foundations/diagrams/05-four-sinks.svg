@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" font-family="system-ui, sans-serif">
+  <title>Four places where data can become instructions, and the defense for each</title>
+  <desc>Four rows. Each starts with text an attacker sends, passes through a defense, and arrives at a place that interprets it. The text that closes a quote and adds a condition goes through a bound parameter to reach an SQL query. Text with a semicolon and a second command goes through an argument list with no shell to reach an operating system command. Text shaped like an HTML tag goes through output encoding to reach an HTML page. A file name that climbs out of a folder goes through resolve and check to reach a file path.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">What the attacker sends</text>
+  <text x="272" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">The defense</text>
+  <text x="532" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Where it lands</text>
+  <rect x="12" y="40" width="220" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="122" y="72.9" text-anchor="middle" font-size="14" fill="currentColor">' OR 1=1 --</text>
+  <line x1="232" y1="68" x2="262" y2="68" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="262" y="40" width="230" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="377" y="72.9" text-anchor="middle" font-size="14" fill="currentColor">Bound parameter</text>
+  <line x1="492" y1="68" x2="522" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="522" y="40" width="186" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="615" y="72.9" text-anchor="middle" font-size="14" fill="currentColor">SQL query</text>
+  <rect x="12" y="112" width="220" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="122" y="144.9" text-anchor="middle" font-size="14" fill="currentColor">x.png; echo pwned</text>
+  <line x1="232" y1="140" x2="262" y2="140" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="262" y="112" width="230" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="377" y="135.8" text-anchor="middle" font-size="14" fill="currentColor">Argument list,</text>
+  <text x="377" y="154" text-anchor="middle" font-size="14" fill="currentColor">no shell</text>
+  <line x1="492" y1="140" x2="522" y2="140" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="522" y="112" width="186" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="615" y="135.8" text-anchor="middle" font-size="14" fill="currentColor">Operating system</text>
+  <text x="615" y="154" text-anchor="middle" font-size="14" fill="currentColor">command</text>
+  <rect x="12" y="184" width="220" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="122" y="216.9" text-anchor="middle" font-size="14" fill="currentColor">&lt;img onerror=...&gt;</text>
+  <line x1="232" y1="212" x2="262" y2="212" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="262" y="184" width="230" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="377" y="207.8" text-anchor="middle" font-size="14" fill="currentColor">Output encoding</text>
+  <text x="377" y="226" text-anchor="middle" font-size="14" fill="currentColor">for the context</text>
+  <line x1="492" y1="212" x2="522" y2="212" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="522" y="184" width="186" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="615" y="216.9" text-anchor="middle" font-size="14" fill="currentColor">HTML page</text>
+  <rect x="12" y="256" width="220" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="122" y="288.9" text-anchor="middle" font-size="14" fill="currentColor">../bob/secret.txt</text>
+  <line x1="232" y1="284" x2="262" y2="284" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="262" y="256" width="230" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="377" y="279.8" text-anchor="middle" font-size="14" fill="currentColor">Resolve, then check</text>
+  <text x="377" y="298" text-anchor="middle" font-size="14" fill="currentColor">the base folder</text>
+  <line x1="492" y1="284" x2="522" y2="284" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <rect x="522" y="256" width="186" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="615" y="288.9" text-anchor="middle" font-size="14" fill="currentColor">File path</text>
+  <text x="12" y="340" text-anchor="start" font-size="13" fill="var(--muted)">In every row the fix keeps the attacker's text on the data side of a line the interpreter respects.</text>
+</svg>

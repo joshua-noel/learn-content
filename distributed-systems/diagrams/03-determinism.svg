@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t d">
+<title id="t">A command that reads the clock splits the replicas; stamping it once keeps them together</title>
+<desc id="d">Left: three replicas each execute a command that reads their own clock, and store three different values, so their state digests differ. Right: the leader reads its clock once and puts the value in the log entry, so all three replicas store the same value and have the same digest.</desc>
+<defs></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Each replica reads its own clock</text>
+<rect x="20" y="48" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="55" y="77" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r1</text>
+<rect x="102" y="48" width="226" height="48" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="215" y="68" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 1000000</text>
+<text x="215" y="86" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest 87d35c84</text>
+<rect x="20" y="110" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="55" y="139" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r2</text>
+<rect x="102" y="110" width="226" height="48" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="215" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 1000003</text>
+<text x="215" y="148" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest 2d58098e</text>
+<rect x="20" y="172" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="55" y="201" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r3</text>
+<rect x="102" y="172" width="226" height="48" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="215" y="192" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 999998</text>
+<text x="215" y="210" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest c9a7bdaa</text>
+<text x="392" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">The leader stamps the entry once</text>
+<rect x="392" y="48" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="427" y="77" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r1</text>
+<rect x="474" y="48" width="226" height="48" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="587" y="68" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 1000000</text>
+<text x="587" y="86" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest 87d35c84</text>
+<rect x="392" y="110" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="427" y="139" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r2</text>
+<rect x="474" y="110" width="226" height="48" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="587" y="130" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 1000000</text>
+<text x="587" y="148" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest 87d35c84</text>
+<rect x="392" y="172" width="70" height="48" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="427" y="201" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">r3</text>
+<rect x="474" y="172" width="226" height="48" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="587" y="192" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">created_at = 1000000</text>
+<text x="587" y="210" font-size="13" text-anchor="middle" style="fill:var(--muted)">digest 87d35c84</text>
+<text x="20" y="252" font-size="13" text-anchor="start" style="fill:var(--fg)">Clocks differ by a few milliseconds, so one command writes a different value on each machine.</text>
+<text x="20" y="274" font-size="13" text-anchor="start" style="fill:var(--fg)">Fix: whatever varies (time, randomness) is chosen once, by the leader, and put in the log entry.</text>
+<text x="20" y="300" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: clock offsets of 0, +3 and -2 ms.</text>
+</svg>

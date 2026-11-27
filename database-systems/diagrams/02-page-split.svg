@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t d">
+<title id="t">A full leaf page splits in two and the parent gains a key</title>
+<desc id="d">Left: a leaf page holding 10, 20, 30 and 40 is full when the key 25 arrives. Right: the page has split into a page with 10, 20 and 25 and a new page with 30 and 40. The parent page gained the key 30 and a second downlink.</desc>
+<defs><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--accent)"/></marker><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="175" y="28" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Before: no room for 25</text>
+<text x="545" y="28" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">After: split, then insert</text>
+<rect x="75" y="60" width="200" height="52" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="175" y="82" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">parent page</text>
+<text x="175" y="100" font-size="13" text-anchor="middle" style="fill:var(--muted)">one downlink</text>
+<line x1="175" y1="112" x2="175" y2="170" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="55" y="170" width="200" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.06"/>
+<rect x="63" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="86" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">10</text>
+<rect x="109" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="132" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">20</text>
+<rect x="155" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="178" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">30</text>
+<rect x="201" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="224" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">40</text>
+<text x="175" y="258" font-size="13" text-anchor="middle" style="fill:var(--muted)">full (4 of 4 slots)</text>
+<text x="175" y="150" font-size="13" text-anchor="middle" style="fill:var(--fg)"></text>
+<rect x="30" y="300" width="100" height="40" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="80" y="325" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">insert 25</text>
+<line x1="80" y1="300" x2="90" y2="234" style="stroke:var(--accent);stroke-width:2.5" marker-end="url(#ah-accent)"/>
+<rect x="405" y="60" width="280" height="52" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="545" y="82" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">parent page</text>
+<text x="545" y="100" font-size="13" text-anchor="middle" style="fill:var(--muted)">two downlinks, new key 30</text>
+<line x1="470" y1="112" x2="430" y2="170" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="620" y1="112" x2="640" y2="170" style="stroke:var(--accent);stroke-width:2.5" marker-end="url(#ah-accent)"/>
+<rect x="372" y="170" width="154" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.06"/>
+<rect x="380" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="403" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">10</text>
+<rect x="426" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="449" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">20</text>
+<rect x="472" y="181" width="46" height="40" rx="4" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.28"/>
+<text x="495" y="206" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">25</text>
+<rect x="572" y="170" width="108" height="62" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<rect x="580" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="603" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">30</text>
+<rect x="626" y="181" width="46" height="40" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="649" y="206" font-size="14" text-anchor="middle" style="fill:var(--fg)">40</text>
+<text x="450" y="258" font-size="13" text-anchor="middle" style="fill:var(--muted)">half of the keys</text>
+<text x="640" y="258" font-size="13" text-anchor="middle" style="fill:var(--muted)">new page</text>
+<text x="360" y="372" font-size="14" text-anchor="middle" style="fill:var(--fg)">One split: a new page, a rewritten old page and a changed parent.</text>
+<text x="360" y="398" font-size="13" text-anchor="middle" style="fill:var(--muted)">Real pages hold about 400 entries. Inserting 200,000 ascending keys caused 547 splits,</text>
+<text x="360" y="418" font-size="13" text-anchor="middle" style="fill:var(--muted)">about one per 365 inserts. If the parent fills up, it splits in the same way.</text>
+<text x="360" y="438" font-size="13" text-anchor="middle" style="fill:var(--muted)">A split of the root adds one level to the tree.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">A DDL command waiting on an open transaction: plain DETACH and DETACH CONCURRENTLY</title>
+<desc id="d">Two panels, each with three lanes. Lane A is a transaction that has read the table and stays open. Lane B is the DDL command, which has to wait for A. Lane C is a new reader. With plain DETACH PARTITION, B waits for an exclusive lock and the new reader C queues behind B and times out after 500 milliseconds. With DETACH PARTITION CONCURRENTLY, B waits for A without blocking anyone, and the new reader C is answered at once. When A ends, B finishes.</desc>
+<defs></defs>
+<text x="175" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">plain DETACH PARTITION</text>
+<text x="10" y="50" font-size="13" text-anchor="start" style="fill:var(--muted)">A  open transaction</text>
+<text x="10" y="124" font-size="13" text-anchor="start" style="fill:var(--muted)">B  DDL command</text>
+<text x="10" y="198" font-size="13" text-anchor="start" style="fill:var(--muted)">C  new reader</text>
+<rect x="10" y="60" width="320" height="36" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="170" y="82.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">has read the table; stays open</text>
+<rect x="10" y="134" width="320" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="170" y="156.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">waits for an exclusive lock</text>
+<rect x="10" y="208" width="180" height="36" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="100" y="230.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">queued behind B</text>
+<line x1="202" y1="218" x2="218" y2="234" style="stroke:var(--c5);stroke-width:3"/>
+<line x1="202" y1="234" x2="218" y2="218" style="stroke:var(--c5);stroke-width:3"/>
+<text x="225" y="231" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">timed out</text>
+<text x="175" y="276" font-size="13" text-anchor="middle" style="fill:var(--muted)">A ends: B finishes</text>
+<text x="545" y="24" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">DETACH ... CONCURRENTLY</text>
+<text x="380" y="50" font-size="13" text-anchor="start" style="fill:var(--muted)">A  open transaction</text>
+<text x="380" y="124" font-size="13" text-anchor="start" style="fill:var(--muted)">B  DDL command</text>
+<text x="380" y="198" font-size="13" text-anchor="start" style="fill:var(--muted)">C  new reader</text>
+<rect x="380" y="60" width="320" height="36" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.16"/>
+<text x="540" y="82.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">has read the table; stays open</text>
+<rect x="380" y="134" width="320" height="36" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="540" y="156.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">waits for A</text>
+<rect x="380" y="208" width="180" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="470" y="230.5" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">answered at once</text>
+<text x="545" y="276" font-size="13" text-anchor="middle" style="fill:var(--muted)">A ends: B finishes</text>
+<rect x="10" y="300" width="340" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="180" y="331" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">every later query waits</text>
+<text x="180" y="349" font-size="13" text-anchor="middle" style="fill:var(--muted)">the lock queue is first come, first served</text>
+<rect x="380" y="300" width="330" height="70" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="545" y="331" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">readers carry on</text>
+<text x="545" y="349" font-size="13" text-anchor="middle" style="fill:var(--muted)">only A has to finish first</text>
+<text x="360" y="392" font-size="13" text-anchor="middle" style="fill:var(--muted)">Schematic of one run (the block's output: waited, then answered). Time runs left to right.</text>
+</svg>

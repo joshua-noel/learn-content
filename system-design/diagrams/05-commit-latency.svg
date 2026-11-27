@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Commit waits for the second-fastest follower</title>
+<desc id="d">One sample draw of four follower acknowledgment times in milliseconds: 2.1, 4.3, 5.1 and 14.9. A commit needs the leader plus two followers, so it commits at 4.3 milliseconds. Waiting for all four would take 14.9 milliseconds.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">One sample: follower acknowledgment times (ms), 5-server cluster</text>
+<text x="20" y="79" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">F1</text>
+<rect x="70" y="61" width="78.92617449664431" height="28" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="700" y="82" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">2.1 ms</text>
+<text x="20" y="127" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">F2</text>
+<rect x="70" y="109" width="161.61073825503357" height="28" rx="4" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="700" y="130" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">4.3 ms</text>
+<text x="20" y="175" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">F3</text>
+<rect x="70" y="157" width="191.67785234899327" height="28" rx="4" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="700" y="178" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">5.1 ms</text>
+<text x="20" y="223" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">F4</text>
+<rect x="70" y="205" width="560.0" height="28" rx="4" style="fill:var(--muted);stroke:var(--muted);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="700" y="226" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">14.9 ms</text>
+<line x1="231.61073825503357" y1="50" x2="231.61073825503357" y2="255" style="stroke:var(--c6);stroke-width:3"/>
+<text x="239.61073825503357" y="278" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c6)">commit at 4.3 ms: leader + 2 follower acks</text>
+<line x1="630.0" y1="50" x2="630.0" y2="255" style="stroke:var(--c5);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="630.0" y="302" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--c5)">wait for all four: 14.9 ms</text>
+</svg>

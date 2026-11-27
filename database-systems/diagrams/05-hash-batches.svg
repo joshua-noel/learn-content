@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">The same hash join at four work_mem settings</title>
+<desc id="d">Four horizontal bars, one per work_mem setting. Execution time falls from 5,346 milliseconds with 128 batches at 64 kilobytes to 172 milliseconds with one batch at 16 megabytes. The 64 kilobyte bar is highlighted.</desc>
+<defs></defs>
+<text x="20" y="56" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">work_mem 64 kB</text>
+<rect x="230" y="34" width="260" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<rect x="227" y="31" width="266" height="40" rx="4" style="fill:none;stroke:var(--accent);stroke-width:2.5"/>
+<text x="502" y="57" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">5,346 ms, 128 batches</text>
+<text x="20" y="116" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">work_mem 1 MB</text>
+<rect x="230" y="94" width="26.2411" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="268.241" y="117" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">540 ms, 8 batches</text>
+<text x="20" y="176" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">work_mem 4 MB (default)</text>
+<rect x="230" y="154" width="12.1271" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="254.127" y="177" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">249 ms, 2 batches</text>
+<text x="20" y="236" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">work_mem 16 MB</text>
+<rect x="230" y="214" width="8.35473" height="34" rx="2" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="250.355" y="237" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">172 ms, 1 batch</text>
+<text x="360" y="270" font-size="13" text-anchor="middle" style="fill:var(--muted)">Same query; only the memory limit changes. The estimated cost is the same</text>
+<text x="360" y="288" font-size="13" text-anchor="middle" style="fill:var(--muted)">except at 16 MB. One run, PostgreSQL 16.2.</text>
+</svg>

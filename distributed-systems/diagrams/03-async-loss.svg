@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t d">
+<title id="t">Acknowledging before replicating loses acknowledged writes at a crash; waiting costs ack delay</title>
+<desc id="d">For three acknowledgment policies, two groups of bars. Left: acknowledged writes lost when the primary crashes, in a seeded simulation of 1000 writes a second and a 5 millisecond mean replication lag: about 4.9 on average for asynchronous replication and none for the two synchronous policies. Right: the mean ack delay, 0 for asynchronous, 5 ms waiting for one backup, and 2.5 ms waiting for the faster of two backups.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Acknowledged writes lost at a crash (mean)</text>
+<text x="390" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Extra wait for the ack (mean, ms)</text>
+<text x="20" y="72" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">async</text>
+<rect x="20" y="82" width="146.4" height="22" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="174.4" y="99" font-size="13" text-anchor="start" style="fill:var(--fg)">4.88   (p99 10, max 14)</text>
+<text x="390" y="72" font-size="13" text-anchor="start" style="fill:var(--fg)"></text>
+<rect x="390" y="82" width="2" height="22" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="400" y="99" font-size="13" text-anchor="start" style="fill:var(--fg)">0.00   (p99 0)</text>
+<text x="20" y="148" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">sync one backup</text>
+<rect x="20" y="158" width="2" height="22" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="175" font-size="13" text-anchor="start" style="fill:var(--fg)">0.00   (p99 0, max 0)</text>
+<text x="390" y="148" font-size="13" text-anchor="start" style="fill:var(--fg)"></text>
+<rect x="390" y="158" width="150" height="22" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="548" y="175" font-size="13" text-anchor="start" style="fill:var(--fg)">5.00   (p99 23)</text>
+<text x="20" y="224" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">majority of 3</text>
+<rect x="20" y="234" width="2" height="22" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="30" y="251" font-size="13" text-anchor="start" style="fill:var(--fg)">0.00   (p99 0, max 0)</text>
+<text x="390" y="224" font-size="13" text-anchor="start" style="fill:var(--fg)"></text>
+<rect x="390" y="234" width="75" height="22" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="473" y="251" font-size="13" text-anchor="start" style="fill:var(--fg)">2.50   (p99 11.5)</text>
+<text x="20" y="296" font-size="13" text-anchor="start" style="fill:var(--muted)">My simulation: 1,000 writes a second; a backup gets each write 5 ms later on average;</text>
+<text x="20" y="314" font-size="13" text-anchor="start" style="fill:var(--muted)">2,000 crashes, seed 4. Lost = acknowledged, but on no backup at the crash instant.</text>
+<text x="20" y="332" font-size="13" text-anchor="start" style="fill:var(--muted)">Expected loss for async: rate times mean lag = 1000 x 0.005 = 5 writes.</text>
+</svg>

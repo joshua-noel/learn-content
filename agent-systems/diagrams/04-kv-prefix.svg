@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui, sans-serif">
+  <title>Why only a prefix can be reused</title>
+  <desc>Two rows of six tokens. In the top row only the last token changes: the stored keys and values of the first five tokens are reused and only the last is recomputed. In the bottom row the first token changes: every later token's keys and values depend on it, so all six are recomputed. Reused entries use the durable-state color; recomputed work uses the alert color.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <text x="158.0" y="78.0" text-anchor="end" font-size="14" font-weight="700" fill="currentColor">last token changes</text>
+  <rect x="168.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="204.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 1</text>
+  <text x="204.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">reuse</text>
+  <rect x="250.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="286.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 2</text>
+  <text x="286.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">reuse</text>
+  <rect x="332.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="368.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 3</text>
+  <text x="368.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">reuse</text>
+  <rect x="414.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="450.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 4</text>
+  <text x="450.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">reuse</text>
+  <rect x="496.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c5)" stroke-width="3"/>
+  <text x="532.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 5</text>
+  <text x="532.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">reuse</text>
+  <rect x="578.0" y="40.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="614.0" y="66.0" text-anchor="middle" font-size="14" fill="currentColor">token 6</text>
+  <text x="614.0" y="85.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <text x="409.0" y="128.0" text-anchor="middle" font-size="13" fill="var(--muted)">each token's keys and values read every token before it</text>
+  <text x="158.0" y="228.0" text-anchor="end" font-size="14" font-weight="700" fill="currentColor">first token changes</text>
+  <rect x="168.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="204.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 1</text>
+  <text x="204.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <rect x="250.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="286.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 2</text>
+  <text x="286.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <rect x="332.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="368.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 3</text>
+  <text x="368.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <rect x="414.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="450.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 4</text>
+  <text x="450.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <rect x="496.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="532.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 5</text>
+  <text x="532.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <rect x="578.0" y="190.0" width="72.0" height="56.0" rx="6" fill="var(--surface)" stroke="var(--c6)" stroke-width="3"/>
+  <text x="614.0" y="216.0" text-anchor="middle" font-size="14" fill="currentColor">token 6</text>
+  <text x="614.0" y="235.0" text-anchor="middle" font-size="13" fill="var(--muted)">recompute</text>
+  <text x="409.0" y="278.0" text-anchor="middle" font-size="13" fill="var(--muted)">each token's keys and values read every token before it</text>
+  <text x="360.0" y="318.0" text-anchor="middle" font-size="14" fill="currentColor">A change reaches everything after it, never anything before it.</text>
+</svg>

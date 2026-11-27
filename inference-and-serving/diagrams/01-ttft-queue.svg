@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="system-ui, sans-serif">
+  <title>Mean queueing delay against utilization</title>
+  <desc>A curve of the mean wait before a prefill starts, in milliseconds, against utilization of the GPU from 0 to 0.95, for prefills of 53 milliseconds arriving at random. The curve is flat near zero and then turns steeply upward. Four simulated points sit on it: 9.7 milliseconds at 0.27 utilization, 30.5 at 0.53, 106 at 0.80 and 367 at 0.93.</desc>
+  <line x1="80.0" y1="300.0" x2="690.0" y2="300.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="80.0" y1="300.0" x2="80.0" y2="40.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="80.0" y1="300.0" x2="80.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="80.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">0</text>
+  <line x1="240.5" y1="300.0" x2="240.5" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="240.5" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">0.25</text>
+  <line x1="401.1" y1="300.0" x2="401.1" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="401.1" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">0.5</text>
+  <line x1="561.6" y1="300.0" x2="561.6" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="561.6" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">0.75</text>
+  <line x1="690.0" y1="300.0" x2="690.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="690.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">0.95</text>
+  <line x1="75.0" y1="300.0" x2="80.0" y2="300.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="305.0" text-anchor="end" font-size="13" fill="currentColor">0</text>
+  <line x1="75.0" y1="250.0" x2="80.0" y2="250.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="255.0" text-anchor="end" font-size="13" fill="currentColor">100</text>
+  <line x1="75.0" y1="200.0" x2="80.0" y2="200.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="205.0" text-anchor="end" font-size="13" fill="currentColor">200</text>
+  <line x1="75.0" y1="150.0" x2="80.0" y2="150.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="155.0" text-anchor="end" font-size="13" fill="currentColor">300</text>
+  <line x1="75.0" y1="100.0" x2="80.0" y2="100.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="105.0" text-anchor="end" font-size="13" fill="currentColor">400</text>
+  <line x1="75.0" y1="50.0" x2="80.0" y2="50.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="71.0" y="55.0" text-anchor="end" font-size="13" fill="currentColor">500</text>
+  <text x="385.0" y="348.0" text-anchor="middle" font-size="14" fill="currentColor">Utilization of the GPU (arrival rate x 53.3 ms)</text>
+  <text x="24.0" y="170.0" text-anchor="middle" font-size="14" fill="currentColor">ms</text>
+  <path d="M80.0 300.0 L83.2 299.9 L86.4 299.9 L89.6 299.8 L92.8 299.7 L96.1 299.7 L99.3 299.6 L102.5 299.5 L105.7 299.4 L108.9 299.4 L112.1 299.3 L115.3 299.2 L118.5 299.1 L121.7 299.1 L124.9 299.0 L128.2 298.9 L131.4 298.8 L134.6 298.8 L137.8 298.7 L141.0 298.6 L144.2 298.5 L147.4 298.4 L150.6 298.4 L153.8 298.3 L157.1 298.2 L160.3 298.1 L163.5 298.0 L166.7 297.9 L169.9 297.8 L173.1 297.7 L176.3 297.6 L179.5 297.6 L182.7 297.5 L185.9 297.4 L189.2 297.3 L192.4 297.2 L195.6 297.1 L198.8 297.0 L202.0 296.9 L205.2 296.8 L208.4 296.7 L211.6 296.6 L214.8 296.5 L218.1 296.3 L221.3 296.2 L224.5 296.1 L227.7 296.0 L230.9 295.9 L234.1 295.8 L237.3 295.7 L240.5 295.6 L243.7 295.4 L246.9 295.3 L250.2 295.2 L253.4 295.1 L256.6 294.9 L259.8 294.8 L263.0 294.7 L266.2 294.6 L269.4 294.4 L272.6 294.3 L275.8 294.1 L279.1 294.0 L282.3 293.9 L285.5 293.7 L288.7 293.6 L291.9 293.4 L295.1 293.3 L298.3 293.1 L301.5 293.0 L304.7 292.8 L307.9 292.7 L311.2 292.5 L314.4 292.3 L317.6 292.2 L320.8 292.0 L324.0 291.8 L327.2 291.7 L330.4 291.5 L333.6 291.3 L336.8 291.1 L340.1 290.9 L343.3 290.7 L346.5 290.5 L349.7 290.3 L352.9 290.1 L356.1 289.9 L359.3 289.7 L362.5 289.5 L365.7 289.3 L368.9 289.1 L372.2 288.9 L375.4 288.6 L378.6 288.4 L381.8 288.2 L385.0 287.9 L388.2 287.7 L391.4 287.4 L394.6 287.2 L397.8 286.9 L401.1 286.7 L404.3 286.4 L407.5 286.1 L410.7 285.8 L413.9 285.6 L417.1 285.3 L420.3 285.0 L423.5 284.7 L426.7 284.3 L429.9 284.0 L433.2 283.7 L436.4 283.4 L439.6 283.0 L442.8 282.7 L446.0 282.3 L449.2 282.0 L452.4 281.6 L455.6 281.2 L458.8 280.8 L462.1 280.4 L465.3 280.0 L468.5 279.6 L471.7 279.1 L474.9 278.7 L478.1 278.2 L481.3 277.8 L484.5 277.3 L487.7 276.8 L490.9 276.3 L494.2 275.8 L497.4 275.2 L500.6 274.7 L503.8 274.1 L507.0 273.5 L510.2 272.9 L513.4 272.3 L516.6 271.7 L519.8 271.0 L523.1 270.3 L526.3 269.6 L529.5 268.9 L532.7 268.1 L535.9 267.4 L539.1 266.5 L542.3 265.7 L545.5 264.8 L548.7 264.0 L551.9 263.0 L555.2 262.1 L558.4 261.0 L561.6 260.0 L564.8 258.9 L568.0 257.8 L571.2 256.6 L574.4 255.4 L577.6 254.1 L580.8 252.7 L584.1 251.3 L587.3 249.8 L590.5 248.3 L593.7 246.7 L596.9 245.0 L600.1 243.2 L603.3 241.3 L606.5 239.3 L609.7 237.1 L612.9 234.9 L616.2 232.5 L619.4 230.0 L622.6 227.3 L625.8 224.4 L629.0 221.4 L632.2 218.1 L635.4 214.6 L638.6 210.8 L641.8 206.7 L645.1 202.2 L648.3 197.4 L651.5 192.1 L654.7 186.3 L657.9 180.0 L661.1 173.0 L664.3 165.2 L667.5 156.5 L670.7 146.7 L673.9 135.6 L677.2 122.9 L680.4 108.2 L683.6 91.1 L686.8 70.9 L690.0 46.7" fill="none" stroke="var(--c6)" stroke-width="3"/>
+  <circle cx="251.2" cy="295.1" r="5" fill="var(--accent)" stroke="var(--fg)" stroke-width="1.5"/>
+  <circle cx="422.5" cy="284.8" r="5" fill="var(--accent)" stroke="var(--fg)" stroke-width="1.5"/>
+  <circle cx="593.7" cy="247.2" r="5" fill="var(--accent)" stroke="var(--fg)" stroke-width="1.5"/>
+  <circle cx="679.3" cy="116.3" r="5" fill="var(--accent)" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="263.2" y="281.1" text-anchor="start" font-size="13" fill="currentColor">5 per second: 10 ms</text>
+  <text x="416.5" y="254.8" text-anchor="end" font-size="13" fill="currentColor">10 per second: 31 ms</text>
+  <text x="581.7" y="235.2" text-anchor="end" font-size="13" fill="currentColor">15 per second: 106 ms</text>
+  <text x="667.3" y="120.3" text-anchor="end" font-size="13" fill="currentColor">17.5 per second: 367 ms</text>
+  <text x="94.0" y="46.0" text-anchor="start" font-size="13" font-weight="600" fill="currentColor">From 10 to 17.5 per second: load x1.75, wait x12</text>
+</svg>

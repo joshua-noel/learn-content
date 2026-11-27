@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" font-family="sans-serif">
+<title>Bytes per parameter during training</title>
+<desc>Two accountings of training memory per parameter. With a 16-bit copy of weights and gradients plus 32-bit optimizer state the total is 12 bytes. With an extra 32-bit master copy of the weights it is 16 bytes. Optimizer state is the largest part.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="20" y="64" font-size="15" text-anchor="start" fill="currentColor">bf16 weights + fp32 Adam</text>
+<rect x="250" y="40" width="48" height="38" rx="3" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="2"/>
+<text x="274" y="65" font-size="14" text-anchor="middle" fill="currentColor">w 2</text>
+<rect x="298" y="40" width="48" height="38" rx="3" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="2"/>
+<text x="322" y="65" font-size="14" text-anchor="middle" fill="currentColor">g 2</text>
+<rect x="346" y="40" width="96" height="38" rx="3" fill="var(--c4)" fill-opacity="0.3" stroke="var(--c4)" stroke-width="2"/>
+<text x="394" y="65" font-size="14" text-anchor="middle" fill="currentColor">m 4</text>
+<rect x="442" y="40" width="96" height="38" rx="3" fill="var(--c4)" fill-opacity="0.3" stroke="var(--c4)" stroke-width="2"/>
+<text x="490" y="65" font-size="14" text-anchor="middle" fill="currentColor">v 4</text>
+<text x="548" y="65" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">12 bytes</text>
+<text x="20" y="124" font-size="15" text-anchor="start" fill="currentColor">plus fp32 master weights</text>
+<rect x="250" y="100" width="48" height="38" rx="3" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="2"/>
+<text x="274" y="125" font-size="14" text-anchor="middle" fill="currentColor">w 2</text>
+<rect x="298" y="100" width="48" height="38" rx="3" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="2"/>
+<text x="322" y="125" font-size="14" text-anchor="middle" fill="currentColor">g 2</text>
+<rect x="346" y="100" width="96" height="38" rx="3" fill="var(--c4)" fill-opacity="0.3" stroke="var(--c4)" stroke-width="2"/>
+<text x="394" y="125" font-size="14" text-anchor="middle" fill="currentColor">m 4</text>
+<rect x="442" y="100" width="96" height="38" rx="3" fill="var(--c4)" fill-opacity="0.3" stroke="var(--c4)" stroke-width="2"/>
+<text x="490" y="125" font-size="14" text-anchor="middle" fill="currentColor">v 4</text>
+<rect x="538" y="100" width="96" height="38" rx="3" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="2"/>
+<text x="586" y="125" font-size="14" text-anchor="middle" fill="currentColor">master 4</text>
+<text x="644" y="125" font-size="15" text-anchor="start" fill="currentColor" font-weight="bold">16 bytes</text>
+<text x="20" y="185" font-size="14" text-anchor="start" fill="var(--muted)">w = weights, g = gradients, m and v = Adam moments, master = fp32 weights.</text>
+<text x="20" y="215" font-size="14" text-anchor="start" fill="var(--muted)">Row 1: CS336 lecture accounting. Row 2: ZeRO paper accounting (2 + 2 + K, K = 12).</text>
+<text x="20" y="260" font-size="15" text-anchor="start" fill="currentColor">A 7.5B-parameter model: 12 bytes → 90 GB, 16 bytes → 120 GB, before activations.</text>
+</svg>

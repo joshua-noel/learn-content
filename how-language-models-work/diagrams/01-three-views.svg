@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">One sentence, three views</title>
+<desc id="d">The text Hello world. as 12 characters, as 3 tokens, and as 3 integer ids. The model receives only the ids.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10" y="57" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Characters</text>
+<rect x="150" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="170" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">H</text>
+<rect x="194" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="214" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">e</text>
+<rect x="238" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="258" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="282" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="302" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="326" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="346" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="370" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="390" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣</text>
+<rect x="414" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="434" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">w</text>
+<rect x="458" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="478" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">o</text>
+<rect x="502" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="522" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">r</text>
+<rect x="546" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="566" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">l</text>
+<rect x="590" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="610" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">d</text>
+<rect x="634" y="30" width="40" height="40" rx="4" fill="var(--muted)" fill-opacity="0.12" stroke="var(--border)" stroke-width="1.5"/>
+<text x="654" y="55.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">.</text>
+<text x="412" y="96" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">12 characters (12 bytes in UTF-8)</text>
+<text x="10" y="157" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Tokens</text>
+<rect x="150" y="130" width="216" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="258" y="155.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">Hello</text>
+<text x="258" y="208" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">9906</text>
+<rect x="370" y="130" width="260" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="500" y="155.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣world</text>
+<text x="500" y="208" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">1917</text>
+<rect x="634" y="130" width="40" height="40" rx="4" fill="var(--c3)" fill-opacity="0.3" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="654" y="155.44" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">.</text>
+<text x="654" y="208" font-size="16" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">13</text>
+<text x="10" y="212" font-size="16" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Ids</text>
+<text x="412" y="242" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">3 tokens, 3 ids: this is all the model receives</text>
+<text x="10" y="285" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Ids from the cl100k_base vocabulary. A space belongs to the token that follows it (␣ marks a space).</text>
+</svg>

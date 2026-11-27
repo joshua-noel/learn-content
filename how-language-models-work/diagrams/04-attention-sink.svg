@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Share of attention that goes to the first token, by layer</title>
+<desc id="d">Bar chart for GPT-2 small on a 12-token sentence that starts with the end-of-text token. The share of attention given to that first token, averaged over heads and over the later tokens, is 0.31 in layer 0 and between 0.57 and 0.84 in layers 3 to 11. If attention were spread evenly it would be about 0.19.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="290" x2="700" y2="290" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="40" x2="70" y2="290" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="64" y1="290" x2="70" y2="290" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="295" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="64" y1="227.5" x2="70" y2="227.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="232.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0.25</text>
+<line x1="64" y1="165" x2="70" y2="165" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="170" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0.5</text>
+<line x1="64" y1="102.5" x2="70" y2="102.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="107.5" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">0.75</text>
+<line x1="64" y1="40" x2="70" y2="40" stroke="var(--border)" stroke-width="1.5"/>
+<text x="60" y="45" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1</text>
+<rect x="87.0769" y="212.93" width="34" height="77.0697" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="104.077" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">0</text>
+<text x="104.077" y="206.93" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.31</text>
+<rect x="138.154" y="179.345" width="34" height="110.655" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="155.154" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1</text>
+<text x="155.154" y="173.345" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.44</text>
+<rect x="189.231" y="199.107" width="34" height="90.8933" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="206.231" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">2</text>
+<text x="206.231" y="193.107" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.36</text>
+<rect x="240.308" y="146.367" width="34" height="143.633" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="257.308" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">3</text>
+<text x="257.308" y="140.367" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.57</text>
+<rect x="291.385" y="147.059" width="34" height="142.941" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="308.385" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">4</text>
+<text x="308.385" y="141.059" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.57</text>
+<rect x="342.462" y="113.424" width="34" height="176.576" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="359.462" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">5</text>
+<text x="359.462" y="107.424" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.71</text>
+<rect x="393.538" y="114.791" width="34" height="175.209" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="410.538" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">6</text>
+<text x="410.538" y="108.791" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.70</text>
+<rect x="444.615" y="89.7815" width="34" height="200.218" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="461.615" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">7</text>
+<text x="461.615" y="83.7815" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.80</text>
+<rect x="495.692" y="103.589" width="34" height="186.411" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="512.692" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">8</text>
+<text x="512.692" y="97.5886" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.75</text>
+<rect x="546.769" y="85.1311" width="34" height="204.869" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="563.769" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">9</text>
+<text x="563.769" y="79.1311" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.82</text>
+<rect x="597.846" y="80.1" width="34" height="209.9" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="614.846" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">10</text>
+<text x="614.846" y="74.1" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.84</text>
+<rect x="648.923" y="119.446" width="34" height="170.554" rx="3" fill="var(--c5)" fill-opacity="0.5" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="665.923" y="312" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">11</text>
+<text x="665.923" y="113.446" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">0.68</text>
+<line x1="70" y1="242.2" x2="700" y2="242.2" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="700" y="236.2" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--accent)" font-weight="600">even spread: 0.19</text>
+<text x="700" y="338" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">layer (counted from 0)</text>
+<text x="10" y="28" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Mean attention weight on the first token</text>
+</svg>

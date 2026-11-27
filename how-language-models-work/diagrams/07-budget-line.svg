@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t d">
+<title id="t">Same compute, different splits</title>
+<desc id="d">A log-log chart of training tokens against parameters. A diagonal line marks 5.76e23 FLOPs, the budget of Gopher and Chinchilla, and another marks 3.8e25 FLOPs, Llama 3 405B. GPT-3 at 175 billion parameters and 300 billion tokens and Gopher at 280 billion and 300 billion sit low on the chart. Chinchilla at 70 billion and 1.4 trillion tokens sits high on the same line as Gopher. Llama 3 405B at 405 billion and 15.6 trillion tokens sits on the larger budget line. A dashed ray marks 20 tokens per parameter.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="354" x2="690" y2="354" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="24" x2="70" y2="354" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="131.399" y1="354" x2="131.399" y2="359" stroke="var(--border)" stroke-width="1.5"/>
+<text x="131.399" y="376" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">30B</text>
+<line x1="313.715" y1="354" x2="313.715" y2="359" stroke="var(--border)" stroke-width="1.5"/>
+<text x="313.715" y="376" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">100B</text>
+<line x1="480.076" y1="354" x2="480.076" y2="359" stroke="var(--border)" stroke-width="1.5"/>
+<text x="480.076" y="376" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">300B</text>
+<line x1="662.391" y1="354" x2="662.391" y2="359" stroke="var(--border)" stroke-width="1.5"/>
+<text x="662.391" y="376" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1T</text>
+<line x1="65" y1="354" x2="70" y2="354" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="359" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">100B</text>
+<line x1="65" y1="244" x2="70" y2="244" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="249" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">1T</text>
+<line x1="65" y1="134" x2="70" y2="134" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="139" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">10T</text>
+<line x1="65" y1="24" x2="70" y2="24" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="29" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">100T</text>
+<text x="380" y="398" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">parameters N</text>
+<text x="10" y="16" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">training tokens D</text>
+<path d="M 84.4327 173.617 L 99.2425 178.289 L 114.052 182.961 L 128.862 187.633 L 143.672 192.305 L 158.482 196.977 L 173.291 201.65 L 188.101 206.322 L 202.911 210.994 L 217.721 215.666 L 232.531 220.338 L 247.34 225.011 L 262.15 229.683 L 276.96 234.355 L 291.77 239.027 L 306.579 243.699 L 321.389 248.371 L 336.199 253.044 L 351.009 257.716 L 365.819 262.388 L 380.628 267.06 L 395.438 271.732 L 410.248 276.404 L 425.058 281.077 L 439.867 285.749 L 454.677 290.421 L 469.487 295.093 L 484.297 299.765 L 499.107 304.437 L 513.916 309.11 L 528.726 313.782 L 543.536 318.454 L 558.346 323.126 L 573.156 327.798 L 587.965 332.47 L 602.775 337.143 L 617.585 341.815 L 632.395 346.487 L 647.204 351.159 L 662.014 355.831 L 676.824 360.503" stroke="var(--c4)" stroke-width="2" fill="none"/>
+<text x="97.1639" y="167.74" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c4)">5.76e23 FLOPs</text>
+<path d="M 446.285 87.6437 L 452.049 89.4619 L 457.812 91.2802 L 463.576 93.0984 L 469.339 94.9167 L 475.103 96.7349 L 480.866 98.5532 L 486.63 100.371 L 492.393 102.19 L 498.157 104.008 L 503.92 105.826 L 509.684 107.644 L 515.447 109.463 L 521.21 111.281 L 526.974 113.099 L 532.737 114.917 L 538.501 116.736 L 544.264 118.554 L 550.028 120.372 L 555.791 122.19 L 561.555 124.009 L 567.318 125.827 L 573.082 127.645 L 578.845 129.463 L 584.609 131.282 L 590.372 133.1 L 596.135 134.918 L 601.899 136.736 L 607.662 138.555 L 613.426 140.373 L 619.189 142.191 L 624.953 144.009 L 630.716 145.828 L 636.48 147.646 L 642.243 149.464 L 648.007 151.282 L 653.77 153.101 L 659.534 154.919 L 665.297 156.737 L 671.061 158.555 L 676.824 160.374" stroke="var(--c4)" stroke-width="2" fill="none"/>
+<text x="448.467" y="79.5938" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c4)">3.8e25 FLOPs</text>
+<path d="M 84.4327 283.22 L 452.467 167.113" stroke="var(--muted)" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<text x="136.364" y="258.837" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">20 tokens per parameter</text>
+<circle cx="398.456" cy="301.517" r="7" fill="var(--c4)" fill-opacity="0.9" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="392.456" y="323.517" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor">GPT-3</text>
+<circle cx="469.628" cy="301.517" r="7" fill="var(--c4)" fill-opacity="0.9" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="479.628" y="323.517" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Gopher</text>
+<circle cx="259.704" cy="227.926" r="7" fill="var(--accent)" fill-opacity="0.9" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="269.704" y="217.926" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Chinchilla</text>
+<circle cx="525.52" cy="112.756" r="7" fill="var(--c4)" fill-opacity="0.9" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="513.52" y="136.756" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="currentColor">Llama 3 405B</text>
+<text x="10" y="438" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Compute C is about 6 N D, so equal-compute splits lie on a diagonal. Points: reported parameters and tokens.</text>
+</svg>

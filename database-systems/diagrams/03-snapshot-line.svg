@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Reading a snapshot: xmin, xmax and the in-progress list</title>
+<desc id="d">A number line of transaction ids. The snapshot is xmin T1, xmax T1 plus 2, in-progress list T1. T2, between xmin and xmax and not in the list, is seen as finished. T1 is in progress. T3, at or above xmax, had not started. Only T2's work is visible.</desc>
+<defs></defs>
+<line x1="40" y1="190" x2="680" y2="190" style="stroke:var(--muted);stroke-width:3"/>
+<rect x="150" y="120" width="360" height="40" rx="6" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="330" y="146" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">snapshot: xmin = T1, xmax = T1+2, in progress = T1</text>
+<line x1="150" y1="182" x2="150" y2="198" style="stroke:var(--muted);stroke-width:3"/>
+<text x="150" y="220" font-size="14" text-anchor="middle" style="fill:var(--fg)">T1</text>
+<line x1="330" y1="182" x2="330" y2="198" style="stroke:var(--muted);stroke-width:3"/>
+<text x="330" y="220" font-size="14" text-anchor="middle" style="fill:var(--fg)">T1+1</text>
+<line x1="510" y1="182" x2="510" y2="198" style="stroke:var(--muted);stroke-width:3"/>
+<text x="510" y="220" font-size="14" text-anchor="middle" style="fill:var(--fg)">T1+2</text>
+<rect x="100" y="250" width="150" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="175" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">T1: in progress</text>
+<text x="175" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">not visible</text>
+<text x="175" y="308" font-size="13" text-anchor="middle" style="fill:var(--muted)">(in the list)</text>
+<rect x="260" y="250" width="150" height="70" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="335" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">T2: finished</text>
+<text x="335" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">visible</text>
+<text x="335" y="308" font-size="13" text-anchor="middle" style="fill:var(--muted)">(committed)</text>
+<rect x="430" y="250" width="160" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="510" y="272" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">T3: not started</text>
+<text x="510" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">not visible</text>
+<text x="510" y="308" font-size="13" text-anchor="middle" style="fill:var(--muted)">(at or above xmax)</text>
+<text x="360" y="350" font-size="13" text-anchor="middle" style="fill:var(--muted)">pg_visible_in_snapshot said False, True, False for T1, T2, T3.</text>
+<text x="360" y="370" font-size="13" text-anchor="middle" style="fill:var(--muted)">Later commits by T1 and T3 do not change this snapshot. Real run on PostgreSQL 16.2.</text>
+<text x="40" y="52" font-size="13" text-anchor="start" style="fill:var(--muted)">Transaction ids increase from left to right</text>
+</svg>

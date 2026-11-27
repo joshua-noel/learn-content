@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" font-family="system-ui, sans-serif">
+  <title>The Rule of Two: pick no more than two of three properties</title>
+  <desc>Three properties of code that handles input: untrustworthy inputs, an unsafe implementation language, and high privilege. Having inputs and an unsafe language means the code must run with low privilege, in a sandbox. Having inputs and high privilege means it must be written in a safe language. Having an unsafe language and high privilege means it may only see trustworthy input. Having all three is the dangerous case, where bugs are typically critical or high severity.</desc>
+  <rect x="12" y="20" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="117" y="44.45" text-anchor="middle" font-size="14" fill="currentColor">Untrustworthy input</text>
+  <text x="117" y="61.65" text-anchor="middle" font-size="13" fill="var(--muted)">files from strangers</text>
+  <rect x="498" y="20" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="603" y="44.45" text-anchor="middle" font-size="14" fill="currentColor">Unsafe language</text>
+  <text x="603" y="61.65" text-anchor="middle" font-size="13" fill="var(--muted)">memory-unsafe code</text>
+  <rect x="255" y="232" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="360" y="256.45" text-anchor="middle" font-size="14" fill="currentColor">High privilege</text>
+  <text x="360" y="273.65" text-anchor="middle" font-size="13" fill="var(--muted)">holds the keys</text>
+  <rect x="255" y="20" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360" y="44.1" text-anchor="middle" font-size="13" fill="currentColor">Inputs + unsafe language</text>
+  <text x="360" y="61" text-anchor="middle" font-size="13" fill="var(--muted)">so: no privilege, sandbox</text>
+  <rect x="40" y="140" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="145" y="164.1" text-anchor="middle" font-size="13" fill="currentColor">Inputs + high privilege</text>
+  <text x="145" y="181" text-anchor="middle" font-size="13" fill="var(--muted)">so: a safe language</text>
+  <rect x="470" y="140" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="575" y="164.1" text-anchor="middle" font-size="13" fill="currentColor">Unsafe + high privilege</text>
+  <text x="575" y="181" text-anchor="middle" font-size="13" fill="var(--muted)">so: trusted input only</text>
+  <rect x="255" y="112" width="210" height="56" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="360" y="136.45" text-anchor="middle" font-size="14" fill="currentColor">All three</text>
+  <text x="360" y="153.65" text-anchor="middle" font-size="13" fill="var(--muted)">Critical or High bugs</text>
+  <line x1="222" y1="48" x2="255" y2="48" stroke="var(--muted)" stroke-width="2"/>
+  <line x1="465" y1="48" x2="498" y2="48" stroke="var(--muted)" stroke-width="2"/>
+  <line x1="117" y1="76" x2="145" y2="140" stroke="var(--muted)" stroke-width="2"/>
+  <line x1="145" y1="196" x2="255" y2="250" stroke="var(--muted)" stroke-width="2"/>
+  <line x1="603" y1="76" x2="575" y2="140" stroke="var(--muted)" stroke-width="2"/>
+  <line x1="575" y1="196" x2="465" y2="250" stroke="var(--muted)" stroke-width="2"/>
+  <text x="12" y="304" text-anchor="start" font-size="13" fill="var(--muted)">A parser of uploads has the first property. Remove one of the other two, or add a wall.</text>
+</svg>

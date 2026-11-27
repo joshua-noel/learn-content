@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" font-family="system-ui, sans-serif">
+  <title>Who can check or open each cryptographic tool</title>
+  <desc>A table of four tools. A hash needs no key and anyone can recompute it; it says nothing about who made the message. A MAC uses one shared secret key; only key holders can create or check it; it shows the message came from a key holder and was not changed. Authenticated encryption uses one shared secret key; only key holders can read the data, and any change is detected. A signature is made with a private key and checked with a public key; anyone with the public key can check it, and only the private key holder could have made it.</desc>
+  <text x="12" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Tool</text>
+  <text x="170" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Key</text>
+  <text x="330" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Who can check it</text>
+  <text x="470" y="24" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">What it promises</text>
+  <line x1="12" y1="36" x2="708" y2="36" stroke="var(--border)" stroke-width="2"/>
+  <text x="12" y="76.9" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Hash</text>
+  <text x="12" y="92" text-anchor="start" font-size="13" fill="var(--muted)">SHA-256</text>
+  <text x="170" y="88.9" text-anchor="start" font-size="14" fill="currentColor">no key</text>
+  <rect x="330" y="52" width="126" height="54" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="393" y="75.45" text-anchor="middle" font-size="14" fill="currentColor">anyone</text>
+  <text x="393" y="92.65" text-anchor="middle" font-size="13" fill="var(--muted)">recomputes it</text>
+  <text x="470" y="80.1" text-anchor="start" font-size="13" fill="currentColor">same input, same fingerprint;</text>
+  <text x="470" y="97" text-anchor="start" font-size="13" fill="currentColor">says nothing about the author</text>
+  <line x1="12" y1="116" x2="708" y2="116" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="148.9" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">MAC</text>
+  <text x="12" y="164" text-anchor="start" font-size="13" fill="var(--muted)">HMAC-SHA-256</text>
+  <text x="170" y="160.9" text-anchor="start" font-size="14" fill="currentColor">shared secret key</text>
+  <rect x="330" y="124" width="126" height="54" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="393" y="147.45" text-anchor="middle" font-size="14" fill="currentColor">key holders</text>
+  <text x="393" y="164.65" text-anchor="middle" font-size="13" fill="var(--muted)">and no one else</text>
+  <text x="470" y="152.1" text-anchor="start" font-size="13" fill="currentColor">it came from a key holder</text>
+  <text x="470" y="169" text-anchor="start" font-size="13" fill="currentColor">and was not changed</text>
+  <line x1="12" y1="188" x2="708" y2="188" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="214.9" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Auth. encryption</text>
+  <text x="12" y="230" text-anchor="start" font-size="13" fill="var(--muted)">AES-GCM,</text>
+  <text x="12" y="246" text-anchor="start" font-size="13" fill="var(--muted)">ChaCha20-Poly1305</text>
+  <text x="170" y="232.9" text-anchor="start" font-size="14" fill="currentColor">shared secret key</text>
+  <rect x="330" y="196" width="126" height="54" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="393" y="219.45" text-anchor="middle" font-size="14" fill="currentColor">key holders</text>
+  <text x="393" y="236.65" text-anchor="middle" font-size="13" fill="var(--muted)">and no one else</text>
+  <text x="470" y="224.1" text-anchor="start" font-size="13" fill="currentColor">only key holders can read it;</text>
+  <text x="470" y="241" text-anchor="start" font-size="13" fill="currentColor">any change is detected</text>
+  <line x1="12" y1="260" x2="708" y2="260" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="292.9" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Signature</text>
+  <text x="12" y="308" text-anchor="start" font-size="13" fill="var(--muted)">Ed25519</text>
+  <text x="170" y="295.8" text-anchor="start" font-size="14" fill="currentColor">private key signs;</text>
+  <text x="170" y="314" text-anchor="start" font-size="14" fill="currentColor">public key checks</text>
+  <rect x="330" y="268" width="126" height="54" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="393" y="291.45" text-anchor="middle" font-size="14" fill="currentColor">anyone</text>
+  <text x="393" y="308.65" text-anchor="middle" font-size="13" fill="var(--muted)">with public key</text>
+  <text x="470" y="296.1" text-anchor="start" font-size="13" fill="currentColor">only the private key holder</text>
+  <text x="470" y="313" text-anchor="start" font-size="13" fill="currentColor">could have signed it</text>
+  <line x1="12" y1="332" x2="708" y2="332" stroke="var(--border)" stroke-width="1"/>
+  <text x="12" y="350" text-anchor="start" font-size="13" fill="var(--muted)">TLS uses all four, plus key agreement, in one handshake.</text>
+</svg>

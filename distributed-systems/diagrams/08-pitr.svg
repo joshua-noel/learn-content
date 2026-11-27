@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Point-in-time recovery: a base backup plus archived log, replayed up to a chosen moment</title>
+<desc id="d">A timeline. A base backup is taken after 100 rows. Another 100 rows are written, then the last good moment is noted. An accident deletes rows 1 to 150, and 50 later rows are written. The archived log covers everything from the base backup on. Restoring the base backup and replaying the log to the last good moment gives 200 rows. The live table had 100 rows. The 50 rows written after the accident are not in the restored database.</desc>
+<defs></defs>
+<line x1="40" y1="120" x2="703" y2="120" style="stroke:var(--muted);stroke-width:2"/>
+<circle cx="66" cy="120" r="9" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="66" y="100" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">base backup</text>
+<circle cx="248" cy="120" r="9" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="248" y="100" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">rows 101-200</text>
+<circle cx="365" cy="120" r="9" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="365" y="100" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">last good moment</text>
+<circle cx="482" cy="120" r="9" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.9"/>
+<line x1="482" y1="86" x2="482" y2="110" style="stroke:var(--muted);stroke-width:1.5"/>
+<text x="482" y="78" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">accident: delete 1-150</text>
+<circle cx="612" cy="120" r="9" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.9"/>
+<text x="612" y="100" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">rows 201-250</text>
+<rect x="66" y="150" width="611" height="22" rx="2" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.5"/>
+<text x="74" y="166" font-size="13" text-anchor="start" style="fill:var(--fg)">WAL archive: every change since the backup</text>
+<line x1="365" y1="128" x2="365" y2="196" style="stroke:var(--accent);stroke-width:2.5" stroke-dasharray="6 4"/>
+<text x="365" y="214" font-size="13" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">recovery_target_time</text>
+<rect x="20" y="240" width="330" height="76" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="185" y="274.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Restored: 200 rows</text>
+<text x="185" y="292.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">ids 1 to 200, on a new timeline</text>
+<rect x="370" y="240" width="330" height="76" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="535" y="274.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Not restored: the 50 later rows</text>
+<text x="535" y="292.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">live table had 100; the cost of going back</text>
+<text x="20" y="346" font-size="13" text-anchor="start" style="fill:var(--muted)">My run on PostgreSQL 16.2: a base backup, archived WAL, recovery_target_time.</text>
+</svg>

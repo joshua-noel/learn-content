@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Hash sharding spreads rising keys over all shards but scatters range queries; range sharding does the reverse</title>
+<desc id="d">Two bar charts of the share of the last 10,000 inserts that each of 8 shards receives when ids rise with time. With hash sharding every shard gets 12.5 percent. With range sharding the last shard gets 100 percent and the others get nothing. Below, a query for 100 consecutive ids touches 8.00 shards on average under hash sharding and 1.01 under range sharding.</desc>
+<defs></defs>
+<text x="40" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Hash sharding</text>
+<text x="40" y="48" font-size="13" text-anchor="start" style="fill:var(--muted)">share of the last 10,000 inserts</text>
+<line x1="40" y1="250" x2="340" y2="250" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="40" y1="80" x2="40" y2="250" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="34" y="254" font-size="13" text-anchor="end" style="fill:var(--muted)">0%</text>
+<text x="34" y="169" font-size="13" text-anchor="end" style="fill:var(--muted)">50%</text>
+<text x="34" y="84" font-size="13" text-anchor="end" style="fill:var(--muted)">100%</text>
+<rect x="52" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="65" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S1</text>
+<text x="65" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="88" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="101" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S2</text>
+<text x="101" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="124" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="137" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S3</text>
+<text x="137" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="160" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="173" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S4</text>
+<text x="173" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="196" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="209" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S5</text>
+<text x="209" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="232" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="245" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S6</text>
+<text x="245" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="268" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="281" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S7</text>
+<text x="281" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<rect x="304" y="228.75" width="26" height="21.25" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="317" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S8</text>
+<text x="317" y="222.75" font-size="13" text-anchor="middle" style="fill:var(--fg)">12.5</text>
+<text x="400" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Range sharding</text>
+<text x="400" y="48" font-size="13" text-anchor="start" style="fill:var(--muted)">share of the last 10,000 inserts</text>
+<line x1="400" y1="250" x2="700" y2="250" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="400" y1="80" x2="400" y2="250" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="394" y="254" font-size="13" text-anchor="end" style="fill:var(--muted)">0%</text>
+<text x="394" y="169" font-size="13" text-anchor="end" style="fill:var(--muted)">50%</text>
+<text x="394" y="84" font-size="13" text-anchor="end" style="fill:var(--muted)">100%</text>
+<text x="425" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S1</text>
+<text x="425" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="461" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S2</text>
+<text x="461" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="497" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S3</text>
+<text x="497" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="533" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S4</text>
+<text x="533" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="569" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S5</text>
+<text x="569" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="605" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S6</text>
+<text x="605" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<text x="641" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S7</text>
+<text x="641" y="244" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.0</text>
+<rect x="664" y="80" width="26" height="170" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="677" y="268" font-size="13" text-anchor="middle" style="fill:var(--muted)">S8</text>
+<text x="677" y="74" font-size="13" text-anchor="middle" style="fill:var(--fg)">100.0</text>
+<rect x="40" y="290" width="640" height="96" rx="10" style="fill:none;stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<text x="50" y="309" font-size="13" text-anchor="start" style="fill:var(--muted)">A range query for 100 consecutive ids, shards touched on average</text>
+<text x="60" y="336" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">hash sharding: 8.00 of 8 shards</text>
+<text x="60" y="360" font-size="13" text-anchor="start" style="fill:var(--muted)">every shard works on every range query</text>
+<text x="380" y="336" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">range sharding: 1.01 of 8 shards</text>
+<text x="380" y="360" font-size="13" text-anchor="start" style="fill:var(--muted)">one shard, unless the range crosses a boundary</text>
+</svg>

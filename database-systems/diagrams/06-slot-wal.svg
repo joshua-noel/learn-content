@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">WAL kept for a replication slot while its standby is away</title>
+<desc id="d">Four horizontal bars. With the standby down, the WAL retained for the slot grows by round: 26, 53 and 79 megabytes, status reserved. After max_slot_wal_keep_size is set to 64 megabytes and more WAL is written, the slot status is lost and the bar for retained WAL is empty.</desc>
+<defs></defs>
+<text x="20" y="52" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">round 1: standby down</text>
+<text x="20" y="70" font-size="13" text-anchor="start" style="fill:var(--muted)">slot status: reserved</text>
+<rect x="220" y="36" width="78" height="30" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="308" y="57" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">26 MB kept for the slot</text>
+<text x="20" y="110" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">round 2: standby down</text>
+<text x="20" y="128" font-size="13" text-anchor="start" style="fill:var(--muted)">slot status: reserved</text>
+<rect x="220" y="94" width="159" height="30" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="389" y="115" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">53 MB kept for the slot</text>
+<text x="20" y="168" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">round 3: standby down</text>
+<text x="20" y="186" font-size="13" text-anchor="start" style="fill:var(--muted)">slot status: reserved</text>
+<rect x="220" y="152" width="237" height="30" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="467" y="173" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">79 MB kept for the slot</text>
+<text x="20" y="226" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">limit set to 64 MB</text>
+<text x="20" y="244" font-size="13" text-anchor="start" style="fill:var(--muted)">slot status: lost</text>
+<rect x="220" y="210" width="400" height="30" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="420" y="229.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">WAL no longer kept: the standby must be rebuilt</text>
+<line x1="412" y1="20" x2="412" y2="212" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="418" y="22" font-size="13" text-anchor="start" font-weight="bold" style="fill:var(--fg)">64 MB limit</text>
+<text x="360" y="340" font-size="13" text-anchor="middle" style="fill:var(--muted)">The alert color marks a standby that can no longer catch up from the primary log.</text>
+</svg>

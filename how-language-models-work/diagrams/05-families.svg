@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">Three model families</title>
+<desc id="d">Three cards. Encoder-only, such as BERT: every position sees every position, trained by filling masked tokens, so only about 15 percent of positions give a loss; used to classify, tag and embed text. Encoder-decoder, such as T5: a fully visible encoder reads the input and a causal decoder writes the output, joined by cross-attention; used when an input maps to a different output. Decoder-only, such as GPT-3 and Llama 3: every position sees itself and earlier positions, every position gives a loss, and the model generates by continuing the text.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="12.0" y="12.0" width="228.0" height="406.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="126.0" y="40.0" font-size="17" font-weight="600" text-anchor="middle" fill="currentColor">Encoder-only</text>
+<text x="126.0" y="62.0" font-size="14" text-anchor="middle" fill="var(--muted)">BERT</text>
+<rect x="72.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="94.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="116.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="138.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="160.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="72.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="94.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="116.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="138.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="160.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="72.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="94.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="116.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="138.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="160.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="72.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="94.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="116.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="138.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="160.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="72.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="94.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="116.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="138.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="160.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<text x="126.0" y="218.0" font-size="14" text-anchor="middle" fill="var(--muted)">every cell visible</text>
+<text x="26.0" y="256.0" font-size="14" text-anchor="start" fill="currentColor">Trained: fill masked tokens</text>
+<text x="26.0" y="286.0" font-size="14" text-anchor="start" fill="currentColor">Scored: ~15% of positions</text>
+<text x="26.0" y="316.0" font-size="14" text-anchor="start" fill="currentColor">Reads: both directions</text>
+<text x="26.0" y="346.0" font-size="14" text-anchor="start" fill="currentColor">Cannot: write left to right</text>
+<text x="26.0" y="376.0" font-size="14" text-anchor="start" fill="currentColor">Used for: classify, tag, embed</text>
+<rect x="250.0" y="12.0" width="228.0" height="406.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="364.0" y="40.0" font-size="17" font-weight="600" text-anchor="middle" fill="currentColor">Encoder-decoder</text>
+<text x="364.0" y="62.0" font-size="14" text-anchor="middle" fill="var(--muted)">T5</text>
+<rect x="270.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="292.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="314.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="336.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="270.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="292.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="314.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="336.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="270.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="292.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="314.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="336.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="270.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="292.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="314.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="336.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="374.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="396.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="418.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="440.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="374.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="396.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="418.0" y="106.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="440.0" y="106.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="374.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="396.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="418.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="440.0" y="128.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="374.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="396.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="418.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="440.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<text x="313.0" y="190.0" font-size="14" text-anchor="middle" fill="var(--muted)">encoder</text>
+<text x="417.0" y="190.0" font-size="14" text-anchor="middle" fill="var(--muted)">decoder</text>
+<text x="364.0" y="218.0" font-size="14" text-anchor="middle" fill="var(--muted)">joined by cross-attention</text>
+<text x="264.0" y="256.0" font-size="14" text-anchor="start" fill="currentColor">Trained: rebuild removed spans</text>
+<text x="264.0" y="286.0" font-size="14" text-anchor="start" fill="currentColor">Scored: the target tokens</text>
+<text x="264.0" y="316.0" font-size="14" text-anchor="start" fill="currentColor">Encoder reads all, decoder</text>
+<text x="264.0" y="346.0" font-size="14" text-anchor="start" fill="currentColor">writes; cross-attention joins</text>
+<text x="264.0" y="376.0" font-size="14" text-anchor="start" fill="currentColor">Used for: input to new output</text>
+<rect x="488.0" y="12.0" width="228.0" height="406.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="602.0" y="40.0" font-size="17" font-weight="600" text-anchor="middle" fill="currentColor">Decoder-only</text>
+<text x="602.0" y="62.0" font-size="14" text-anchor="middle" fill="var(--muted)">GPT-3, Llama 3</text>
+<rect x="548.0" y="84.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="570.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="592.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="614.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="636.0" y="84.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="548.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="570.0" y="106.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="592.0" y="106.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="614.0" y="106.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="636.0" y="106.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="548.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="570.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="592.0" y="128.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="614.0" y="128.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="636.0" y="128.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="548.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="570.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="592.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="614.0" y="150.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="636.0" y="150.0" width="20.0" height="20.0" rx="3" fill="none" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="548.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="570.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="592.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="614.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<rect x="636.0" y="172.0" width="20.0" height="20.0" rx="3" fill="var(--c2)" fill-opacity="0.4" stroke="var(--border)" stroke-width="0.8"/>
+<text x="602.0" y="218.0" font-size="14" text-anchor="middle" fill="var(--muted)">lower triangle only</text>
+<text x="502.0" y="256.0" font-size="14" text-anchor="start" fill="currentColor">Trained: next token</text>
+<text x="502.0" y="286.0" font-size="14" text-anchor="start" fill="currentColor">Scored: every position</text>
+<text x="502.0" y="316.0" font-size="14" text-anchor="start" fill="currentColor">Reads: only the past</text>
+<text x="502.0" y="346.0" font-size="14" text-anchor="start" fill="currentColor">Writes: one token per pass</text>
+<text x="502.0" y="376.0" font-size="14" text-anchor="start" fill="currentColor">Used for: generate, chat, code</text>
+</svg>

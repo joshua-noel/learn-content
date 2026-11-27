@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">The more shards one request must wait for, the more often it meets a slow one</title>
+<desc id="d">Bars for requests that fan out to 1, 10 and 100 shards. Each shard is slow in 1 percent of requests. The share of requests that meet at least one slow shard is 1.0 percent for 1, 9.5 percent for 10, 63.5 percent for 100. With a second copy sent after 20 milliseconds the shares fall to 0.01 percent, 0.10 percent, 0.93 percent.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Requests that wait for at least one slow shard (my simulation)</text>
+<line x1="70" y1="270" x2="700" y2="270" style="stroke:var(--border);stroke-width:1.5"/>
+<line x1="70" y1="60" x2="70" y2="270" style="stroke:var(--border);stroke-width:1.5"/>
+<text x="64" y="274" font-size="13" text-anchor="end" style="fill:var(--muted)">0%</text>
+<text x="64" y="204" font-size="13" text-anchor="end" style="fill:var(--muted)">25%</text>
+<text x="64" y="134" font-size="13" text-anchor="end" style="fill:var(--muted)">50%</text>
+<text x="64" y="64" font-size="13" text-anchor="end" style="fill:var(--muted)">75%</text>
+<rect x="110" y="267.2" width="56" height="2.8" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="138" y="261.2" font-size="13" text-anchor="middle" style="fill:var(--fg)">1%</text>
+<rect x="180" y="269.972" width="56" height="2" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="208" y="263.972" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.01%</text>
+<text x="173" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1 shard</text>
+<rect x="320" y="243.4" width="56" height="26.6" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="348" y="237.4" font-size="13" text-anchor="middle" style="fill:var(--fg)">9.5%</text>
+<rect x="390" y="269.72" width="56" height="2" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="418" y="263.72" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.10%</text>
+<text x="383" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">10 shards</text>
+<rect x="530" y="92.2" width="56" height="177.8" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="558" y="86.2" font-size="13" text-anchor="middle" style="fill:var(--fg)">63.5%</text>
+<rect x="600" y="267.396" width="56" height="2.604" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="628" y="261.396" font-size="13" text-anchor="middle" style="fill:var(--fg)">0.93%</text>
+<text x="593" y="292" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">100 shards</text>
+<rect x="70" y="320" width="14" height="14" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="90" y="332" font-size="13" text-anchor="start" style="fill:var(--fg)">one copy of each request</text>
+<rect x="330" y="320" width="14" height="14" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.85"/>
+<text x="350" y="332" font-size="13" text-anchor="start" style="fill:var(--fg)">second copy after 20 ms (about 2% more requests)</text>
+</svg>

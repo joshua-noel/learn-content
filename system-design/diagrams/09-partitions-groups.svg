@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">A log with three partitions and two consumer groups</title>
+<desc id="d">Three partitions hold records for orders, each labeled by its key; every record of one order sits in one partition. The email group has two consumers, one reading partition 0 and one reading partitions 1 and 2. The search group has one consumer that reads all three partitions at its own pace. Each group keeps its own next offset per partition.</desc>
+<defs></defs>
+<text x="20" y="30" font-size="13" text-anchor="start" style="fill:var(--muted)">Partition</text>
+<text x="100" y="30" font-size="13" text-anchor="start" style="fill:var(--muted)">offsets 0 to 5, oldest first</text>
+<text x="360" y="30" font-size="13" text-anchor="start" style="fill:var(--muted)">email group</text>
+<text x="540" y="30" font-size="13" text-anchor="start" style="fill:var(--muted)">search group</text>
+<text x="20" y="78" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">P0</text>
+<rect x="70" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="88" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o1</text>
+<line x1="106" y1="74" x2="110" y2="74" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="110" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="128" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o4</text>
+<line x1="146" y1="74" x2="150" y2="74" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="150" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="168" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o1</text>
+<line x1="186" y1="74" x2="190" y2="74" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="190" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="208" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o1</text>
+<line x1="226" y1="74" x2="230" y2="74" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="230" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="248" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o4</text>
+<line x1="266" y1="74" x2="270" y2="74" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="270" y="56" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="288" y="78.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o1</text>
+<rect x="330" y="52" width="170" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="415" y="70" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">email-1</text>
+<text x="415" y="88" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P0, next 4</text>
+<rect x="520" y="52" width="180" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="610" y="70" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">search-1</text>
+<text x="610" y="88" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P0, next 2</text>
+<text x="20" y="152" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">P1</text>
+<rect x="70" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="88" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o2</text>
+<line x1="106" y1="148" x2="110" y2="148" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="110" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="128" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o2</text>
+<line x1="146" y1="148" x2="150" y2="148" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="150" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="168" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o5</text>
+<line x1="186" y1="148" x2="190" y2="148" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="190" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="208" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o2</text>
+<line x1="226" y1="148" x2="230" y2="148" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="230" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="248" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o5</text>
+<line x1="266" y1="148" x2="270" y2="148" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="270" y="130" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="288" y="152.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o5</text>
+<rect x="330" y="126" width="170" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="415" y="144" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">email-2</text>
+<text x="415" y="162" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P1, next 6</text>
+<rect x="520" y="126" width="180" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="610" y="144" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">search-1</text>
+<text x="610" y="162" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P1, next 3</text>
+<text x="20" y="226" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">P2</text>
+<rect x="70" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="88" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o3</text>
+<line x1="106" y1="222" x2="110" y2="222" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="110" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="128" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o6</text>
+<line x1="146" y1="222" x2="150" y2="222" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="150" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="168" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o3</text>
+<line x1="186" y1="222" x2="190" y2="222" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="190" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="208" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o3</text>
+<line x1="226" y1="222" x2="230" y2="222" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="230" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="248" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o6</text>
+<line x1="266" y1="222" x2="270" y2="222" style="stroke:var(--muted);stroke-width:1"/>
+<rect x="270" y="204" width="36" height="36" rx="4" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="288" y="226.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">o3</text>
+<rect x="330" y="200" width="170" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="415" y="218" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">email-2</text>
+<text x="415" y="236" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P2, next 5</text>
+<rect x="520" y="200" width="180" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="610" y="218" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">search-1</text>
+<text x="610" y="236" font-size="13" text-anchor="middle" style="fill:var(--muted)">reads P2, next 6</text>
+<text x="20" y="290" font-size="13" text-anchor="start" style="fill:var(--muted)">One key, one partition: o1 is always in P0, so its events stay in order.</text>
+<text x="20" y="312" font-size="13" text-anchor="start" style="fill:var(--muted)">Order across partitions is not defined: nothing says P1's offset 0 came before P2's.</text>
+</svg>

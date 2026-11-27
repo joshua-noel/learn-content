@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t d">
+<title id="t">The batch anomaly is a cycle of three dependencies</title>
+<desc id="d">Three transactions: REPORT, NEW-RECEIPT and CLOSE-BATCH. NEW-RECEIPT read the batch number before CLOSE-BATCH changed it, so it must come before CLOSE-BATCH. REPORT read CLOSE-BATCH's new batch number, so it must come after. REPORT read the receipts before NEW-RECEIPT inserted one, so it must come before NEW-RECEIPT. The three requirements form a cycle, so no one-at-a-time order exists.</desc>
+<defs><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c5)"/></marker></defs>
+<rect x="280" y="30" width="160" height="60" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="56.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">REPORT</text>
+<text x="360" y="74.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">T1, read-only</text>
+<rect x="60" y="300" width="190" height="60" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="155" y="326.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">NEW-RECEIPT</text>
+<text x="155" y="344.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">T2, inserts a receipt</text>
+<rect x="470" y="300" width="190" height="60" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="565" y="326.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">CLOSE-BATCH</text>
+<text x="565" y="344.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">T3, bumps the batch</text>
+<line x1="290" y1="92" x2="190" y2="298" style="stroke:var(--c5);stroke-width:3" marker-end="url(#ah-c5)"/>
+<line x1="250" y1="335" x2="468" y2="335" style="stroke:var(--c5);stroke-width:3" marker-end="url(#ah-c5)"/>
+<line x1="540" y1="298" x2="430" y2="92" style="stroke:var(--c5);stroke-width:3" marker-end="url(#ah-c5)"/>
+<text x="20" y="180" font-size="13" text-anchor="start" style="fill:var(--fg)">REPORT read the receipts</text>
+<text x="20" y="198" font-size="13" text-anchor="start" style="fill:var(--fg)">before T2 inserted one</text>
+<text x="360" y="392" font-size="13" text-anchor="middle" style="fill:var(--fg)">T2 read the batch number before T3 changed it</text>
+<text x="520" y="180" font-size="13" text-anchor="start" style="fill:var(--fg)">REPORT read the batch</text>
+<text x="520" y="198" font-size="13" text-anchor="start" style="fill:var(--fg)">number T3 wrote</text>
+<text x="360" y="420" font-size="13" text-anchor="middle" style="fill:var(--muted)">Each arrow says: the tail must come before the head in any one-at-a-time order.</text>
+</svg>

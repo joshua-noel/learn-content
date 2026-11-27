@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">The order in which a SELECT is evaluated</title>
+<desc id="d">Eight steps in two rows. FROM and the joins build the rows. WHERE keeps rows, drawn as a guard. GROUP BY forms groups. HAVING keeps groups, drawn as a guard. Window functions run after HAVING and keep every row. The SELECT list computes the output columns and gives them names. ORDER BY and LIMIT come last. Two refusals are marked as conflicts, an output alias cannot be used in WHERE, and an aggregate cannot be used in WHERE.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="8" y="34" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="86" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1  FROM, JOIN</text>
+<text x="86" y="79" font-size="13" text-anchor="middle" style="fill:var(--muted)">builds the rows</text>
+<rect x="188" y="34" width="156" height="62" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="266" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2  WHERE</text>
+<text x="266" y="79" font-size="13" text-anchor="middle" style="fill:var(--muted)">keeps rows</text>
+<line x1="166" y1="65" x2="186" y2="65" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="368" y="34" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="446" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3  GROUP BY</text>
+<text x="446" y="79" font-size="13" text-anchor="middle" style="fill:var(--muted)">forms groups</text>
+<line x1="346" y1="65" x2="366" y2="65" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="548" y="34" width="156" height="62" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="626" y="61" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">4  HAVING</text>
+<text x="626" y="79" font-size="13" text-anchor="middle" style="fill:var(--muted)">keeps groups</text>
+<line x1="526" y1="65" x2="546" y2="65" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="8" y="170" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="86" y="197" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">5  windows</text>
+<text x="86" y="215" font-size="13" text-anchor="middle" style="fill:var(--muted)">keep every row</text>
+<rect x="188" y="170" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="266" y="197" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">6  SELECT list</text>
+<text x="266" y="215" font-size="13" text-anchor="middle" style="fill:var(--muted)">names the output</text>
+<line x1="166" y1="201" x2="186" y2="201" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="368" y="170" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="446" y="197" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">7  ORDER BY</text>
+<text x="446" y="215" font-size="13" text-anchor="middle" style="fill:var(--muted)">sorts the result</text>
+<line x1="346" y1="201" x2="366" y2="201" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="548" y="170" width="156" height="62" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="626" y="197" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">8  LIMIT</text>
+<text x="626" y="215" font-size="13" text-anchor="middle" style="fill:var(--muted)">cuts the result</text>
+<line x1="526" y1="201" x2="546" y2="201" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<path d="M 700 96 L 700 128 L 8 128 L 8 170" style="fill:none;stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="8" y="250" width="336" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.14"/>
+<text x="176" y="273" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">WHERE cannot see an alias</text>
+<text x="176" y="291" font-size="13" text-anchor="middle" style="fill:var(--muted)">the SELECT list runs at step 6</text>
+<rect x="376" y="250" width="336" height="54" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.14"/>
+<text x="544" y="273" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">WHERE cannot use count(*)</text>
+<text x="544" y="291" font-size="13" text-anchor="middle" style="fill:var(--muted)">the groups appear at step 3</text>
+<text x="360" y="322" font-size="13" text-anchor="middle" style="fill:var(--muted)">A step in the guard color decides which rows or groups pass.</text>
+</svg>

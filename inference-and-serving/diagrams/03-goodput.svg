@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="system-ui, sans-serif">
+  <title>Share of requests meeting the objectives against arrival rate</title>
+  <desc>Three lines of attainment, from 0 to 100 percent, against arrival rate from 6 to 14 requests per second. Whole-prompt scheduling stays below 50 percent at every rate. Chunked prefill with a 2,048 budget stays at 99 percent or more up to 10 requests per second and drops after 11. Chunked prefill with a 512 budget holds 96 percent at 11 and drops after 12. A horizontal line marks 90 percent, the goodput rule.</desc>
+  <line x1="70.0" y1="300.0" x2="690.0" y2="300.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="70.0" y1="300.0" x2="70.0" y2="40.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="70.0" y1="300.0" x2="70.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="70.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">6</text>
+  <line x1="225.0" y1="300.0" x2="225.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="225.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">8</text>
+  <line x1="302.5" y1="300.0" x2="302.5" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="302.5" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">9</text>
+  <line x1="380.0" y1="300.0" x2="380.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="380.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">10</text>
+  <line x1="457.5" y1="300.0" x2="457.5" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="457.5" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">11</text>
+  <line x1="535.0" y1="300.0" x2="535.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="535.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">12</text>
+  <line x1="612.5" y1="300.0" x2="612.5" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="612.5" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">13</text>
+  <line x1="690.0" y1="300.0" x2="690.0" y2="305.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="690.0" y="322.0" text-anchor="middle" font-size="13" fill="currentColor">14</text>
+  <line x1="65.0" y1="300.0" x2="70.0" y2="300.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="61.0" y="305.0" text-anchor="end" font-size="13" fill="currentColor">0%</text>
+  <line x1="65.0" y1="235.0" x2="70.0" y2="235.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="61.0" y="240.0" text-anchor="end" font-size="13" fill="currentColor">25%</text>
+  <line x1="65.0" y1="170.0" x2="70.0" y2="170.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="61.0" y="175.0" text-anchor="end" font-size="13" fill="currentColor">50%</text>
+  <line x1="65.0" y1="105.0" x2="70.0" y2="105.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="61.0" y="110.0" text-anchor="end" font-size="13" fill="currentColor">75%</text>
+  <line x1="65.0" y1="40.0" x2="70.0" y2="40.0" stroke="var(--fg)" stroke-width="1.5"/>
+  <text x="61.0" y="45.0" text-anchor="end" font-size="13" fill="currentColor">100%</text>
+  <text x="380.0" y="348.0" text-anchor="middle" font-size="14" fill="currentColor">Arrival rate (requests per second)</text>
+  <line x1="70.0" y1="66.0" x2="690.0" y2="66.0" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="80.0" y="86.0" text-anchor="start" font-size="13" fill="currentColor">90 percent: the goodput rule</text>
+  <path d="M70.0 177.9 L225.0 202.7 L302.5 217.5 L380.0 225.9 L457.5 243.6 L535.0 280.5 L612.5 284.9 L690.0 287.1" fill="none" stroke="var(--c6)" stroke-width="3"/>
+  <circle cx="70.0" cy="177.9" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="225.0" cy="202.7" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="302.5" cy="217.5" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="380.0" cy="225.9" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="457.5" cy="243.6" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="535.0" cy="280.5" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="612.5" cy="284.9" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="287.1" r="4" fill="var(--c6)" stroke="none" stroke-width="1.5"/>
+  <line x1="70" y1="374" x2="100" y2="374" stroke="var(--c6)" stroke-width="3"/>
+  <text x="108.0" y="379.0" text-anchor="start" font-size="13" fill="currentColor">whole prompt, budget 8,192</text>
+  <path d="M70.0 40.0 L225.0 40.3 L302.5 40.5 L380.0 43.0 L457.5 73.5 L535.0 217.9 L612.5 234.8 L690.0 244.3" fill="none" stroke="var(--c2)" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="70.0" cy="40.0" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="225.0" cy="40.3" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="302.5" cy="40.5" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="380.0" cy="43.0" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="457.5" cy="73.5" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="535.0" cy="217.9" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="612.5" cy="234.8" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="244.3" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <line x1="285" y1="374" x2="315" y2="374" stroke="var(--c2)" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="323.0" y="379.0" text-anchor="start" font-size="13" fill="currentColor">chunked, budget 2,048</text>
+  <path d="M70.0 40.0 L225.0 40.3 L302.5 40.5 L380.0 41.1 L457.5 51.2 L535.0 75.2 L612.5 223.7 L690.0 240.3" fill="none" stroke="var(--c2)" stroke-width="3"/>
+  <circle cx="70.0" cy="40.0" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="225.0" cy="40.3" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="302.5" cy="40.5" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="380.0" cy="41.1" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="457.5" cy="51.2" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="535.0" cy="75.2" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="612.5" cy="223.7" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <circle cx="690.0" cy="240.3" r="4" fill="var(--c2)" stroke="none" stroke-width="1.5"/>
+  <line x1="500" y1="374" x2="530" y2="374" stroke="var(--c2)" stroke-width="3"/>
+  <text x="538.0" y="379.0" text-anchor="start" font-size="13" fill="currentColor">chunked, budget 512</text>
+</svg>

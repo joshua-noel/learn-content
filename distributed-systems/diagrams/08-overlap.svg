@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" role="img" aria-labelledby="t d">
+<title id="t">Adding or removing one server keeps every old majority overlapping every new one; bigger jumps do not</title>
+<desc id="d">Five membership changes. Adding one server to 3, adding one to 4 and removing one from 5 can never produce a majority of the old configuration and a majority of the new one that share no server. Going from 3 servers to 5 at once can: servers 1 and 2 are a majority of the old, servers 3, 4 and 5 a majority of the new, and they share none. Replacing one of 3 servers at once can too. Joint consensus avoids this by asking for a majority of both configurations.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Change</text>
+<text x="300" y="26" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Can two leaders be elected in one term?</text>
+<text x="20" y="68" font-size="14" text-anchor="start" style="fill:var(--fg)">add one server to 3</text>
+<rect x="300" y="40" width="400" height="42" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="500" y="57" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">no</text>
+<text x="500" y="75" font-size="13" text-anchor="middle" style="fill:var(--muted)">every old majority meets every new majority</text>
+<text x="20" y="120" font-size="14" text-anchor="start" style="fill:var(--fg)">add one server to 4</text>
+<rect x="300" y="92" width="400" height="42" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="500" y="109" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">no</text>
+<text x="500" y="127" font-size="13" text-anchor="middle" style="fill:var(--muted)">every old majority meets every new majority</text>
+<text x="20" y="172" font-size="14" text-anchor="start" style="fill:var(--fg)">remove one server from 5</text>
+<rect x="300" y="144" width="400" height="42" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="500" y="161" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">no</text>
+<text x="500" y="179" font-size="13" text-anchor="middle" style="fill:var(--muted)">every old majority meets every new majority</text>
+<text x="20" y="224" font-size="14" text-anchor="start" style="fill:var(--fg)">go from 3 servers to 5 at once</text>
+<rect x="300" y="196" width="400" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="500" y="213" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">yes</text>
+<text x="500" y="231" font-size="13" text-anchor="middle" style="fill:var(--muted)">old [1, 2] and new [3, 4, 5]</text>
+<text x="20" y="276" font-size="14" text-anchor="start" style="fill:var(--fg)">replace one of 3 at once</text>
+<rect x="300" y="248" width="400" height="42" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.14"/>
+<text x="500" y="265" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">yes</text>
+<text x="500" y="283" font-size="13" text-anchor="middle" style="fill:var(--muted)">old [1, 3] and new [2, 4]</text>
+<rect x="20" y="306" width="680" height="52" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="360" y="328" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Joint consensus: a decision needs a majority of the old AND of the new</text>
+<text x="360" y="346" font-size="13" text-anchor="middle" style="fill:var(--muted)">one at a time (with the 2015 fix), or joint: never two independent majorities</text>
+</svg>

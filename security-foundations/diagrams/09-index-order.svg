@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 382" font-family="system-ui, sans-serif">
+  <title>Which index answers for the name parcel-thumbs, in seven runs</title>
+  <desc>Seven runs of the same request. Each row names the tool and the index setup and shows the version installed. Where the public impostor, version 99.0.0, was installed its code ran, drawn in the hostile color. Where our own 1.0.0 was installed the box is drawn in the control color. pip with two indexes and no pin installs the impostor; an exact pin, our index alone, and a hash-pinned lockfile install ours. uv with pip-style flags installs the impostor because the extra index outranks the default; uv with our index listed first installs ours; unsafe-best-match installs the impostor again.</desc>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Tool and setup</text>
+  <text x="500" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Installed</text>
+  <text x="12" y="64" text-anchor="start" font-size="14" fill="currentColor">pip, two indexes, unpinned</text>
+  <rect x="500" y="40" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="604" y="62.9" text-anchor="middle" font-size="14" fill="currentColor">99.0.0  impostor ran</text>
+  <text x="12" y="110" text-anchor="start" font-size="14" fill="currentColor">pip, two indexes, parcel-thumbs==1.0.0</text>
+  <rect x="500" y="86" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="604" y="108.9" text-anchor="middle" font-size="14" fill="currentColor">1.0.0</text>
+  <text x="12" y="156" text-anchor="start" font-size="14" fill="currentColor">pip, our index only</text>
+  <rect x="500" y="132" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="604" y="154.9" text-anchor="middle" font-size="14" fill="currentColor">1.0.0</text>
+  <text x="12" y="202" text-anchor="start" font-size="14" fill="currentColor">pip, two indexes, hash-pinned lockfile</text>
+  <rect x="500" y="178" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="604" y="200.9" text-anchor="middle" font-size="14" fill="currentColor">1.0.0</text>
+  <text x="12" y="248" text-anchor="start" font-size="14" fill="currentColor">uv, pip-style flags (extra outranks default)</text>
+  <rect x="500" y="224" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="604" y="246.9" text-anchor="middle" font-size="14" fill="currentColor">99.0.0  impostor ran</text>
+  <text x="12" y="294" text-anchor="start" font-size="14" fill="currentColor">uv, our index listed first, default strategy</text>
+  <rect x="500" y="270" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="604" y="292.9" text-anchor="middle" font-size="14" fill="currentColor">1.0.0</text>
+  <text x="12" y="340" text-anchor="start" font-size="14" fill="currentColor">uv, our index first, unsafe-best-match</text>
+  <rect x="500" y="316" width="208" height="36" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="604" y="338.9" text-anchor="middle" font-size="14" fill="currentColor">99.0.0  impostor ran</text>
+</svg>

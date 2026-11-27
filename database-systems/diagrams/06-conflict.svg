@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t d">
+<title id="t">A standby query against a primary VACUUM, with and without hot_standby_feedback</title>
+<desc id="d">Two time lanes. With feedback off, the standby query starts, the primary deletes and vacuums at one second, the standby waits its one second limit and cancels the query at 2.1 seconds with error 40001. With feedback on, the primary's vacuum leaves the dead rows in place and the query finishes after 4.0 seconds.</desc>
+<defs></defs>
+<text x="20" y="74" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">feedback off</text>
+<line x1="150" y1="84" x2="690" y2="84" style="stroke:var(--border);stroke-width:2"/>
+<rect x="150" y="58" width="252" height="26" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.45"/>
+<text x="410" y="77" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">canceled, 2.1 s</text>
+<line x1="394" y1="63" x2="410" y2="79" style="stroke:var(--c5);stroke-width:3.5"/>
+<line x1="394" y1="79" x2="410" y2="63" style="stroke:var(--c5);stroke-width:3.5"/>
+<text x="20" y="214" font-size="15" text-anchor="start" font-weight="bold" style="fill:var(--fg)">feedback on</text>
+<line x1="150" y1="224" x2="690" y2="224" style="stroke:var(--border);stroke-width:2"/>
+<rect x="150" y="198" width="480" height="26" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.45"/>
+<text x="622" y="217" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">finished, 4.0 s</text>
+<line x1="270" y1="44" x2="270" y2="102" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<line x1="270" y1="184" x2="270" y2="242" style="stroke:var(--accent);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="276" y="40" font-size="13" text-anchor="start" style="fill:var(--fg)">primary: DELETE, VACUUM</text>
+<text x="276" y="180" font-size="13" text-anchor="start" style="fill:var(--fg)">primary: DELETE, VACUUM</text>
+<text x="410" y="128" font-size="13" text-anchor="middle" style="fill:var(--fg)">error 40001: canceling statement due to conflict with recovery</text>
+<text x="20" y="262" font-size="13" text-anchor="start" style="fill:var(--muted)">feedback off: the standby applies the cleanup, and cancels queries that still need the old rows</text>
+<text x="20" y="284" font-size="13" text-anchor="start" style="fill:var(--muted)">after its 1 s limit (max_standby_streaming_delay).</text>
+<text x="20" y="312" font-size="13" text-anchor="start" style="fill:var(--muted)">feedback on: the standby reports its oldest snapshot; the primary keeps the dead rows for it</text>
+<text x="20" y="334" font-size="13" text-anchor="start" style="fill:var(--muted)">(1,000 “dead but not yet removable”), so nothing is canceled and the table can grow.</text>
+</svg>

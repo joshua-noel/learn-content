@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" font-family="system-ui, sans-serif">
+  <title>One attacker-chosen input and the six places in Parcel where it is interpreted</title>
+  <desc>A visitor's upload, with its file name, search text and pasted address, enters Parcel's API. From the API, flows carry it to six places that interpret it. The browser page needs output encoding. The database needs bound parameters and a limited role. The file store needs a generated id, a resolved path check and a safe archive filter. The thumbnailer needs an argument list and isolation. The log needs a structured, encoded entry. The mail provider needs encoding for the mail format. Flow 2 to the visitor is added here, because a page that shows a file name makes it a sink.</desc>
+  <defs><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker></defs>
+  <rect x="12" y="150" width="150" height="70" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="87" y="173" text-anchor="middle" font-size="14" fill="currentColor">Visitor's input</text>
+  <text x="87" y="190.2" text-anchor="middle" font-size="13" fill="var(--muted)">name, search,</text>
+  <text x="87" y="207.1" text-anchor="middle" font-size="13" fill="var(--muted)">URL, archive</text>
+  <line x1="162" y1="185" x2="200" y2="185" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <rect x="200" y="150" width="100" height="70" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="250" y="181.45" text-anchor="middle" font-size="14" fill="currentColor">Parcel API</text>
+  <text x="250" y="198.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 1</text>
+  <rect x="372" y="12" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="447" y="34.45" text-anchor="middle" font-size="14" fill="currentColor">Browser page</text>
+  <text x="447" y="51.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 2</text>
+  <rect x="548" y="12" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="34.1" text-anchor="middle" font-size="13" fill="currentColor">Output encoding</text>
+  <text x="628" y="51" text-anchor="middle" font-size="13" fill="var(--muted)">quoted, by context</text>
+  <path d="M300,185 L336,185 L336,38 L372,38" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <rect x="372" y="76" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="447" y="98.45" text-anchor="middle" font-size="14" fill="currentColor">Database</text>
+  <text x="447" y="115.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 3</text>
+  <rect x="548" y="76" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="98.1" text-anchor="middle" font-size="13" fill="currentColor">Bound parameters</text>
+  <text x="628" y="115" text-anchor="middle" font-size="13" fill="var(--muted)">API role, no DDL</text>
+  <path d="M300,185 L336,185 L336,102 L372,102" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <rect x="372" y="140" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="447" y="162.45" text-anchor="middle" font-size="14" fill="currentColor">File store</text>
+  <text x="447" y="179.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 5</text>
+  <rect x="548" y="140" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="162.1" text-anchor="middle" font-size="13" fill="currentColor">Generated id</text>
+  <text x="628" y="179" text-anchor="middle" font-size="13" fill="var(--muted)">resolve, tar filter</text>
+  <path d="M300,185 L336,185 L336,166 L372,166" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <rect x="372" y="204" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="447" y="226.45" text-anchor="middle" font-size="14" fill="currentColor">Thumbnailer</text>
+  <text x="447" y="243.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 6</text>
+  <rect x="548" y="204" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="226.1" text-anchor="middle" font-size="13" fill="currentColor">Argument list</text>
+  <text x="628" y="243" text-anchor="middle" font-size="13" fill="var(--muted)">isolation: lecture 6</text>
+  <path d="M300,185 L336,185 L336,230 L372,230" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <rect x="372" y="268" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="447" y="290.45" text-anchor="middle" font-size="14" fill="currentColor">Log</text>
+  <text x="447" y="307.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 8</text>
+  <rect x="548" y="268" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="290.1" text-anchor="middle" font-size="13" fill="currentColor">Structured entry</text>
+  <text x="628" y="307" text-anchor="middle" font-size="13" fill="var(--muted)">encoded (lecture 7)</text>
+  <path d="M300,185 L336,185 L336,294 L372,294" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <rect x="372" y="332" width="150" height="52" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="447" y="354.45" text-anchor="middle" font-size="14" fill="currentColor">Mail provider</text>
+  <text x="447" y="371.65" text-anchor="middle" font-size="13" fill="var(--muted)">flow 9</text>
+  <rect x="548" y="332" width="160" height="52" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="628" y="354.1" text-anchor="middle" font-size="13" fill="currentColor">Encode for the format</text>
+  <text x="628" y="371" text-anchor="middle" font-size="13" fill="var(--muted)">header and body</text>
+  <path d="M300,185 L336,185 L336,358 L372,358" fill="none" stroke="var(--c6)" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-c6)"/>
+  <text x="12" y="402" text-anchor="start" font-size="13" fill="var(--muted)">Each sink has its own interpreter, so each has its own defense.</text>
+</svg>

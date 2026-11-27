@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui, sans-serif">
+  <title>How wide a pass-rate interval is for different task counts</title>
+  <desc>For an observed pass rate of 60 percent, the 95 percent interval is plus or minus 30 points on 10 tasks, 14 points on 50 tasks, 7 points on 200 tasks and 3 points on 1000 tasks. Normal approximation.</desc>
+  <defs></defs>
+  <line x1="190" y1="40" x2="190" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="190" y="256" text-anchor="middle" font-size="13" fill="currentColor">0%</text>
+  <line x1="290.0" y1="40" x2="290.0" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="290.0" y="256" text-anchor="middle" font-size="13" fill="currentColor">20%</text>
+  <line x1="390.0" y1="40" x2="390.0" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="390.0" y="256" text-anchor="middle" font-size="13" fill="currentColor">40%</text>
+  <line x1="490.0" y1="40" x2="490.0" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="490.0" y="256" text-anchor="middle" font-size="13" fill="currentColor">60%</text>
+  <line x1="590.0" y1="40" x2="590.0" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="590.0" y="256" text-anchor="middle" font-size="13" fill="currentColor">80%</text>
+  <line x1="690" y1="40" x2="690" y2="235" stroke="var(--border)" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="690" y="256" text-anchor="middle" font-size="13" fill="currentColor">100%</text>
+  <text x="440.0" y="282" text-anchor="middle" font-size="14" fill="currentColor">pass rate (observed 60%)</text>
+  <text x="176" y="75" text-anchor="end" font-size="14" fill="currentColor">10 tasks</text>
+  <line x1="338.1790528286692" y1="70" x2="641.8209471713308" y2="70" stroke="var(--c3)" stroke-width="4"/>
+  <line x1="338.1790528286692" y1="62" x2="338.1790528286692" y2="78" stroke="var(--c3)" stroke-width="3"/>
+  <line x1="641.8209471713308" y1="62" x2="641.8209471713308" y2="78" stroke="var(--c3)" stroke-width="3"/>
+  <circle cx="490.0" cy="70" r="5" fill="var(--c3)"/>
+  <rect x="270.6" y="45.6" width="64.6" height="18.2" rx="3" fill="var(--surface)"/>
+  <text x="330.1790528286692" y="58" text-anchor="end" font-size="13" fill="currentColor">±30 pts</text>
+  <text x="176" y="125" text-anchor="end" font-size="14" fill="currentColor">50 tasks</text>
+  <line x1="422.10360834330004" y1="120" x2="557.8963916567" y2="120" stroke="var(--c3)" stroke-width="4"/>
+  <line x1="422.10360834330004" y1="112" x2="422.10360834330004" y2="128" stroke="var(--c3)" stroke-width="3"/>
+  <line x1="557.8963916567" y1="112" x2="557.8963916567" y2="128" stroke="var(--c3)" stroke-width="3"/>
+  <circle cx="490.0" cy="120" r="5" fill="var(--c3)"/>
+  <rect x="560.9" y="95.7" width="64.6" height="18.2" rx="3" fill="var(--surface)"/>
+  <text x="565.8963916567" y="108" text-anchor="start" font-size="13" fill="currentColor">±14 pts</text>
+  <text x="176" y="175" text-anchor="end" font-size="14" fill="currentColor">200 tasks</text>
+  <line x1="456.05180417164996" y1="170" x2="523.94819582835" y2="170" stroke="var(--c3)" stroke-width="4"/>
+  <line x1="456.05180417164996" y1="162" x2="456.05180417164996" y2="178" stroke="var(--c3)" stroke-width="3"/>
+  <line x1="523.94819582835" y1="162" x2="523.94819582835" y2="178" stroke="var(--c3)" stroke-width="3"/>
+  <circle cx="490.0" cy="170" r="5" fill="var(--c3)"/>
+  <rect x="526.9" y="145.7" width="56.8" height="18.2" rx="3" fill="var(--surface)"/>
+  <text x="531.94819582835" y="158" text-anchor="start" font-size="13" fill="currentColor">±7 pts</text>
+  <text x="176" y="225" text-anchor="end" font-size="14" fill="currentColor">1000 tasks</text>
+  <line x1="474.81790528286695" y1="220" x2="505.18209471713305" y2="220" stroke="var(--c3)" stroke-width="4"/>
+  <line x1="474.81790528286695" y1="212" x2="474.81790528286695" y2="228" stroke="var(--c3)" stroke-width="3"/>
+  <line x1="505.18209471713305" y1="212" x2="505.18209471713305" y2="228" stroke="var(--c3)" stroke-width="3"/>
+  <circle cx="490.0" cy="220" r="5" fill="var(--c3)"/>
+  <rect x="508.2" y="195.7" width="56.8" height="18.2" rx="3" fill="var(--surface)"/>
+  <text x="513.182094717133" y="208" text-anchor="start" font-size="13" fill="currentColor">±3 pts</text>
+</svg>

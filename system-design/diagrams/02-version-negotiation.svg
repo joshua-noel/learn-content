@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Per-request version negotiation</title>
+<desc id="d">A client sends a request naming protocol version 1900-01-01. The server answers with an unsupported version error listing 2026-07-28 and 2025-11-25. The client retries with 2026-07-28 and receives a result.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<rect x="40" y="20" width="150" height="44" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115.0" y="47.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Client</text>
+<rect x="530" y="20" width="150" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="605.0" y="47.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Server</text>
+<line x1="115" y1="64" x2="115" y2="340" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="5 5"/>
+<line x1="605" y1="64" x2="605" y2="340" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="5 5"/>
+<line x1="115" y1="110" x2="605" y2="110" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="100" font-size="14" text-anchor="middle" style="fill:currentColor">request, version 1900-01-01</text>
+<line x1="605" y1="175" x2="115" y2="175" style="stroke:var(--c5);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="150" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--c5)">UnsupportedProtocolVersionError</text>
+<text x="360" y="168" font-size="14" text-anchor="middle" style="fill:var(--muted)">supported: 2026-07-28, 2025-11-25</text>
+<line x1="115" y1="245" x2="605" y2="245" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="235" font-size="14" text-anchor="middle" style="fill:currentColor">same request, version 2026-07-28</text>
+<line x1="605" y1="310" x2="115" y2="310" style="stroke:var(--c2);stroke-width:2" marker-end="url(#ah)"/>
+<text x="360" y="300" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">result</text>
+</svg>

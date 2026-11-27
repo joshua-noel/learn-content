@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t d">
+<title id="t">MapReduce: map tasks write partitioned files to local disk, reduce tasks read their partition from every map output</title>
+<desc id="d">Five stages from top to bottom. Input splits are read by map tasks. Each map task writes R regions of intermediate data to the local disk of its worker. In the shuffle every reduce task reads its own region from the disk of every map worker. Reduce tasks write their output to the shared file system by an atomic rename. A master keeps the state of every task and the location of every map output.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<text x="20" y="50" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Input</text>
+<text x="20" y="69" font-size="13" text-anchor="start" style="fill:var(--muted)">M = 12 splits</text>
+<rect x="210" y="36" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="59" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">split 0</text>
+<rect x="370" y="36" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="430" y="59" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">split 1</text>
+<rect x="530" y="36" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="59" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">split 11</text>
+<text x="20" y="140" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Map phase</text>
+<text x="20" y="159" font-size="13" text-anchor="start" style="fill:var(--muted)">one task per split</text>
+<rect x="210" y="122" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="145" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">map task 0</text>
+<line x1="270" y1="72" x2="270" y2="120" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="370" y="122" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="430" y="145" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">map task 1</text>
+<line x1="430" y1="72" x2="430" y2="120" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="530" y="122" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="145" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">map task 11</text>
+<line x1="590" y1="72" x2="590" y2="120" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="20" y="228" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Local disk</text>
+<text x="20" y="247" font-size="13" text-anchor="start" style="fill:var(--muted)">of each map worker</text>
+<rect x="200" y="208" width="140" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="226" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R = 8 regions</text>
+<text x="270" y="244" font-size="13" text-anchor="middle" style="fill:var(--muted)">hash(key) mod 8</text>
+<line x1="270" y1="158" x2="270" y2="206" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="360" y="208" width="140" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="430" y="226" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R = 8 regions</text>
+<text x="430" y="244" font-size="13" text-anchor="middle" style="fill:var(--muted)">hash(key) mod 8</text>
+<line x1="430" y1="158" x2="430" y2="206" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="520" y="208" width="140" height="44" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="226" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">R = 8 regions</text>
+<text x="590" y="244" font-size="13" text-anchor="middle" style="fill:var(--muted)">hash(key) mod 8</text>
+<line x1="590" y1="158" x2="590" y2="206" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="20" y="300" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Shuffle</text>
+<text x="20" y="319" font-size="13" text-anchor="start" style="fill:var(--muted)">reduce task r reads</text>
+<text x="20" y="337" font-size="13" text-anchor="start" style="fill:var(--muted)">region r of every</text>
+<text x="20" y="355" font-size="13" text-anchor="start" style="fill:var(--muted)">map output</text>
+<line x1="270" y1="252" x2="270" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="270" y1="252" x2="430" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="270" y1="252" x2="590" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="430" y1="252" x2="270" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="430" y1="252" x2="430" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="430" y1="252" x2="590" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="590" y1="252" x2="270" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="590" y1="252" x2="430" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<line x1="590" y1="252" x2="590" y2="348" style="stroke:var(--c4);stroke-width:1.5" marker-end="url(#ah-c4)"/>
+<text x="20" y="380" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Reduce phase</text>
+<text x="20" y="399" font-size="13" text-anchor="start" style="fill:var(--muted)">one task per region</text>
+<rect x="210" y="350" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="373" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">reduce task 0</text>
+<rect x="370" y="350" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="430" y="373" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">reduce task 1</text>
+<rect x="530" y="350" width="120" height="36" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="373" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">reduce task 7</text>
+<text x="20" y="432" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Output</text>
+<text x="20" y="451" font-size="13" text-anchor="start" style="fill:var(--muted)">atomic rename:</text>
+<text x="20" y="469" font-size="13" text-anchor="start" style="fill:var(--muted)">first finisher wins</text>
+<rect x="210" y="422" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="270" y="445" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">output file 0</text>
+<line x1="270" y1="386" x2="270" y2="420" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="370" y="422" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="430" y="445" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">output file 1</text>
+<line x1="430" y1="386" x2="430" y2="420" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="530" y="422" width="120" height="36" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="590" y="445" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">output file 7</text>
+<line x1="590" y1="386" x2="590" y2="420" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<rect x="20" y="482" width="680" height="44" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="360" y="500" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Master</text>
+<text x="360" y="518" font-size="13" text-anchor="middle" style="fill:var(--muted)">keeps the state of every task and where each map output lives</text>
+</svg>

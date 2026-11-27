@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" font-family="sans-serif" data-interactive="pipeline-bubble">
+<title>A pipeline schedule with four stages and four micro-batches</title>
+<desc>Time runs left to right, one row per pipeline stage. Blocks in the data color are forward passes of micro-batches 1 to 4 and blocks in the signal color are backward passes, which take twice as long. Empty cells are idle time, the bubble. 21 time units elapse and each stage works 12 of them, so 43 percent of each stage is idle.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="20" y="71" font-size="15" text-anchor="start" fill="currentColor">stage 1</text>
+<rect x="96" y="44" width="594" height="38" rx="3" fill="var(--border)" fill-opacity="0.0" stroke="var(--border)" stroke-width="1"/>
+<text x="20" y="115" font-size="15" text-anchor="start" fill="currentColor">stage 2</text>
+<rect x="96" y="88" width="594" height="38" rx="3" fill="var(--border)" fill-opacity="0.0" stroke="var(--border)" stroke-width="1"/>
+<text x="20" y="159" font-size="15" text-anchor="start" fill="currentColor">stage 3</text>
+<rect x="96" y="132" width="594" height="38" rx="3" fill="var(--border)" fill-opacity="0.0" stroke="var(--border)" stroke-width="1"/>
+<text x="20" y="203" font-size="15" text-anchor="start" fill="currentColor">stage 4</text>
+<rect x="96" y="176" width="594" height="38" rx="3" fill="var(--border)" fill-opacity="0.0" stroke="var(--border)" stroke-width="1"/>
+<rect x="97" y="45" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="110.143" y="70" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="125.286" y="89" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="138.429" y="114" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="153.571" y="133" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="166.714" y="158" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="181.857" y="177" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="195" y="202" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="125.286" y="45" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="138.429" y="70" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="153.571" y="89" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="166.714" y="114" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="181.857" y="133" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="195" y="158" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="210.143" y="177" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="223.286" y="202" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="153.571" y="45" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="166.714" y="70" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="181.857" y="89" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="195" y="114" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="210.143" y="133" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="223.286" y="158" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="238.429" y="177" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="251.571" y="202" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="181.857" y="45" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="195" y="70" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="210.143" y="89" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="223.286" y="114" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="238.429" y="133" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="251.571" y="158" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="266.714" y="177" width="26.2857" height="36" rx="3" fill="var(--c1)" fill-opacity="0.45" stroke="var(--c1)" stroke-width="1.5"/>
+<text x="279.857" y="202" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="295" y="177" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="322.286" y="202" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="351.571" y="133" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="378.857" y="158" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="408.143" y="89" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="435.429" y="114" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="464.714" y="45" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="492" y="70" font-size="14" text-anchor="middle" fill="currentColor">1</text>
+<rect x="351.571" y="177" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="378.857" y="202" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="408.143" y="133" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="435.429" y="158" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="464.714" y="89" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="492" y="114" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="521.286" y="45" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="548.571" y="70" font-size="14" text-anchor="middle" fill="currentColor">2</text>
+<rect x="408.143" y="177" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="435.429" y="202" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="464.714" y="133" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="492" y="158" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="521.286" y="89" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="548.571" y="114" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="577.857" y="45" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="605.143" y="70" font-size="14" text-anchor="middle" fill="currentColor">3</text>
+<rect x="464.714" y="177" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="492" y="202" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="521.286" y="133" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="548.571" y="158" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="577.857" y="89" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="605.143" y="114" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<rect x="634.429" y="45" width="54.5714" height="36" rx="3" fill="var(--c3)" fill-opacity="0.45" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="661.714" y="70" font-size="14" text-anchor="middle" fill="currentColor">4</text>
+<text x="96" y="30" font-size="14" text-anchor="start" fill="var(--muted)">time →</text>
+<text x="360" y="236" font-size="14" text-anchor="middle" fill="var(--muted)">forward: 1 unit (data color) · backward: 2 units (signal color) · empty: bubble</text>
+<text x="360" y="264" font-size="15" text-anchor="middle" fill="currentColor">21 units elapse; each stage works 12; idle = 3/7 = 43% = (p−1)/(m+p−1)</text>
+</svg>

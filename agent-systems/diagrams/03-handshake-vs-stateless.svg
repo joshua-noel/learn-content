@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Before and after: the handshake is gone</title>
+<desc id="d">Two sequence diagrams. On the left, the earlier protocol versions: the client sends initialize, the server replies, the client sends an initialized notification, and only then the first request goes out. On the right, revision 2026-07-28: the first request carries the protocol version and client capabilities and gets a result at once.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="10" y="10" width="350" height="340" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="20" y="27" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="20">Earlier revisions</tspan></text>
+<rect x="370" y="10" width="340" height="340" rx="10" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="380" y="27" font-size="13" text-anchor="start" fill="var(--muted)"><tspan x="380">Revision 2026-07-28</tspan></text>
+<text x="60" y="48" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="60">Client</tspan></text>
+<line x1="60" y1="56" x2="60" y2="330" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="300" y="48" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="300">Server</tspan></text>
+<line x1="300" y1="56" x2="300" y2="330" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="430" y="48" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="430">Client</tspan></text>
+<line x1="430" y1="56" x2="430" y2="330" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="660" y="48" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="660">Server</tspan></text>
+<line x1="660" y1="56" x2="660" y2="330" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="60,90 300,90" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="180.0" y="83" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="180.0">initialize</tspan></text>
+<polyline points="300,124 60,124" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<text x="180.0" y="117" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="180.0">result: version, capabilities</tspan></text>
+<polyline points="60,158 300,158" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<text x="180.0" y="151" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="180.0">notifications/initialized</tspan></text>
+<polyline points="60,208 300,208" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="180.0" y="201" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="180.0">tools/call</tspan></text>
+<polyline points="300,242 60,242" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<text x="180.0" y="235" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="180.0">result</tspan></text>
+<text x="185" y="285" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="185">2 messages and 1 reply</tspan><tspan x="185" dy="16.25">before the first request</tspan></text>
+<polyline points="430,150 660,150" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="545.0" y="143" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="545.0">tools/call</tspan></text>
+<text x="545" y="172" font-size="13" text-anchor="middle" fill="var(--accent)" font-weight="600"><tspan x="545">_meta: protocol version,</tspan><tspan x="545" dy="16.25">client capabilities</tspan></text>
+<polyline points="660,236 430,236" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<text x="545.0" y="229" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="545.0">result</tspan></text>
+<text x="545" y="285" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="545">no setup messages;</tspan><tspan x="545" dy="16.25">every request stands alone</tspan></text>
+</svg>

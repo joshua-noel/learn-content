@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Backend load against cache hit rate</title>
+<desc id="d">Bars of backend load for 1200 cacheable reads per second: hit rate 95 percent gives 60 per second, 90 percent gives 120, 80 percent gives 240, and an empty cache gives 1200. The backend limit is 300 per second.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<text x="20" y="28" font-size="15" text-anchor="start" font-weight="bold" style="fill:currentColor">Backend requests per second (1,200 reads arrive)</text>
+<rect x="60" y="288.9230769230769" width="110" height="11.076923076923094" rx="5" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="115.0" y="280.9230769230769" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">60</text>
+<text x="115.0" y="322" font-size="14" text-anchor="middle" style="fill:currentColor">95%</text>
+<rect x="215" y="277.84615384615387" width="110" height="22.153846153846132" rx="5" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="270.0" y="269.84615384615387" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">120</text>
+<text x="270.0" y="322" font-size="14" text-anchor="middle" style="fill:currentColor">90%</text>
+<rect x="370" y="255.69230769230768" width="110" height="44.30769230769232" rx="5" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="425.0" y="283.8461538461538" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">240</text>
+<text x="425.0" y="322" font-size="14" text-anchor="middle" style="fill:currentColor">80%</text>
+<rect x="525" y="78.46153846153845" width="110" height="221.53846153846155" rx="5" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.35"/>
+<text x="580.0" y="70.46153846153845" font-size="16" text-anchor="middle" font-weight="bold" style="fill:currentColor">1,200</text>
+<text x="580.0" y="322" font-size="14" text-anchor="middle" style="fill:currentColor">0%  empty cache</text>
+<line x1="50" y1="244.6153846153846" x2="680" y2="244.6153846153846" style="stroke:var(--c6);stroke-width:3"/>
+<text x="54" y="236.6153846153846" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--c6)">backend limit: 300</text>
+<line x1="50" y1="300" x2="680" y2="300" style="stroke:var(--fg);stroke-width:1.5"/>
+<text x="360" y="345" font-size="14" text-anchor="middle" style="fill:var(--muted)">Hit rate 95% to 90%: load doubles. Empty cache: 4 times the limit.</text>
+</svg>

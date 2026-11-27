@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" font-family="sans-serif">
+<title>One training step</title>
+<desc>The loop repeats for every batch: sample a batch of token sequences, run the forward pass to get a loss, run the backward pass to get gradients, clip the gradient norm, let the optimizer update the weights, and occasionally save a checkpoint.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="12" y="30" width="112" height="76" rx="6" fill="var(--c1)" fill-opacity="0.18" stroke="var(--c1)" stroke-width="2"/>
+<text x="68" y="64" font-size="15" text-anchor="middle" fill="currentColor">1 Batch</text>
+<text x="68" y="83" font-size="13" text-anchor="middle" fill="var(--muted)">tokens in</text>
+<line x1="126" y1="68" x2="152" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="154" y="30" width="112" height="76" rx="6" fill="var(--c2)" fill-opacity="0.18" stroke="var(--c2)" stroke-width="2"/>
+<text x="210" y="64" font-size="15" text-anchor="middle" fill="currentColor">2 Forward</text>
+<text x="210" y="83" font-size="13" text-anchor="middle" fill="var(--muted)">weights → loss</text>
+<line x1="268" y1="68" x2="294" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="296" y="30" width="112" height="76" rx="6" fill="var(--c3)" fill-opacity="0.18" stroke="var(--c3)" stroke-width="2"/>
+<text x="352" y="64" font-size="15" text-anchor="middle" fill="currentColor">3 Backward</text>
+<text x="352" y="83" font-size="13" text-anchor="middle" fill="var(--muted)">→ gradients</text>
+<line x1="410" y1="68" x2="436" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="438" y="30" width="112" height="76" rx="6" fill="var(--c3)" fill-opacity="0.18" stroke="var(--c3)" stroke-width="2"/>
+<text x="494" y="64" font-size="15" text-anchor="middle" fill="currentColor">4 Clip</text>
+<text x="494" y="83" font-size="13" text-anchor="middle" fill="var(--muted)">norm ≤ 1.0</text>
+<line x1="552" y1="68" x2="578" y2="68" stroke="var(--muted)" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="580" y="30" width="112" height="76" rx="6" fill="var(--c4)" fill-opacity="0.18" stroke="var(--c4)" stroke-width="2"/>
+<text x="636" y="64" font-size="15" text-anchor="middle" fill="currentColor">5 Update</text>
+<text x="636" y="83" font-size="13" text-anchor="middle" fill="var(--muted)">AdamW step</text>
+<path d="M636.0,108 L636.0,150 L68.0,150 L68.0,110" fill="none" stroke="var(--muted)" stroke-width="2.5" marker-end="url(#arr)" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="142" font-size="14" text-anchor="middle" fill="var(--muted)">repeat for every batch (Llama 3 405B: 1.2 million steps)</text>
+<rect x="12" y="172" width="696" height="112" rx="8" fill="var(--border)" fill-opacity="0.0" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="24" y="194" font-size="14" text-anchor="start" fill="currentColor" font-weight="bold">Kept in GPU memory for every parameter, for the whole run:</text>
+<rect x="24" y="206" width="88.88" height="32" rx="5" fill="var(--c2)" fill-opacity="0.22" stroke="var(--c2)" stroke-width="2"/>
+<text x="68.44" y="227" font-size="14" text-anchor="middle" fill="currentColor">weights</text>
+<rect x="124.88" y="206" width="104.56" height="32" rx="5" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="2"/>
+<text x="177.16" y="227" font-size="14" text-anchor="middle" fill="currentColor">gradients</text>
+<rect x="241.44" y="206" width="81.04" height="32" rx="5" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="2"/>
+<text x="281.96" y="227" font-size="14" text-anchor="middle" fill="currentColor">Adam m</text>
+<rect x="334.48" y="206" width="81.04" height="32" rx="5" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="2"/>
+<text x="375" y="227" font-size="14" text-anchor="middle" fill="currentColor">Adam v</text>
+<text x="431.52" y="227" font-size="14" text-anchor="start" fill="var(--muted)">m, v = running averages</text>
+<text x="24" y="268" font-size="14" text-anchor="start" fill="var(--muted)">Periodically: save a checkpoint (weights, optimizer state, step, data position).</text>
+</svg>

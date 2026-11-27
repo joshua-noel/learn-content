@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui, sans-serif">
+  <title>The dual LLM pattern</title>
+  <desc>A privileged model plans and calls tools but never reads untrusted text. A quarantined model reads untrusted text but has no tools. Results are stored under variable names. The privileged model handles only the names. An orchestrator made of ordinary code replaces a name with its value at the moment a tool is called.</desc>
+  <defs><marker id="m-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="m-model" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="m-neutral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="m-state" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-tool" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker></defs>
+  <rect x="10" y="30" width="110" height="60" rx="8" fill="var(--surface)" stroke="var(--muted)" stroke-width="2"/>
+  <text x="65.0" y="55.9" text-anchor="middle" font-size="14" fill="currentColor">User</text>
+  <text x="65.0" y="73.9" text-anchor="middle" font-size="14" fill="currentColor">request</text>
+  <rect x="150" y="30" width="150" height="60" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+  <text x="225.0" y="56.0" text-anchor="middle" font-size="13" fill="currentColor">Privileged model</text>
+  <text x="225.0" y="73.0" text-anchor="middle" font-size="13" fill="currentColor">plans, has tools</text>
+  <line x1="120" y1="60" x2="148" y2="60" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-neutral)"/>
+  <rect x="390" y="20" width="140" height="80" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="460.0" y="55.9" text-anchor="middle" font-size="14" fill="currentColor">Orchestrator</text>
+  <text x="460.0" y="73.9" text-anchor="middle" font-size="14" fill="currentColor">ordinary code</text>
+  <line x1="300" y1="60" x2="388" y2="60" stroke="var(--c1)" stroke-width="2" marker-end="url(#m-model)"/>
+  <text x="344" y="46" text-anchor="middle" font-size="12" fill="currentColor">plan</text>
+  <rect x="580" y="30" width="130" height="60" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="645.0" y="55.9" text-anchor="middle" font-size="14" fill="currentColor">Tools</text>
+  <text x="645.0" y="73.9" text-anchor="middle" font-size="14" fill="currentColor">email, files</text>
+  <line x1="530" y1="60" x2="578" y2="60" stroke="var(--c2)" stroke-width="2" marker-end="url(#m-tool)"/>
+  <rect x="150" y="210" width="150" height="60" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="225.0" y="236.1" text-anchor="middle" font-size="13" fill="currentColor">Quarantined model</text>
+  <text x="225.0" y="253.1" text-anchor="middle" font-size="13" fill="currentColor">reads text, no tools</text>
+  <rect x="10" y="210" width="110" height="60" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="65.0" y="235.9" text-anchor="middle" font-size="14" fill="currentColor">Untrusted</text>
+  <text x="65.0" y="253.9" text-anchor="middle" font-size="14" fill="currentColor">document</text>
+  <line x1="120" y1="240" x2="148" y2="240" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-bad)"/>
+  <rect x="390" y="200" width="140" height="80" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="460.0" y="235.9" text-anchor="middle" font-size="14" fill="currentColor">Variables</text>
+  <text x="460.0" y="253.9" text-anchor="middle" font-size="14" fill="currentColor">$VAR1 = "..."</text>
+  <line x1="300" y1="240" x2="388" y2="240" stroke="var(--c3)" stroke-width="2" marker-end="url(#m-data)"/>
+  <rect x="317.4" y="214.6" width="53.2" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="344" y="226" text-anchor="middle" font-size="12" fill="currentColor">result</text>
+  <line x1="460" y1="198" x2="460" y2="102" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-state)"/>
+  <rect x="489.0" y="144.6" width="118.0" height="16.8" rx="3" fill="var(--surface)"/>
+  <text x="548" y="156" text-anchor="middle" font-size="12" fill="currentColor">value filled in</text>
+  <text x="360" y="325" text-anchor="middle" font-size="14" fill="currentColor">The privileged model sees "$VAR1", never its contents.</text>
+  <text x="360" y="347" text-anchor="middle" font-size="14" fill="currentColor">Hostile text in the document can only change the value of a variable.</text>
+</svg>

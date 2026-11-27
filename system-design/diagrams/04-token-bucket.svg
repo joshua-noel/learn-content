@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Token bucket</title>
+<desc id="d">A bucket holds up to 200 tokens and refills at 400 tokens per second. Each admitted request takes one token. A request that finds the bucket empty is rejected. Against 500 requests per second for 30 seconds it admitted 12199 and rejected 2801.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="40" y="110" width="150" height="60" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="115.0" y="135.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Refill</text>
+<text x="115.0" y="155.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">400 tokens per s</text>
+<line x1="190" y1="140" x2="265" y2="140" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="265" y="70" width="160" height="170" rx="10" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="345" y="62" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Bucket: capacity 200</text>
+<circle cx="293" cy="100" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="321" cy="100" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="349" cy="100" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="377" cy="100" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="405" cy="100" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="293" cy="128" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="321" cy="128" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="349" cy="128" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="377" cy="128" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="405" cy="128" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="293" cy="156" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="321" cy="156" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="349" cy="156" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="377" cy="156" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="405" cy="156" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="293" cy="184" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="321" cy="184" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="349" cy="184" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="377" cy="184" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<circle cx="405" cy="184" r="10" style="fill:var(--c6)" fill-opacity="0.7"/>
+<line x1="425" y1="140" x2="500" y2="140" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="500" y="90" width="190" height="100" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="595.0" y="135.0" font-size="15" text-anchor="middle" font-weight="bold" style="fill:currentColor">Request arrives</text>
+<text x="595.0" y="155.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">takes 1 token</text>
+<path d="M595 190 L595 240" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah)"/>
+<rect x="500" y="242" width="90" height="50" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="545.0" y="262.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Token</text>
+<text x="545.0" y="282.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">admit</text>
+<rect x="600" y="242" width="90" height="50" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.15"/>
+<text x="645.0" y="262.0" font-size="14" text-anchor="middle" font-weight="bold" style="fill:currentColor">Empty</text>
+<text x="645.0" y="282.0" font-size="13" text-anchor="middle" style="fill:var(--muted)">reject 429</text>
+<text x="20" y="320" font-size="14" text-anchor="start" style="fill:var(--muted)">500 per second for 30 s: admitted 12,199 = 200 + 400 x 30, rejected 2,801.</text>
+</svg>

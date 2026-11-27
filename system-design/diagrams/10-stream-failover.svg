@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Where a streamed request may still fail over</title>
+<desc id="d">One streamed request on a time axis. Before the first token, nothing has reached the client, so the gateway may try another provider. After the first token, words have been seen, so a failure can only end the stream with an error or resume it with a new request. Three deadlines apply: one for the first token, one for the gap between tokens, one for the whole request.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">time to first token</text>
+<rect x="30" y="44" width="190" height="34" rx="2" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.55"/>
+<text x="125" y="66" font-size="13" text-anchor="middle" style="fill:var(--fg)">queue and prefill</text>
+<text x="250" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">tokens, one every time-per-output-token</text>
+<rect x="225" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="241" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="257" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="273" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="289" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="305" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="321" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="337" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="353" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="369" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="385" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="401" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="417" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="433" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="449" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="465" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="481" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="497" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="513" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="529" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="545" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="561" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="577" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="593" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="609" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="625" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="641" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="657" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="673" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<rect x="689" y="52" width="11" height="18" rx="2" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.7"/>
+<line x1="30" y1="96" x2="220" y2="96" style="stroke:var(--c6);stroke-width:3"/>
+<text x="125" y="116" font-size="13" text-anchor="middle" style="fill:var(--fg)">failover is safe: nothing sent</text>
+<line x1="228" y1="96" x2="700" y2="96" style="stroke:var(--c5);stroke-width:3"/>
+<text x="464" y="116" font-size="13" text-anchor="middle" style="fill:var(--fg)">words already seen: fail the stream, or resume with a new request</text>
+<line x1="220" y1="130" x2="220" y2="175" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="220" y="193" font-size="13" text-anchor="middle" style="fill:var(--fg)">first-token deadline</text>
+<line x1="455" y1="130" x2="455" y2="175" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="455" y="193" font-size="13" text-anchor="middle" style="fill:var(--fg)">idle-gap deadline</text>
+<line x1="690" y1="130" x2="690" y2="175" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="705" y="193" font-size="13" text-anchor="end" style="fill:var(--fg)">total deadline</text>
+<rect x="30" y="235" width="300" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="180" y="257" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">529 or 429 before the first token</text>
+<text x="180" y="275" font-size="13" text-anchor="middle" style="fill:var(--muted)">try provider B within the deadline;</text>
+<text x="180" y="293" font-size="13" text-anchor="middle" style="fill:var(--muted)">the client sees only a slower start</text>
+<rect x="380" y="235" width="310" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="535" y="257" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">the stream dies after 200 tokens</text>
+<text x="535" y="275" font-size="13" text-anchor="middle" style="fill:var(--muted)">send an error event; bill the 200 seen;</text>
+<text x="535" y="293" font-size="13" text-anchor="middle" style="fill:var(--muted)">a resume is a new request with new cost</text>
+<text x="20" y="345" font-size="13" text-anchor="start" style="fill:var(--muted)">Deadlines are set per class, from that class's first-token and per-token times</text>
+<text x="20" y="365" font-size="13" text-anchor="start" style="fill:var(--muted)">in the sheet of section 8.</text>
+</svg>

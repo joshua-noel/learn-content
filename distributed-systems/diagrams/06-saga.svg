@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">A saga commits one local transaction at a time and undoes with compensations</title>
+<desc id="d">A trip booking as three steps. Reserve a seat commits. Send a confirmation email commits and cannot be undone. Charge the card fails. The saga then runs compensations in reverse: the email cannot be undone, and the seat reservation is released, after three attempts in my run. Between the first commit and the end, other readers can see the seat held.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="20" y="40" width="200" height="70" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">1. Reserve seat</text>
+<text x="120" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">committed</text>
+<line x1="220" y1="75" x2="258" y2="75" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="260" y="40" width="200" height="70" rx="8" style="fill:var(--c6);stroke:var(--c6);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">2. Send email</text>
+<text x="360" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">committed, cannot undo</text>
+<line x1="460" y1="75" x2="498" y2="75" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="500" y="40" width="200" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="600" y="71.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">3. Charge card</text>
+<text x="600" y="89.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">FAILS</text>
+<text x="20" y="28" font-size="13" text-anchor="start" style="fill:var(--muted)">Forward steps, each a local transaction that commits for everyone to see</text>
+<rect x="20" y="190" width="200" height="70" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120" y="221.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Release seat</text>
+<text x="120" y="239.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">done after 3 attempts</text>
+<rect x="260" y="190" width="200" height="70" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="221.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Email</text>
+<text x="360" y="239.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">cannot be undone</text>
+<line x1="240" y1="225" x2="222" y2="225" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<line x1="500" y1="112" x2="500" y2="150" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<path d="M 500 150 L 360 150 L 360 188" style="fill:none;stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<text x="380" y="168" font-size="13" text-anchor="start" style="fill:var(--fg)">compensate in reverse order</text>
+<text x="20" y="288" font-size="13" text-anchor="start" style="fill:var(--fg)">Between step 1 and the end, other readers see the seat held. A compensation can fail</text>
+<text x="20" y="306" font-size="13" text-anchor="start" style="fill:var(--muted)">and be retried, so it must be safe to repeat (Lecture 2). A run of my code, not a real system.</text>
+</svg>

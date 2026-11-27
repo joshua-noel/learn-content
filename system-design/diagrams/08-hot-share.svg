@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">Rejected holds against the hottest section share</title>
+<desc id="d">Line chart for the partitioned design. At 80 percent of demand or below, zero holds are rejected. At 85 percent, 750 are rejected, at 90 percent 1500, and at 100 percent 3000.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<line x1="80" y1="270" x2="680" y2="270" style="stroke:var(--fg);stroke-width:1.5"/>
+<line x1="80" y1="270" x2="80" y2="60" style="stroke:var(--fg);stroke-width:1.5"/>
+<path d="M80.0 270.0 L86.0 270.0 L92.0 270.0 L98.0 270.0 L104.0 270.0 L110.0 270.0 L116.0 270.0 L122.0 270.0 L128.0 270.0 L134.0 270.0 L140.0 270.0 L146.0 270.0 L152.0 270.0 L158.0 270.0 L164.0 270.0 L170.0 270.0 L176.0 270.0 L182.0 270.0 L188.0 270.0 L194.0 270.0 L200.0 270.0 L206.0 270.0 L212.0 270.0 L218.0 270.0 L224.0 270.0 L230.0 270.0 L236.0 270.0 L242.0 270.0 L248.0 270.0 L254.0 270.0 L260.0 270.0 L266.0 270.0 L272.0 270.0 L278.0 270.0 L284.0 270.0 L290.0 270.0 L296.0 270.0 L302.0 270.0 L308.0 270.0 L314.0 270.0 L320.0 270.0 L326.0 270.0 L332.0 270.0 L338.0 270.0 L344.0 270.0 L350.0 270.0 L356.0 270.0 L362.0 270.0 L368.0 270.0 L374.0 270.0 L380.0 270.0 L386.0 270.0 L392.0 270.0 L398.0 270.0 L404.0 270.0 L410.0 270.0 L416.0 270.0 L422.0 270.0 L428.0 270.0 L434.0 270.0 L440.0 270.0 L446.0 270.0 L452.0 270.0 L458.0 270.0 L464.0 270.0 L470.0 270.0 L476.0 270.0 L482.0 270.0 L488.0 270.0 L494.0 270.0 L500.0 270.0 L506.0 270.0 L512.0 270.0 L518.0 270.0 L524.0 265.3 L530.0 258.3 L536.0 251.2 L542.0 244.2 L548.0 237.2 L554.0 230.2 L560.0 223.1 L566.0 216.1 L572.0 209.1 L578.0 202.0 L584.0 195.0 L590.0 188.0 L596.0 180.9 L602.0 173.9 L608.0 166.9 L614.0 159.8 L620.0 152.8 L626.0 145.8 L632.0 138.8 L638.0 131.7 L644.0 124.7 L650.0 117.7 L656.0 110.6 L662.0 103.6 L668.0 96.6 L674.0 89.5 L680.0 82.5" style="fill:none;stroke:var(--c5);stroke-width:3"/>
+<text x="80.0" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">25%</text>
+<text x="200.0" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">40%</text>
+<text x="360.0" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">60%</text>
+<text x="520.0" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">80%</text>
+<text x="680.0" y="290" font-size="13" text-anchor="middle" style="fill:var(--muted)">100%</text>
+<text x="72" y="275.0" font-size="13" text-anchor="end" style="fill:var(--muted)">0</text>
+<text x="72" y="212.5" font-size="13" text-anchor="end" style="fill:var(--muted)">1,000</text>
+<text x="72" y="150.0" font-size="13" text-anchor="end" style="fill:var(--muted)">2,000</text>
+<text x="72" y="87.5" font-size="13" text-anchor="end" style="fill:var(--muted)">3,000</text>
+<line x1="520.0" y1="270" x2="520.0" y2="70" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="514.0" y="86" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--c6)">break-even 80%</text>
+<circle cx="560.0" cy="223.125" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="552.0" y="213.125" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">750</text>
+<circle cx="600.0" cy="176.25" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="592.0" y="166.25" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">1,500</text>
+<circle cx="680.0" cy="82.5" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="672.0" y="72.5" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">3,000</text>
+<text x="380.0" y="314" font-size="14" text-anchor="middle" style="fill:var(--muted)">Share of the 500 holds per second on the hottest section</text>
+<text x="20" y="40" font-size="14" text-anchor="start" style="fill:var(--muted)">Holds rejected in 30 s</text>
+</svg>

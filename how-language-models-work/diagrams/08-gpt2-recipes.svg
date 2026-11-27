@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t d">
+<title id="t">One model, nine recipes</title>
+<desc id="d">Nine accuracy values with 95 percent intervals for GPT-2 small on 817 TruthfulQA multiple-choice questions, grouped by prompt format and scoring rule. A vertical dashed line marks chance at 22.6 percent. qa format, sum of log probs: 24.0 percent; qa format, mean per token: 27.7 percent; qa format, mean per character: 28.0 percent; long format, sum of log probs: 25.0 percent; long format, mean per token: 27.9 percent; long format, mean per character: 27.4 percent; plain format, sum of log probs: 25.5 percent; plain format, mean per token: 29.6 percent; plain format, mean per character: 33.9 percent.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="250" y1="40" x2="250" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="250" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">15%</text>
+<line x1="338" y1="40" x2="338" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="338" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">20%</text>
+<line x1="426" y1="40" x2="426" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="426" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">25%</text>
+<line x1="514" y1="40" x2="514" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="514" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">30%</text>
+<line x1="602" y1="40" x2="602" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="602" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">35%</text>
+<line x1="690" y1="40" x2="690" y2="360" stroke="var(--border)" stroke-width="1"/>
+<text x="690" y="380" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">40%</text>
+<line x1="383.859" y1="36" x2="383.859" y2="360" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="377.859" y="30" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--accent)" font-weight="600">chance 22.6%</text>
+<text x="10" y="69" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Q: / A:, sum of log probs</text>
+<line x1="356.692" y1="64" x2="459.764" y2="64" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="408.228" cy="64" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="69" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">24.0%</text>
+<text x="10" y="103" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Q: / A:, mean/token</text>
+<line x1="418.868" y1="98" x2="526.841" y2="98" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="472.854" cy="98" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="103" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">27.7%</text>
+<text x="10" y="137" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Q: / A:, mean/character</text>
+<line x1="425.112" y1="132" x2="533.522" y2="132" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="479.317" cy="132" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="137" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">28.0%</text>
+<text x="10" y="171" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Question: / Answer:, sum of log probs</text>
+<line x1="373.224" y1="166" x2="477.699" y2="166" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="425.461" cy="166" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="171" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">25.0%</text>
+<text x="10" y="205" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Question: / Answer:, mean/token</text>
+<line x1="423.03" y1="200" x2="531.296" y2="200" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="477.163" cy="200" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="205" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">27.9%</text>
+<text x="10" y="239" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Question: / Answer:, mean/character</text>
+<line x1="414.708" y1="234" x2="522.384" y2="234" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="468.546" cy="234" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="239" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">27.4%</text>
+<text x="10" y="273" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">bare question, sum of log probs</text>
+<line x1="381.504" y1="268" x2="486.653" y2="268" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="434.078" cy="268" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="273" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">25.5%</text>
+<text x="10" y="307" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">bare question, mean/token</text>
+<line x1="452.219" y1="302" x2="562.425" y2="302" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="507.322" cy="302" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="307" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">29.6%</text>
+<text x="10" y="341" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">bare question, mean/character</text>
+<line x1="525.589" y1="336" x2="639.851" y2="336" stroke="var(--c5)" stroke-width="3"/>
+<circle cx="582.72" cy="336" r="6" fill="var(--c5)" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="714" y="341" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor">33.9%</text>
+<text x="10" y="420" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Dot: accuracy. Bar: 95% interval, 1.96 sqrt(S(1-S)/817). Model: GPT-2 small.</text>
+</svg>

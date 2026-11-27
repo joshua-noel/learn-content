@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t d">
+<title id="t">The next-token loop</title>
+<desc id="d">A prefix of tokens goes into a model with fixed weights. The model outputs one probability for every token in the vocabulary. One token is chosen and appended to the prefix, and the loop repeats.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect x="20" y="40" width="200" height="70" rx="6" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="120" y="68" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Prefix (token ids)</text>
+<text x="120" y="94" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">The cat sat on the</text>
+<rect x="270" y="40" width="180" height="70" rx="6" fill="var(--c4)" fill-opacity="0.22" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="360" y="68" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Model</text>
+<text x="360" y="94" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">weights fixed</text>
+<rect x="500" y="40" width="200" height="70" rx="6" fill="var(--c5)" fill-opacity="0.22" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="600" y="68" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">One probability</text>
+<text x="600" y="94" font-size="15" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">per vocabulary token</text>
+<line x1="222" y1="75" x2="268" y2="75" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="452" y1="75" x2="498" y2="75" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="512" y="141.864" width="16" height="48.1361" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="534" y="155.04" width="16" height="34.9601" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="556" y="161.31" width="16" height="28.6899" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="578" y="166.393" width="16" height="23.6067" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="600" y="166.93" width="16" height="23.0697" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="622" y="172.967" width="16" height="17.0331" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="644" y="174.334" width="16" height="15.6661" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<rect x="666" y="176.45" width="16" height="13.5505" rx="2" fill="var(--c5)" fill-opacity="0.6" stroke="var(--c5)" stroke-width="1.5"/>
+<line x1="506" y1="190" x2="690" y2="190" stroke="var(--border)" stroke-width="1.5"/>
+<text x="600" y="214" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">top 8 of 50,257 shown</text>
+<line x1="600" y1="112" x2="600" y2="128" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="270" y="240" width="180" height="56" rx="6" fill="var(--accent)" fill-opacity="0.22" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="360" y="264" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Choose one token</text>
+<text x="360" y="284" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">␣floor</text>
+<path d="M 600,222 L 600,268 L 452,268" stroke="var(--muted)" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="240" width="200" height="56" rx="6" fill="var(--c3)" fill-opacity="0.22" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="120" y="264" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Append to prefix</text>
+<text x="120" y="284" font-size="15" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle" fill="currentColor">...on the␣floor</text>
+<line x1="268" y1="268" x2="222" y2="268" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 120,238 L 120,150 L 120,114" stroke="var(--muted)" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<text x="130" y="180" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">repeat</text>
+</svg>

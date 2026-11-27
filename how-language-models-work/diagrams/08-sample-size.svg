@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">How the interval narrows with the number of items</title>
+<desc id="d">Half-width of the 95 percent interval on a score of 58 percent against the number of items on a log axis. The solid curve assumes independent items: 9.7 points at 100 items, 3.4 at 817 and 1.0 at 10,000. A dashed curve is 1.47 times wider, the ratio in my simulation where questions come in groups of five that share a passage.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="80.0" y1="330.0" x2="680.0" y2="330.0" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="80.0" y1="330.0" x2="80.0" y2="34.0" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="149.4" y1="330.0" x2="149.4" y2="335.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="149.4" y="354.0" font-size="14" text-anchor="middle" fill="var(--muted)">100</text>
+<line x1="380.0" y1="330.0" x2="380.0" y2="335.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="380.0" y="354.0" font-size="14" text-anchor="middle" fill="var(--muted)">1,000</text>
+<line x1="610.6" y1="330.0" x2="610.6" y2="335.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="610.6" y="354.0" font-size="14" text-anchor="middle" fill="var(--muted)">10,000</text>
+<line x1="75.0" y1="330.0" x2="80.0" y2="330.0" stroke="var(--border)" stroke-width="1.5"/>
+<text x="71.0" y="335.0" font-size="14" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="75.0" y1="226.4" x2="80.0" y2="226.4" stroke="var(--border)" stroke-width="1.5"/>
+<text x="71.0" y="231.4" font-size="14" text-anchor="end" fill="var(--muted)">5</text>
+<line x1="75.0" y1="122.9" x2="80.0" y2="122.9" stroke="var(--border)" stroke-width="1.5"/>
+<text x="71.0" y="127.9" font-size="14" text-anchor="end" fill="var(--muted)">10</text>
+<text x="680.0" y="378.0" font-size="14" text-anchor="end" fill="var(--muted)">items</text>
+<text x="10.0" y="22.0" font-size="14" text-anchor="start" fill="var(--muted)">95% half-width, points</text>
+<polyline points="80.0,46.6 85.0,53.6 90.0,60.4 95.0,67.1 100.0,73.5 105.0,79.9 110.0,86.0 115.0,92.0 120.0,97.9 125.0,103.6 130.0,109.2 135.0,114.7 140.0,120.0 145.0,125.2 150.0,130.2 155.0,135.1 160.0,139.9 165.0,144.6 170.0,149.2 175.0,153.6 180.0,158.0 185.0,162.2 190.0,166.4 195.0,170.4 200.0,174.3 205.0,178.2 210.0,181.9 215.0,185.6 220.0,189.1 225.0,192.6 230.0,196.0 235.0,199.3 240.0,202.5 245.0,205.7 250.0,208.7 255.0,211.7 260.0,214.6 265.0,217.5 270.0,220.3 275.0,223.0 280.0,225.6 285.0,228.2 290.0,230.7 295.0,233.1 300.0,235.5 305.0,237.9 310.0,240.1 315.0,242.3 320.0,244.5 325.0,246.6 330.0,248.7 335.0,250.7 340.0,252.6 345.0,254.5 350.0,256.4 355.0,258.2 360.0,260.0 365.0,261.7 370.0,263.4 375.0,265.0 380.0,266.6 385.0,268.2 390.0,269.7 395.0,271.2 400.0,272.7 405.0,274.1 410.0,275.4 415.0,276.8 420.0,278.1 425.0,279.4 430.0,280.6 435.0,281.8 440.0,283.0 445.0,284.2 450.0,285.3 455.0,286.4 460.0,287.5 465.0,288.5 470.0,289.6 475.0,290.6 480.0,291.5 485.0,292.5 490.0,293.4 495.0,294.3 500.0,295.2 505.0,296.1 510.0,296.9 515.0,297.7 520.0,298.5 525.0,299.3 530.0,300.0 535.0,300.8 540.0,301.5 545.0,302.2 550.0,302.9 555.0,303.6 560.0,304.2 565.0,304.8 570.0,305.5 575.0,306.1 580.0,306.7 585.0,307.2 590.0,307.8 595.0,308.3 600.0,308.9 605.0,309.4 610.0,309.9 615.0,310.4 620.0,310.9 625.0,311.4 630.0,311.8 635.0,312.3 640.0,312.7 645.0,313.1 650.0,313.5 655.0,313.9 660.0,314.3 665.0,314.7 670.0,315.1 675.0,315.5 680.0,315.8" fill="none" stroke="var(--c5)" stroke-width="2.5"/>
+<polyline points="160.0,50.6 165.0,57.5 170.0,64.2 175.0,70.8 180.0,77.2 185.0,83.4 190.0,89.5 195.0,95.4 200.0,101.2 205.0,106.8 210.0,112.3 215.0,117.7 220.0,122.9 225.0,128.0 230.0,133.0 235.0,137.9 240.0,142.6 245.0,147.2 250.0,151.7 255.0,156.1 260.0,160.4 265.0,164.6 270.0,168.7 275.0,172.7 280.0,176.5 285.0,180.3 290.0,184.0 295.0,187.6 300.0,191.1 305.0,194.5 310.0,197.9 315.0,201.1 320.0,204.3 325.0,207.4 330.0,210.4 335.0,213.4 340.0,216.3 345.0,219.1 350.0,221.8 355.0,224.5 360.0,227.1 365.0,229.6 370.0,232.1 375.0,234.5 380.0,236.9 385.0,239.1 390.0,241.4 395.0,243.6 400.0,245.7 405.0,247.8 410.0,249.8 415.0,251.8 420.0,253.7 425.0,255.6 430.0,257.4 435.0,259.2 440.0,261.0 445.0,262.7 450.0,264.3 455.0,265.9 460.0,267.5 465.0,269.1 470.0,270.6 475.0,272.0 480.0,273.5 485.0,274.9 490.0,276.2 495.0,277.5 500.0,278.8 505.0,280.1 510.0,281.3 515.0,282.5 520.0,283.7 525.0,284.8 530.0,286.0 535.0,287.0 540.0,288.1 545.0,289.1 550.0,290.1 555.0,291.1 560.0,292.1 565.0,293.0 570.0,293.9 575.0,294.8 580.0,295.7 585.0,296.5 590.0,297.4 595.0,298.2 600.0,298.9 605.0,299.7 610.0,300.5 615.0,301.2 620.0,301.9 625.0,302.6 630.0,303.3 635.0,303.9 640.0,304.6 645.0,305.2 650.0,305.8 655.0,306.4 660.0,307.0 665.0,307.6 670.0,308.1 675.0,308.6 680.0,309.2" fill="none" stroke="var(--muted)" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="149.4" cy="129.6" r="5" fill="var(--accent)" stroke="none" stroke-width="1.5"/>
+<circle cx="359.8" cy="259.9" r="5" fill="var(--accent)" stroke="none" stroke-width="1.5"/>
+<circle cx="610.6" cy="310.0" r="5" fill="var(--accent)" stroke="none" stroke-width="1.5"/>
+<text x="680.0" y="62.0" font-size="14" text-anchor="end" fill="var(--muted)">Dots, 95% half-width:</text>
+<text x="680.0" y="84.0" font-size="14" text-anchor="end" fill="currentColor">100 items: 9.7 points</text>
+<text x="680.0" y="106.0" font-size="14" text-anchor="end" fill="currentColor">817 items: 3.4 points</text>
+<text x="680.0" y="128.0" font-size="14" text-anchor="end" fill="currentColor">10,000 items: 1.0 point</text>
+<text x="406.3" y="193.3" font-size="14" text-anchor="start" fill="var(--muted)">grouped questions (my simulation)</text>
+<text x="159.0" y="267.9" font-size="14" text-anchor="start" fill="var(--c5)">independent items</text>
+<text x="10.0" y="392.0" font-size="14" text-anchor="start" fill="var(--muted)">Score 58 percent. The formula is 1.96 times the square root of S(1 - S) / N.</text>
+</svg>

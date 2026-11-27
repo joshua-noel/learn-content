@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t d">
+<title id="t">If the coordinator dies after the votes, both participants are stuck holding their locks</title>
+<desc id="d">The same sequence as before, with the coordinator crashing after both participants voted YES. The participants are prepared and in doubt. Neither can abort, because the coordinator may have decided to commit and told the other. Neither can commit, because the other may have voted no. They wait, holding their locks, until the coordinator comes back.</desc>
+<defs><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--c4)"/></marker></defs>
+<rect x="56" y="8" width="128" height="34" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="120" y="30" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Participant A</text>
+<line x1="120" y1="42" x2="120" y2="296" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="316" y="8" width="128" height="34" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="380" y="30" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Coordinator</text>
+<line x1="380" y1="42" x2="380" y2="296" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<rect x="576" y="8" width="128" height="34" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="640" y="30" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Participant B</text>
+<line x1="640" y1="42" x2="640" y2="296" style="stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4"/>
+<line x1="376" y1="66" x2="124" y2="88" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<line x1="124" y1="198" x2="376" y2="220" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<line x1="384" y1="66" x2="636" y2="88" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<line x1="636" y1="198" x2="384" y2="220" style="stroke:var(--c4);stroke-width:2" marker-end="url(#ah-c4)"/>
+<text x="366" y="60" font-size="13" text-anchor="end" style="fill:var(--fg)">PREPARE</text>
+<text x="394" y="60" font-size="13" text-anchor="start" style="fill:var(--fg)">PREPARE</text>
+<text x="134" y="192" font-size="13" text-anchor="start" style="fill:var(--fg)">YES</text>
+<text x="626" y="192" font-size="13" text-anchor="end" style="fill:var(--fg)">YES</text>
+<line x1="371" y1="247" x2="389" y2="265" style="stroke:var(--c5);stroke-width:4"/>
+<line x1="371" y1="265" x2="389" y2="247" style="stroke:var(--c5);stroke-width:4"/>
+<text x="398" y="262" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">crash</text>
+<rect x="112" y="198" width="16" height="94" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.75"/>
+<rect x="632" y="198" width="16" height="94" rx="2" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.75"/>
+<text x="136" y="226" font-size="13" text-anchor="start" style="fill:var(--fg)">in doubt:</text>
+<text x="136" y="244" font-size="13" text-anchor="start" style="fill:var(--fg)">voted YES, no decision</text>
+<text x="624" y="294" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--fg)">locks held</text>
+<rect x="20" y="304" width="680" height="84" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.12"/>
+<text x="360" y="333" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Neither participant can decide</text>
+<text x="360" y="351" font-size="13" text-anchor="middle" style="fill:var(--muted)">Abort? The coordinator may already have told the other participant to commit.</text>
+<text x="360" y="369" font-size="13" text-anchor="middle" style="fill:var(--muted)">Commit? The other participant may have voted no. Both wait until the coordinator is back.</text>
+</svg>

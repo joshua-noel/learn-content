@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" font-family="system-ui, sans-serif">
+  <title>A broker and a sandboxed target</title>
+  <desc>Two zones. On the left, outside the sandbox, a privileged broker holds the policy and the real resources, the file store and the network. On the right, inside a dashed sandbox boundary, the target process runs the risky code and holds no authority of its own. The target sends a request across the boundary; the broker checks it against policy and either performs the one allowed action or refuses it.</desc>
+  <defs><marker id="m-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="m-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="430" y="20" width="278" height="256" rx="10" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="442" y="40" text-anchor="start" font-size="13" fill="var(--muted)">Sandbox: the target</text>
+  <rect x="450" y="70" width="240" height="80" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="570" y="98" text-anchor="middle" font-size="14" fill="currentColor">Target</text>
+  <text x="570" y="115.2" text-anchor="middle" font-size="13" fill="var(--muted)">parses hostile input,</text>
+  <text x="570" y="132.1" text-anchor="middle" font-size="13" fill="var(--muted)">holds no authority</text>
+  <rect x="450" y="190" width="240" height="60" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="570" y="216.45" text-anchor="middle" font-size="14" fill="currentColor">Refused</text>
+  <text x="570" y="233.65" text-anchor="middle" font-size="13" fill="var(--muted)">not in the policy</text>
+  <rect x="12" y="20" width="220" height="70" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="122" y="51.45" text-anchor="middle" font-size="14" fill="currentColor">Broker</text>
+  <text x="122" y="68.65" text-anchor="middle" font-size="13" fill="var(--muted)">privileged, small, outside</text>
+  <rect x="12" y="110" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="122" y="136.45" text-anchor="middle" font-size="14" fill="currentColor">Policy</text>
+  <text x="122" y="153.65" text-anchor="middle" font-size="13" fill="var(--muted)">what each target may ask</text>
+  <rect x="12" y="190" width="220" height="60" rx="8" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="122" y="216.45" text-anchor="middle" font-size="14" fill="currentColor">File store, network</text>
+  <text x="122" y="233.65" text-anchor="middle" font-size="13" fill="var(--muted)">the real resources</text>
+  <line x1="450" y1="100" x2="232" y2="55" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="258" y="38" text-anchor="start" font-size="13" fill="var(--muted)">request</text>
+  <line x1="232" y1="70" x2="450" y2="125" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="244" y="128" text-anchor="start" font-size="13" fill="var(--muted)">one allowed result</text>
+  <line x1="122" y1="90" x2="122" y2="110" stroke="var(--c5)" stroke-width="2" marker-end="url(#m-c5)"/>
+  <line x1="122" y1="170" x2="122" y2="190" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="232" y1="165" x2="450" y2="215" stroke="var(--c6)" stroke-width="2" marker-end="url(#m-c6)"/>
+  <text x="262" y="232" text-anchor="start" font-size="13" fill="var(--muted)">anything else</text>
+  <text x="12" y="300" text-anchor="start" font-size="13" fill="var(--muted)">The target can ask. Only the broker acts, and only as far as the policy allows.</text>
+</svg>

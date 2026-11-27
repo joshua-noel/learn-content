@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t d">
+<title id="t">The agent loop as a state machine</title>
+<desc id="d">Three working states in a ring: call the model, route on its stop reason, run tools, and return through a guard that checks step and budget caps. Four exits leave from the router: done, truncated, refused, and unknown. The guard has its own exit when a cap is hit.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker><marker id="ah-c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c1)"/></marker><marker id="ah-c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker><marker id="ah-c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c3)"/></marker><marker id="ah-c4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c4)"/></marker><marker id="ah-c5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c5)"/></marker><marker id="ah-c6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c6)"/></marker><marker id="ah-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker><marker id="ah-border" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--border)"/></marker></defs>
+<rect x="285" y="10" width="150" height="46" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+<text x="360.0" y="28.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">STOPPED</tspan></text>
+<text x="360.0" y="48.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">cap hit</tspan></text>
+<rect x="285" y="90" width="150" height="46" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="360.0" y="108.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">GUARD</tspan></text>
+<text x="360.0" y="128.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">steps? budget?</tspan></text>
+<rect x="40" y="185" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--c1)" stroke-width="2"/>
+<text x="115.0" y="212.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="115.0">CALL_MODEL</tspan></text>
+<text x="115.0" y="232.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="115.0">send messages + tools</tspan></text>
+<rect x="285" y="185" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="360.0" y="212.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="360.0">ROUTE</tspan></text>
+<text x="360.0" y="232.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360.0">read stop_reason</tspan></text>
+<rect x="530" y="185" width="150" height="64" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+<text x="605.0" y="212.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="605.0">RUN_TOOLS</tspan></text>
+<text x="605.0" y="232.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="605.0">validate, execute</tspan></text>
+<polyline points="190,217 285,217" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="237" y="208" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="237">response</tspan></text>
+<polyline points="435,217 530,217" fill="none" stroke="var(--c1)" stroke-width="2" marker-end="url(#ah-c1)"/>
+<text x="482" y="208" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="482">tool_use</tspan></text>
+<polyline points="605,185 605,113 435,113" fill="none" stroke="var(--c3)" stroke-width="2" marker-end="url(#ah-c3)"/>
+<text x="598" y="160" font-size="13" text-anchor="end" fill="var(--muted)"><tspan x="598">results</tspan><tspan x="598" dy="16.25">appended</tspan></text>
+<polyline points="285,113 115,113 115,185" fill="none" stroke="var(--accent)" stroke-width="2" marker-end="url(#ah-accent)"/>
+<text x="200" y="104" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="200">under cap</tspan></text>
+<polyline points="360,90 360,56" fill="none" stroke="var(--c6)" stroke-width="2" marker-end="url(#ah-c6)"/>
+<line x1="360" y1="249" x2="360" y2="290" stroke="var(--muted)" stroke-width="1.5"/>
+<line x1="97" y1="290" x2="622" y2="290" stroke="var(--muted)" stroke-width="1.5"/>
+<polyline points="97,290 97,330" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<rect x="30" y="330" width="135" height="60" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+<text x="97.5" y="355.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="97.5">DONE</tspan></text>
+<text x="97.5" y="375.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="97.5">end_turn</tspan></text>
+<polyline points="272,290 272,330" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<rect x="205" y="330" width="135" height="60" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+<text x="272.5" y="355.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="272.5">TRUNCATED</tspan></text>
+<text x="272.5" y="375.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="272.5">max_tokens</tspan></text>
+<polyline points="447,290 447,330" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<rect x="380" y="330" width="135" height="60" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+<text x="447.5" y="355.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="447.5">REFUSED</tspan></text>
+<text x="447.5" y="375.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="447.5">refusal</tspan></text>
+<polyline points="622,290 622,330" fill="none" stroke="var(--muted)" stroke-width="2" marker-end="url(#ah-muted)"/>
+<rect x="555" y="330" width="135" height="60" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+<text x="622.5" y="355.5" font-size="14" text-anchor="middle" fill="currentColor" font-weight="600"><tspan x="622.5">ERROR</tspan></text>
+<text x="622.5" y="375.0" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="622.5">anything else</tspan></text>
+<text x="360" y="404" font-size="13" text-anchor="middle" fill="var(--muted)"><tspan x="360">Every exit is a state your code names. None is left to the model.</tspan></text>
+</svg>

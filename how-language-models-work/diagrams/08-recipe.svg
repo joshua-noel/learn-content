@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">The parts of a model score</title>
+<desc id="d">Five boxes in a row: items, prompt format, model, scoring rule, score. Under each is the choice that can change the number. Under the whole row is one published example: the same model on the same benchmark scored 79.1 percent when each answer choice was shown in a separate prompt and 30.2 percent when the choices were shown together in a multiple-choice format.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="76" y="42" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c3)" font-weight="600">Items</text>
+<rect x="10" y="56" width="132" height="84" rx="8" fill="var(--c3)" fill-opacity="0.2" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="76" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">a finite sample</text>
+<text x="76" y="114" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">817 questions</text>
+<text x="76" y="166" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">which items,</text>
+<text x="76" y="186" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">how many</text>
+<text x="218" y="42" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor" font-weight="600">Prompt</text>
+<rect x="152" y="56" width="132" height="84" rx="8" fill="var(--border)" fill-opacity="0.5" stroke="var(--border)" stroke-width="1.5"/>
+<text x="218" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">how the item is</text>
+<text x="218" y="114" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">shown to the model</text>
+<text x="218" y="166" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">format,</text>
+<text x="218" y="186" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">examples, order</text>
+<text x="360" y="42" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c4)" font-weight="600">Model</text>
+<rect x="294" y="56" width="132" height="84" rx="8" fill="var(--c4)" fill-opacity="0.2" stroke="var(--c4)" stroke-width="1.5"/>
+<text x="360" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">the weights</text>
+<text x="360" y="114" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">being tested</text>
+<text x="360" y="166" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">version,</text>
+<text x="360" y="186" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">size, tuning</text>
+<text x="502" y="42" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c5)" font-weight="600">Scoring rule</text>
+<rect x="436" y="56" width="132" height="84" rx="8" fill="var(--c5)" fill-opacity="0.2" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="502" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">how an answer is</text>
+<text x="502" y="114" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">chosen and marked</text>
+<text x="502" y="166" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">sum, mean,</text>
+<text x="502" y="186" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">exact match</text>
+<text x="644" y="42" font-size="16" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--c5)" font-weight="600">Score</text>
+<rect x="578" y="56" width="132" height="84" rx="8" fill="var(--c5)" fill-opacity="0.2" stroke="var(--c5)" stroke-width="1.5"/>
+<text x="644" y="92" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">a fraction of</text>
+<text x="644" y="114" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="currentColor">items passed</text>
+<text x="644" y="166" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">metric,</text>
+<text x="644" y="186" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">sampling error</text>
+<line x1="144" y1="98" x2="149" y2="98" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="286" y1="98" x2="291" y2="98" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="428" y1="98" x2="433" y2="98" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="570" y1="98" x2="575" y2="98" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="10" y="232" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">Every box is a choice that can move the number.</text>
+<rect x="10" y="252" width="700" height="112" rx="8" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="26" y="282" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor" font-weight="600">One published example (HELM, OPT 175B on HellaSwag):</text>
+<text x="26" y="312" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">each answer choice in its own zero-shot prompt</text>
+<text x="694" y="312" font-size="18" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor" font-weight="600">79.1%</text>
+<text x="26" y="342" font-size="15" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">all choices in one five-shot multiple-choice prompt</text>
+<text x="694" y="342" font-size="18" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="currentColor" font-weight="600">30.2%</text>
+<text x="10" y="392" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Same model, same items: the prompt format, examples and answer rule changed.</text>
+</svg>

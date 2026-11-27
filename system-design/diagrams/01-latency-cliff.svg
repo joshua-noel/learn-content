@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t d">
+<title id="t">Mean time in the system rises sharply as utilization approaches 100 percent</title>
+<desc id="d">A curve of mean latency for a 40 millisecond request against utilization. Points: 50 percent gives 80 ms, 80 percent gives 200 ms, 90 percent gives 400 ms, 95 percent gives 800 ms.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:currentColor"/></marker></defs>
+<line x1="80" y1="290" x2="680" y2="290" style="stroke:var(--fg);stroke-width:1.5"/>
+<line x1="80" y1="290" x2="80" y2="50" style="stroke:var(--fg);stroke-width:1.5"/>
+<path d="M92.0 279.6 L98.0 279.5 L104.0 279.4 L110.0 279.2 L116.0 279.1 L122.0 279.0 L128.0 278.9 L134.0 278.8 L140.0 278.6 L146.0 278.5 L152.0 278.4 L158.0 278.3 L164.0 278.1 L170.0 278.0 L176.0 277.8 L182.0 277.7 L188.0 277.5 L194.0 277.4 L200.0 277.2 L206.0 277.1 L212.0 276.9 L218.0 276.7 L224.0 276.5 L230.0 276.4 L236.0 276.2 L242.0 276.0 L248.0 275.8 L254.0 275.6 L260.0 275.4 L266.0 275.2 L272.0 275.0 L278.0 274.7 L284.0 274.5 L290.0 274.3 L296.0 274.0 L302.0 273.8 L308.0 273.5 L314.0 273.2 L320.0 273.0 L326.0 272.7 L332.0 272.4 L338.0 272.1 L344.0 271.7 L350.0 271.4 L356.0 271.1 L362.0 270.7 L368.0 270.3 L374.0 270.0 L380.0 269.6 L386.0 269.1 L392.0 268.7 L398.0 268.3 L404.0 267.8 L410.0 267.3 L416.0 266.8 L422.0 266.2 L428.0 265.7 L434.0 265.1 L440.0 264.4 L446.0 263.8 L452.0 263.1 L458.0 262.4 L464.0 261.6 L470.0 260.8 L476.0 259.9 L482.0 259.0 L488.0 258.1 L494.0 257.0 L500.0 255.9 L506.0 254.8 L512.0 253.5 L518.0 252.1 L524.0 250.7 L530.0 249.1 L536.0 247.4 L542.0 245.6 L548.0 243.5 L554.0 241.3 L560.0 238.9 L566.0 236.2 L572.0 233.2 L578.0 229.9 L584.0 226.1 L590.0 221.9 L596.0 217.0 L602.0 211.4 L608.0 204.8 L614.0 197.1 L620.0 187.8 L626.0 176.4 L632.0 162.2 L638.0 144.0 L644.0 119.6 L650.0 85.6" style="fill:none;stroke:var(--c2);stroke-width:3"/>
+<circle cx="380.0" cy="269.55555555555554" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="370.0" y="257.55555555555554" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">50%: 80 ms</text>
+<circle cx="560.0" cy="238.88888888888889" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="550.0" y="226.88888888888889" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">80%: 200 ms</text>
+<circle cx="620.0" cy="187.77777777777777" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="610.0" y="175.77777777777777" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">90%: 400 ms</text>
+<circle cx="650.0" cy="85.55555555555554" r="6" style="fill:var(--accent)" fill-opacity="1"/>
+<text x="640.0" y="73.55555555555554" font-size="14" text-anchor="end" font-weight="bold" style="fill:currentColor">95%: 800 ms</text>
+<text x="380.0" y="322" font-size="14" text-anchor="middle" style="fill:var(--muted)">Utilization (fraction of time busy)</text>
+<text x="20" y="34" font-size="14" text-anchor="start" style="fill:var(--muted)">Mean time in system</text>
+<text x="80.0" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">0%</text>
+<text x="230.0" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">25%</text>
+<text x="380.0" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">50%</text>
+<text x="530.0" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">75%</text>
+<text x="680.0" y="306" font-size="13" text-anchor="middle" style="fill:var(--muted)">100%</text>
+<line x1="440.0" y1="290" x2="440.0" y2="60" style="stroke:var(--c6);stroke-width:2" stroke-dasharray="6 4"/>
+<text x="434.0" y="70" font-size="14" text-anchor="end" font-weight="bold" style="fill:var(--c6)">60% target</text>
+</svg>

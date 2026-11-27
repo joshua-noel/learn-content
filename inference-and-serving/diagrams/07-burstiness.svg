@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img">
+<title>99th percentile of time to first token against arrival rate for four degrees of arrival burstiness</title>
+<desc>A line chart with a logarithmic vertical axis from 50 milliseconds to 10 seconds and a horizontal axis from 4 to 14 requests per second. A dashed line marks the one-second objective. With smooth arrivals the p99 stays below 320 milliseconds through 14 requests per second. With Poisson arrivals it is 407 milliseconds at 12 and 744 at 14. With bursty arrivals of shape 0.3 it crosses the objective between 12 and 14, at 1,048 milliseconds at 12. With very bursty arrivals of shape 0.1 it is above the objective from 6 requests per second. The same mean rate gives very different tails. This is the lecture&#x27;s simulation, not a measurement.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<line x1="80.0" y1="270.0" x2="690.0" y2="270.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="270.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<line x1="80.0" y1="270.0" x2="80.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="80.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">4</text>
+<line x1="202.0" y1="270.0" x2="202.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="202.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">6</text>
+<line x1="324.0" y1="270.0" x2="324.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="324.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">8</text>
+<line x1="446.0" y1="270.0" x2="446.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="446.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10</text>
+<line x1="568.0" y1="270.0" x2="568.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="568.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">12</text>
+<line x1="690.0" y1="270.0" x2="690.0" y2="275.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="690.0" y="292.0" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">14</text>
+<text x="385.0" y="316.0" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">Requests per second (mean arrival rate)</text>
+<text x="72.0" y="30.0" text-anchor="start" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">p99 TTFT, ms (log scale)</text>
+<line x1="75.0" y1="239.9" x2="80.0" y2="239.9" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="71.0" y="244.9" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">100</text>
+<line x1="75.0" y1="140.0" x2="80.0" y2="140.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="71.0" y="145.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">1,000</text>
+<line x1="75.0" y1="40.0" x2="80.0" y2="40.0" style="stroke:var(--fg);stroke-width:1.5;stroke-opacity:1.0;"/>
+<text x="71.0" y="45.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10,000</text>
+<line x1="80.0" y1="140.0" x2="690.0" y2="140.0" style="stroke:var(--accent);stroke-width:2;stroke-opacity:1.0;stroke-dasharray:6 4;"/>
+<path d="M80.0 252.4 L202.0 239.5 L324.0 231.6 L446.0 223.8 L568.0 212.3 L690.0 190.0" style="fill:none;fill-opacity:1.0;stroke:var(--muted);stroke-width:3.5;"/>
+<path d="M80.0 224.4 L202.0 211.1 L324.0 202.6 L446.0 193.5 L568.0 179.0 L690.0 152.8" style="fill:none;fill-opacity:1.0;stroke:var(--fg);stroke-width:3.5;"/>
+<path d="M80.0 186.7 L202.0 175.0 L324.0 161.6 L446.0 152.0 L568.0 137.9 L690.0 114.1" style="fill:none;fill-opacity:1.0;stroke:var(--c6);stroke-width:3.5;"/>
+<path d="M80.0 147.2 L202.0 134.3 L324.0 119.9 L446.0 111.5 L568.0 95.4 L690.0 76.2" style="fill:none;fill-opacity:1.0;stroke:var(--c6);stroke-width:3;stroke-dasharray:2 4;"/>
+<line x1="90.0" y1="340.0" x2="124.0" y2="340.0" style="stroke:var(--muted);stroke-width:3;stroke-opacity:1.0;"/>
+<text x="134.0" y="345.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">smooth arrivals (shape 3.0)</text>
+<line x1="390.0" y1="340.0" x2="424.0" y2="340.0" style="stroke:var(--fg);stroke-width:3;stroke-opacity:1.0;"/>
+<text x="434.0" y="345.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">Poisson (shape 1.0)</text>
+<line x1="90.0" y1="368.0" x2="124.0" y2="368.0" style="stroke:var(--c6);stroke-width:3;stroke-opacity:1.0;"/>
+<text x="134.0" y="373.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">bursty (shape 0.3)</text>
+<line x1="390.0" y1="368.0" x2="424.0" y2="368.0" style="stroke:var(--c6);stroke-width:3;stroke-opacity:1.0;stroke-dasharray:2 4;"/>
+<text x="434.0" y="373.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">very bursty (shape 0.1)</text>
+<line x1="90.0" y1="396.0" x2="124.0" y2="396.0" style="stroke:var(--accent);stroke-width:2;stroke-opacity:1.0;stroke-dasharray:6 4;"/>
+<text x="134.0" y="401.0" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">dashed: the 1 s objective</text>
+</svg>

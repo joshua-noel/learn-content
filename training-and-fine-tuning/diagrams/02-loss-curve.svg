@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" font-family="sans-serif">
+<title>Loss falls from ln V toward the count-based minimum</title>
+<desc>Loss over 600 AdamW steps for a small character-level bigram model with 21 symbols. The loss starts at 3.04, which is ln 21, and ends at 1.218, close to the minimum 1.203 that counting bigrams gives.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="260" x2="690" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<line x1="70" y1="20" x2="70" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<line x1="70" y1="260" x2="70" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="70" y="282" font-size="14" text-anchor="middle" fill="currentColor">0</text>
+<line x1="70" y1="20" x2="70" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="173.333" y1="260" x2="173.333" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="173.333" y="282" font-size="14" text-anchor="middle" fill="currentColor">100</text>
+<line x1="173.333" y1="20" x2="173.333" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="276.667" y1="260" x2="276.667" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="276.667" y="282" font-size="14" text-anchor="middle" fill="currentColor">200</text>
+<line x1="276.667" y1="20" x2="276.667" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="380" y1="260" x2="380" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="380" y="282" font-size="14" text-anchor="middle" fill="currentColor">300</text>
+<line x1="380" y1="20" x2="380" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="483.333" y1="260" x2="483.333" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="483.333" y="282" font-size="14" text-anchor="middle" fill="currentColor">400</text>
+<line x1="483.333" y1="20" x2="483.333" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="586.667" y1="260" x2="586.667" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="586.667" y="282" font-size="14" text-anchor="middle" fill="currentColor">500</text>
+<line x1="586.667" y1="20" x2="586.667" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="690" y1="260" x2="690" y2="265" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="690" y="282" font-size="14" text-anchor="middle" fill="currentColor">600</text>
+<line x1="690" y1="20" x2="690" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="260" x2="70" y2="260" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="265" font-size="14" text-anchor="end" fill="currentColor">1</text>
+<line x1="70" y1="260" x2="690" y2="260" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="150.909" x2="70" y2="150.909" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="155.909" font-size="14" text-anchor="end" fill="currentColor">2</text>
+<line x1="70" y1="150.909" x2="690" y2="150.909" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="65" y1="41.8182" x2="70" y2="41.8182" stroke="var(--fg)" stroke-width="1.5"/>
+<text x="61" y="46.8182" font-size="14" text-anchor="end" fill="currentColor">3</text>
+<line x1="70" y1="41.8182" x2="690" y2="41.8182" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="380" y="306" font-size="15" text-anchor="middle" fill="currentColor">training step</text>
+<text x="18" y="140" font-size="15" text-anchor="middle" fill="currentColor" transform="rotate(-90 18 140)">loss (nats per character)</text>
+<line x1="70" y1="36.9612" x2="690" y2="36.9612" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="70" y1="237.863" x2="690" y2="237.863" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M71.0,37.3 L74.1,40.3 L77.2,46.3 L80.3,55.3 L83.4,66.9 L86.5,80.9 L89.6,96.9 L92.7,113.4 L95.8,128.4 L98.9,141.9 L102.0,153.9 L105.1,164.5 L108.2,174.0 L111.3,182.1 L114.4,189.0 L117.5,194.9 L120.6,200.1 L123.7,204.4 L126.8,208.0 L129.9,211.2 L133.0,213.7 L136.1,215.9 L139.2,217.7 L142.3,219.3 L145.4,220.6 L148.5,221.7 L151.6,222.7 L154.7,223.7 L157.8,224.5 L160.9,225.3 L164.0,226.1 L167.1,226.7 L170.2,227.3 L173.3,227.8 L176.4,228.3 L179.5,228.6 L182.6,228.9 L185.7,229.2 L188.8,229.4 L191.9,229.6 L195.0,229.7 L198.1,229.9 L201.2,230.1 L204.3,230.3 L207.4,230.6 L210.5,230.8 L213.6,230.9 L216.7,231.0 L219.8,231.1 L222.9,231.2 L226.0,231.3 L229.1,231.5 L232.2,231.7 L235.3,231.9 L238.4,232.1 L241.5,232.2 L244.6,232.3 L247.7,232.5 L250.8,232.6 L253.9,232.6 L257.0,232.8 L260.1,232.9 L263.2,233.0 L266.3,233.2 L269.4,233.3 L272.5,233.5 L275.6,233.5 L278.7,233.6 L281.8,233.6 L284.9,233.7 L288.0,233.7 L291.1,233.7 L294.2,233.8 L297.3,233.8 L300.4,233.9 L303.5,234.0 L306.6,234.1 L309.7,234.1 L312.8,234.1 L315.9,234.1 L319.0,234.1 L322.1,234.1 L325.2,234.1 L328.3,234.1 L331.4,234.2 L334.5,234.2 L337.6,234.2 L340.7,234.2 L343.8,234.3 L346.9,234.3 L350.0,234.3 L353.1,234.4 L356.2,234.5 L359.3,234.6 L362.4,234.7 L365.5,234.7 L368.6,234.7 L371.7,234.8 L374.8,234.7 L377.9,234.7 L381.0,234.8 L384.1,234.8 L387.2,234.9 L390.3,234.9 L393.4,234.9 L396.5,235.0 L399.6,235.0 L402.7,235.1 L405.8,235.1 L408.9,235.1 L412.0,235.1 L415.1,235.2 L418.2,235.2 L421.3,235.2 L424.4,235.3 L427.5,235.3 L430.6,235.3 L433.7,235.3 L436.8,235.3 L439.9,235.3 L443.0,235.3 L446.1,235.3 L449.2,235.3 L452.3,235.4 L455.4,235.4 L458.5,235.5 L461.6,235.5 L464.7,235.5 L467.8,235.5 L470.9,235.5 L474.0,235.5 L477.1,235.5 L480.2,235.5 L483.3,235.6 L486.4,235.6 L489.5,235.6 L492.6,235.6 L495.7,235.6 L498.8,235.6 L501.9,235.6 L505.0,235.7 L508.1,235.7 L511.2,235.7 L514.3,235.8 L517.4,235.8 L520.5,235.8 L523.6,235.8 L526.7,235.8 L529.8,235.8 L532.9,235.9 L536.0,235.9 L539.1,235.9 L542.2,235.9 L545.3,235.9 L548.4,235.9 L551.5,236.0 L554.6,236.0 L557.7,236.0 L560.8,236.0 L563.9,236.0 L567.0,236.0 L570.1,236.0 L573.2,236.0 L576.3,236.0 L579.4,236.0 L582.5,236.1 L585.6,236.1 L588.7,236.1 L591.8,236.1 L594.9,236.1 L598.0,236.1 L601.1,236.1 L604.2,236.1 L607.3,236.1 L610.4,236.1 L613.5,236.1 L616.6,236.1 L619.7,236.1 L622.8,236.1 L625.9,236.1 L629.0,236.1 L632.1,236.1 L635.2,236.1 L638.3,236.1 L641.4,236.1 L644.5,236.1 L647.6,236.1 L650.7,236.1 L653.8,236.1 L656.9,236.2 L660.0,236.2 L663.1,236.2 L666.2,236.2 L669.3,236.2 L672.4,236.2 L675.5,236.2 L678.6,236.2 L681.7,236.2 L684.8,236.2 L687.9,236.2" fill="none" stroke="var(--c3)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="266.333" y="58.1818" font-size="14" text-anchor="start" fill="var(--muted)">ln 21 = 3.04 (uniform guess)</text>
+<text x="380" y="227.863" font-size="14" text-anchor="start" fill="var(--muted)">count-based minimum = 1.203</text>
+</svg>

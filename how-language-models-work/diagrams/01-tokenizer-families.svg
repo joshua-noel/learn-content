@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" font-family="system-ui, sans-serif">
+  <title>Three ways to learn and use a subword vocabulary</title>
+  <desc>Three cards, one per family. Byte pair encoding merges the most frequent pair and encodes by replaying the merges in rank order. WordPiece merges the pair with the best likelihood score and encodes by greedy longest match. Unigram starts large, prunes pieces by loss, and encodes with the most probable path. Below, the same word cut by the three families trained on the same text.</desc>
+  <rect x="12.0" y="12.0" width="224.0" height="258.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="124.0" y="40.0" text-anchor="middle" font-size="18" font-weight="600" fill="currentColor">BPE</text>
+  <text x="26.0" y="66.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Learn</text>
+  <text x="26.0" y="87.0" text-anchor="start" font-size="14" fill="currentColor">Merge the most frequent</text>
+  <text x="26.0" y="108.0" text-anchor="start" font-size="14" fill="currentColor">pair, again and again.</text>
+  <text x="26.0" y="136.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Keep</text>
+  <text x="26.0" y="157.0" text-anchor="start" font-size="14" fill="currentColor">The ordered merge list.</text>
+  <text x="26.0" y="185.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Encode</text>
+  <text x="26.0" y="206.0" text-anchor="start" font-size="14" fill="currentColor">Apply the merges by rank,</text>
+  <text x="26.0" y="227.0" text-anchor="start" font-size="14" fill="currentColor">lowest rank first.</text>
+  <rect x="248.0" y="12.0" width="224.0" height="258.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="360.0" y="40.0" text-anchor="middle" font-size="18" font-weight="600" fill="currentColor">WordPiece</text>
+  <text x="262.0" y="66.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Learn</text>
+  <text x="262.0" y="87.0" text-anchor="start" font-size="14" fill="currentColor">Merge the pair with the best</text>
+  <text x="262.0" y="108.0" text-anchor="start" font-size="14" fill="currentColor">score: count(ab) /</text>
+  <text x="262.0" y="129.0" text-anchor="start" font-size="14" fill="currentColor">(count(a) x count(b)).</text>
+  <text x="262.0" y="157.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Keep</text>
+  <text x="262.0" y="178.0" text-anchor="start" font-size="14" fill="currentColor">The vocabulary only.</text>
+  <text x="262.0" y="206.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Encode</text>
+  <text x="262.0" y="227.0" text-anchor="start" font-size="14" fill="currentColor">Longest piece that fits,</text>
+  <text x="262.0" y="248.0" text-anchor="start" font-size="14" fill="currentColor">left to right.</text>
+  <rect x="484.0" y="12.0" width="224.0" height="258.0" rx="8" fill="var(--surface)" stroke="var(--c4)" stroke-width="2"/>
+  <text x="596.0" y="40.0" text-anchor="middle" font-size="18" font-weight="600" fill="currentColor">Unigram</text>
+  <text x="498.0" y="66.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Learn</text>
+  <text x="498.0" y="87.0" text-anchor="start" font-size="14" fill="currentColor">Start huge; drop the pieces</text>
+  <text x="498.0" y="108.0" text-anchor="start" font-size="14" fill="currentColor">whose loss is smallest.</text>
+  <text x="498.0" y="136.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Keep</text>
+  <text x="498.0" y="157.0" text-anchor="start" font-size="14" fill="currentColor">A probability per piece.</text>
+  <text x="498.0" y="185.0" text-anchor="start" font-size="14" font-weight="600" fill="var(--muted)">Encode</text>
+  <text x="498.0" y="206.0" text-anchor="start" font-size="14" fill="currentColor">The most probable path.</text>
+  <text x="12.0" y="304.0" text-anchor="start" font-size="14" fill="var(--muted)">One word, "tokenization", cut by each family (same training text, vocabulary 2,000; my runs):</text>
+  <text x="12.0" y="342.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">BPE</text>
+  <rect x="130.0" y="322.0" width="43.2" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="151.6" y="340.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">▁to</text>
+  <rect x="181.2" y="322.0" width="34.8" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="198.6" y="340.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">ke</text>
+  <rect x="224.0" y="322.0" width="26.4" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="237.2" y="340.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">n</text>
+  <rect x="258.4" y="322.0" width="76.8" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="296.8" y="340.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">ization</text>
+  <text x="12.0" y="388.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">WordPiece</text>
+  <rect x="130.0" y="368.0" width="34.8" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="147.4" y="386.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">to</text>
+  <rect x="172.8" y="368.0" width="51.6" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="198.6" y="386.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">##ke</text>
+  <rect x="232.4" y="368.0" width="43.2" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="254.0" y="386.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">##n</text>
+  <rect x="283.6" y="368.0" width="93.6" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="330.4" y="386.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">##ization</text>
+  <text x="12.0" y="434.0" text-anchor="start" font-size="14" font-weight="600" fill="currentColor">Unigram</text>
+  <rect x="130.0" y="414.0" width="43.2" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="151.6" y="432.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">▁to</text>
+  <rect x="181.2" y="414.0" width="26.4" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="194.4" y="432.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">k</text>
+  <rect x="215.6" y="414.0" width="26.4" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="228.8" y="432.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">e</text>
+  <rect x="250.0" y="414.0" width="26.4" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="263.2" y="432.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">n</text>
+  <rect x="284.4" y="414.0" width="76.8" height="28.0" rx="5" fill="var(--surface)" stroke="var(--c3)" stroke-width="2"/>
+  <text x="322.8" y="432.6" text-anchor="middle" font-size="14" font-family="ui-monospace, Consolas, monospace" fill="currentColor">ization</text>
+  <text x="12.0" y="478.0" text-anchor="start" font-size="14" fill="var(--muted)">▁ marks a space before the word; ## marks a piece that continues a word.</text>
+</svg>

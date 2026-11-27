@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" font-family="sans-serif" data-interactive="kl-leash">
+<title>How the KL weight beta sets how far the policy moves</title>
+<desc>Bars show the probability of four answers under the starting policy and under the optimum of reward minus beta times KL for three values of beta. With beta 2 the policy moves partway, raising the best answer from 10 to 24 percent, with beta 0.5 it concentrates on the best answer at 75 percent, and with beta 0.1 it puts essentially all mass on it.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="250" x2="700" y2="250" stroke="var(--fg)" stroke-width="1.5"/>
+<rect x="90" y="230" width="26" height="20" rx="2" fill="var(--fg)" fill-opacity="0.0" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="118" y="202.485" width="26" height="47.5147" rx="2" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="146" y="100.247" width="26" height="149.753" rx="2" fill="var(--c2)" fill-opacity="0.6" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="174" y="50.0182" width="26" height="199.982" rx="2" fill="var(--c2)" fill-opacity="0.95" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="146" y="272" font-size="14" text-anchor="middle" fill="currentColor">answer 1</text>
+<text x="146" y="290" font-size="13" text-anchor="middle" fill="var(--muted)">reward +2</text>
+<rect x="230" y="210" width="26" height="40" rx="2" fill="var(--fg)" fill-opacity="0.0" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="258" y="192.362" width="26" height="57.6383" rx="2" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="286" y="209.466" width="26" height="40.5337" rx="2" fill="var(--c2)" fill-opacity="0.6" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="314" y="249.982" width="26" height="0.0181583" rx="2" fill="var(--c2)" fill-opacity="0.95" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="286" y="272" font-size="14" text-anchor="middle" fill="currentColor">answer 2</text>
+<text x="286" y="290" font-size="13" text-anchor="middle" fill="var(--muted)">reward +1</text>
+<rect x="370" y="190" width="26" height="60" rx="2" fill="var(--fg)" fill-opacity="0.0" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="398" y="197.561" width="26" height="52.4391" rx="2" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="426" y="241.772" width="26" height="8.22847" rx="2" fill="var(--c2)" fill-opacity="0.6" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="454" y="250" width="26" height="1.23658e-06" rx="2" fill="var(--c2)" fill-opacity="0.95" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="426" y="272" font-size="14" text-anchor="middle" fill="currentColor">answer 3</text>
+<text x="426" y="290" font-size="13" text-anchor="middle" fill="var(--muted)">reward +0</text>
+<rect x="510" y="170" width="26" height="80" rx="2" fill="var(--fg)" fill-opacity="0.0" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="538" y="207.592" width="26" height="42.4079" rx="2" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="566" y="248.515" width="26" height="1.4848" rx="2" fill="var(--c2)" fill-opacity="0.6" stroke="var(--c2)" stroke-width="1.5"/>
+<rect x="594" y="250" width="26" height="7.48542e-11" rx="2" fill="var(--c2)" fill-opacity="0.95" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="566" y="272" font-size="14" text-anchor="middle" fill="currentColor">answer 4</text>
+<text x="566" y="290" font-size="13" text-anchor="middle" fill="var(--muted)">reward -1</text>
+<text x="70" y="24" font-size="14" text-anchor="start" fill="var(--muted)">probability</text>
+<text x="64" y="255" font-size="13" text-anchor="end" fill="currentColor">0</text>
+<text x="64" y="155" font-size="13" text-anchor="end" fill="currentColor">0.5</text>
+<text x="64" y="55" font-size="13" text-anchor="end" fill="currentColor">1.0</text>
+<rect x="130" y="308" width="14" height="14" rx="2" fill="var(--fg)" fill-opacity="0.0" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="150" y="320" font-size="13" text-anchor="start" fill="currentColor">start (SFT) policy</text>
+<rect x="315.04" y="308" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.3" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="335.04" y="320" font-size="13" text-anchor="start" fill="currentColor">β = 2</text>
+<rect x="405.44" y="308" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.6" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="425.44" y="320" font-size="13" text-anchor="start" fill="currentColor">β = 0.5</text>
+<rect x="510.4" y="308" width="14" height="14" rx="2" fill="var(--c2)" fill-opacity="0.95" stroke="var(--c2)" stroke-width="1.5"/>
+<text x="530.4" y="320" font-size="13" text-anchor="start" fill="currentColor">β = 0.1</text>
+</svg>

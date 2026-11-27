@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t d">
+<title id="t">Nine patterns by who chooses the next step</title>
+<desc id="d">A table of nine patterns, from a single call to several agents. Four columns: the pattern, who chooses the next step, what is known before the run, and the first failure to look for. The first six patterns are chosen by your code or fixed by a planner once and are drawn with the harness color. The last three are chosen by the model at run time and are drawn with the model color; for them the number of calls is a distribution.</desc>
+<defs></defs>
+<text x="10" y="22" font-size="13" text-anchor="start" style="fill:var(--muted)">Pattern</text>
+<text x="212" y="22" font-size="13" text-anchor="start" style="fill:var(--muted)">Who chooses the next step</text>
+<text x="402" y="22" font-size="13" text-anchor="start" style="fill:var(--muted)">Known before the run</text>
+<text x="560" y="22" font-size="13" text-anchor="start" style="fill:var(--muted)">First failure</text>
+<rect x="10" y="34" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="62.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">One call</text>
+<text x="212" y="62" font-size="13" text-anchor="start" style="fill:var(--fg)">you</text>
+<text x="402" y="62" font-size="13" text-anchor="start" style="fill:var(--fg)">1 call</text>
+<text x="560" y="62" font-size="13" text-anchor="start" style="fill:var(--fg)">missing facts</text>
+<line x1="10" y1="87" x2="710" y2="87" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="90" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="118.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Chain</text>
+<text x="212" y="118" font-size="13" text-anchor="start" style="fill:var(--fg)">your code</text>
+<text x="402" y="118" font-size="13" text-anchor="start" style="fill:var(--fg)">n calls in order</text>
+<text x="560" y="110" font-size="13" text-anchor="start" style="fill:var(--fg)">an early error</text>
+<text x="560" y="126" font-size="13" text-anchor="start" style="fill:var(--fg)">is carried on</text>
+<line x1="10" y1="143" x2="710" y2="143" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="146" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="174.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Router</text>
+<text x="212" y="166" font-size="13" text-anchor="start" style="fill:var(--fg)">a small model,</text>
+<text x="212" y="182" font-size="13" text-anchor="start" style="fill:var(--fg)">then your code</text>
+<text x="402" y="174" font-size="13" text-anchor="start" style="fill:var(--fg)">1 + 1 calls</text>
+<text x="560" y="166" font-size="13" text-anchor="start" style="fill:var(--fg)">a silent</text>
+<text x="560" y="182" font-size="13" text-anchor="start" style="fill:var(--fg)">misroute</text>
+<line x1="10" y1="199" x2="710" y2="199" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="202" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="230.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Parallel work</text>
+<text x="212" y="230" font-size="13" text-anchor="start" style="fill:var(--fg)">your code</text>
+<text x="402" y="230" font-size="13" text-anchor="start" style="fill:var(--fg)">n branches</text>
+<text x="560" y="222" font-size="13" text-anchor="start" style="fill:var(--fg)">branches repeat</text>
+<text x="560" y="238" font-size="13" text-anchor="start" style="fill:var(--fg)">one mistake</text>
+<line x1="10" y1="255" x2="710" y2="255" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="258" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="286.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Evaluator loop</text>
+<text x="212" y="286" font-size="13" text-anchor="start" style="fill:var(--fg)">code or a model</text>
+<text x="402" y="286" font-size="13" text-anchor="start" style="fill:var(--fg)">rounds, up to a cap</text>
+<text x="560" y="278" font-size="13" text-anchor="start" style="fill:var(--fg)">feedback with</text>
+<text x="560" y="294" font-size="13" text-anchor="start" style="fill:var(--fg)">no signal</text>
+<line x1="10" y1="311" x2="710" y2="311" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="314" width="192" height="46" rx="8" style="fill:var(--accent);stroke:var(--accent);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="342.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Plan, then execute</text>
+<text x="212" y="334" font-size="13" text-anchor="start" style="fill:var(--fg)">the planner,</text>
+<text x="212" y="350" font-size="13" text-anchor="start" style="fill:var(--fg)">once</text>
+<text x="402" y="342" font-size="13" text-anchor="start" style="fill:var(--fg)">2 calls and re-plans</text>
+<text x="560" y="334" font-size="13" text-anchor="start" style="fill:var(--fg)">a plan that</text>
+<text x="560" y="350" font-size="13" text-anchor="start" style="fill:var(--fg)">cannot adapt</text>
+<line x1="10" y1="367" x2="710" y2="367" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="370" width="192" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="398.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Agent loop</text>
+<text x="212" y="390" font-size="13" text-anchor="start" style="fill:var(--fg)">the model,</text>
+<text x="212" y="406" font-size="13" text-anchor="start" style="fill:var(--fg)">every step</text>
+<text x="402" y="398" font-size="13" text-anchor="start" style="fill:var(--fg)">a distribution</text>
+<text x="560" y="390" font-size="13" text-anchor="start" style="fill:var(--fg)">loops; errors</text>
+<text x="560" y="406" font-size="13" text-anchor="start" style="fill:var(--fg)">that compound</text>
+<line x1="10" y1="423" x2="710" y2="423" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="426" width="192" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="454.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Orchestrator-workers</text>
+<text x="212" y="446" font-size="13" text-anchor="start" style="fill:var(--fg)">the lead,</text>
+<text x="212" y="462" font-size="13" text-anchor="start" style="fill:var(--fg)">at run time</text>
+<text x="402" y="454" font-size="13" text-anchor="start" style="fill:var(--fg)">a wider distribution</text>
+<text x="560" y="446" font-size="13" text-anchor="start" style="fill:var(--fg)">vague briefs;</text>
+<text x="560" y="462" font-size="13" text-anchor="start" style="fill:var(--fg)">lost facts</text>
+<line x1="10" y1="479" x2="710" y2="479" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<rect x="10" y="482" width="192" height="46" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="106" y="510.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Several agents</text>
+<text x="212" y="502" font-size="13" text-anchor="start" style="fill:var(--fg)">agents, by hand-off</text>
+<text x="212" y="518" font-size="13" text-anchor="start" style="fill:var(--fg)">or by call</text>
+<text x="402" y="510" font-size="13" text-anchor="start" style="fill:var(--fg)">wider still</text>
+<text x="560" y="502" font-size="13" text-anchor="start" style="fill:var(--fg)">shared state;</text>
+<text x="560" y="518" font-size="13" text-anchor="start" style="fill:var(--fg)">cross-agent errors</text>
+<line x1="10" y1="535" x2="710" y2="535" style="stroke:var(--border);stroke-width:1" stroke-dasharray="6 4"/>
+<text x="360" y="552" font-size="13" text-anchor="middle" style="fill:var(--muted)">Harness boxes: your code or one fixed plan chooses. Model boxes: the model chooses as it runs.</text>
+</svg>

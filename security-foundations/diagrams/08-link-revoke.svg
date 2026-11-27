@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" font-family="system-ui, sans-serif">
+  <title>How long a revoked share link keeps working</title>
+  <desc>A seven day scale. The owner revokes the share 60 seconds after sharing. Without a grant check the link keeps working until it expires, 604,740 seconds later, shown as a long bar in the alert hue. With a grant check the link stops at the revocation, shown as a marker at the start of the scale.</desc>
+  <line x1="220" y1="36" x2="220" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="220" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 0</text>
+  <line x1="285.714" y1="36" x2="285.714" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="285.714" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 1</text>
+  <line x1="351.429" y1="36" x2="351.429" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="351.429" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 2</text>
+  <line x1="417.143" y1="36" x2="417.143" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="417.143" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 3</text>
+  <line x1="482.857" y1="36" x2="482.857" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="482.857" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 4</text>
+  <line x1="548.571" y1="36" x2="548.571" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="548.571" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 5</text>
+  <line x1="614.286" y1="36" x2="614.286" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="614.286" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 6</text>
+  <line x1="680" y1="36" x2="680" y2="50" stroke="var(--muted)" stroke-width="2"/>
+  <text x="680" y="30" text-anchor="middle" font-size="13" fill="var(--muted)">day 7</text>
+  <text x="12" y="86" text-anchor="start" font-size="14" fill="currentColor">Tag and expiry only</text>
+  <rect x="220.046" y="66" width="459.954" height="30" rx="3" fill="var(--c6)"/>
+  <text x="220" y="122" text-anchor="start" font-size="13" fill="var(--muted)">works for 604,740 s after the revoke (7.00 days)</text>
+  <text x="12" y="164" text-anchor="start" font-size="14" fill="currentColor">Grant row checked too</text>
+  <rect x="220.046" y="144" width="4" height="30" rx="3" fill="var(--c5)"/>
+  <text x="220" y="200" text-anchor="start" font-size="13" fill="var(--muted)">stops at the revoke, 60 s after sharing</text>
+  <text x="12" y="224" text-anchor="start" font-size="13" fill="var(--muted)">Bar length is the time the link still opens the file after the owner revokes the share.</text>
+</svg>

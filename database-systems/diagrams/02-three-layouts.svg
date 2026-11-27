@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">Where the row lives in three storage designs</title>
+<desc id="d">Three columns. PostgreSQL: a secondary index entry holds the row's address and points straight into the table. MySQL InnoDB: a secondary index entry holds the primary key value, which is searched in the clustered index whose leaves hold the rows. SQLite: an index entry holds the rowid, which is searched in a table b-tree whose leaves hold the rows.</desc>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<text x="125" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">PostgreSQL 16</text>
+<rect x="20" y="52" width="210" height="66" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="81" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">index leaf entry:</text>
+<text x="125" y="99" font-size="13" text-anchor="middle" style="fill:var(--muted)">key + row address (TID)</text>
+<line x1="125" y1="118" x2="125" y2="148" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="20" y="148" width="210" height="66" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="125" y="177" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">table page (heap):</text>
+<text x="125" y="195" font-size="13" text-anchor="middle" style="fill:var(--muted)">the row, in any order</text>
+<text x="125" y="250" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--accent)">1 index walk, 1 table page</text>
+<text x="360" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">MySQL 8.4 InnoDB</text>
+<rect x="255" y="52" width="210" height="66" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="81" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">secondary index entry:</text>
+<text x="360" y="99" font-size="13" text-anchor="middle" style="fill:var(--muted)">key + primary key value</text>
+<line x1="360" y1="118" x2="360" y2="148" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="255" y="148" width="210" height="66" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="177" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">clustered index walk:</text>
+<text x="360" y="195" font-size="13" text-anchor="middle" style="fill:var(--muted)">by primary key</text>
+<line x1="360" y1="214" x2="360" y2="244" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="255" y="244" width="210" height="66" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="273" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">its leaf page:</text>
+<text x="360" y="291" font-size="13" text-anchor="middle" style="fill:var(--muted)">holds the row</text>
+<text x="360" y="346" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--accent)">2 index walks</text>
+<text x="595" y="30" font-size="16" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">SQLite</text>
+<rect x="490" y="52" width="210" height="66" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="595" y="81" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">index b-tree entry:</text>
+<text x="595" y="99" font-size="13" text-anchor="middle" style="fill:var(--muted)">key + rowid</text>
+<line x1="595" y1="118" x2="595" y2="148" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ah-muted)"/>
+<rect x="490" y="148" width="210" height="66" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="595" y="177" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">table b-tree, by rowid:</text>
+<text x="595" y="195" font-size="13" text-anchor="middle" style="fill:var(--muted)">its leaf holds the row</text>
+<text x="595" y="250" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--accent)">2 b-tree walks</text>
+<text x="360" y="380" font-size="13" text-anchor="middle" style="fill:var(--muted)">Index structures are the same B-tree idea in all three; what differs is what a leaf holds.</text>
+<text x="360" y="400" font-size="13" text-anchor="middle" style="fill:var(--muted)">Sources: the PostgreSQL 16 index manual, the MySQL 8.4 manual and the SQLite file format page.</text>
+</svg>

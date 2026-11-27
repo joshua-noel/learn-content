@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img">
+<title>Time of one pass against tokens per pass, 16-bit and 4-bit weights</title>
+<desc>A line chart. For 16-bit weights, a pass takes 8 milliseconds up to 150 tokens and then rises. For 4-bit weights with group scales, the flat part is 2.08 milliseconds and the line starts to rise at 39 tokens. Beyond 150 tokens the two lines are the same, so weight-only quantization speeds up small batches and does nothing for large ones.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fg)"/></marker></defs>
+<rect x="80" y="24" width="79.30000000000001" height="216" rx="0" style="fill:var(--c2);fill-opacity:0.12;stroke:none;stroke-width:1.5;"/>
+<line x1="80" y1="240" x2="690" y2="240" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="80" y1="24" x2="80" y2="240" style="stroke:var(--fg);stroke-width:1.5;"/>
+<line x1="80.0" y1="240" x2="80.0" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="80.0" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<line x1="181.66666666666669" y1="240" x2="181.66666666666669" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="181.66666666666669" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">50</text>
+<line x1="283.33333333333337" y1="240" x2="283.33333333333337" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="283.33333333333337" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">100</text>
+<line x1="385.0" y1="240" x2="385.0" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="385.0" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">150</text>
+<line x1="486.6666666666667" y1="240" x2="486.6666666666667" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="486.6666666666667" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">200</text>
+<line x1="588.3333333333333" y1="240" x2="588.3333333333333" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="588.3333333333333" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">250</text>
+<line x1="690.0" y1="240" x2="690.0" y2="245" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="690.0" y="262" text-anchor="middle" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">300</text>
+<line x1="75" y1="240.0" x2="80" y2="240.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="245.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">0</text>
+<line x1="75" y1="186.0" x2="80" y2="186.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="191.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">5</text>
+<line x1="75" y1="132.0" x2="80" y2="132.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="137.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">10</text>
+<line x1="75" y1="78.0" x2="80" y2="78.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="83.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">15</text>
+<line x1="75" y1="24.0" x2="80" y2="24.0" style="stroke:var(--fg);stroke-width:1.5;"/>
+<text x="71" y="29.0" text-anchor="end" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">20</text>
+<text x="385.0" y="286" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">Tokens in one forward pass</text>
+<text x="30" y="132.0" text-anchor="middle" style="font-size:14px;fill:var(--fg);font-family:sans-serif;">ms</text>
+<path d="M80.0 153.6 L385.0 153.6 L690.0 67.20000000000002" style="fill:none;stroke:var(--c4);stroke-width:3.5;"/>
+<path d="M80.0 217.5576 L159.3 217.5576 L690.0 67.20000000000002" style="fill:none;stroke:var(--c5);stroke-width:3;stroke-dasharray:5 4;"/>
+<text x="170" y="143.6" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">16-bit weights: 8 ms</text>
+<text x="181.66666666666669" y="233" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;font-weight:bold;">4-bit: 2.08 ms (dashed)</text>
+<text x="163.36666666666667" y="40" text-anchor="start" style="font-size:13px;fill:var(--fg);font-family:sans-serif;">small batches: up to 3.85x faster</text>
+<text x="466.3333333333333" y="186.0" text-anchor="start" style="font-size:13px;fill:var(--muted);font-family:sans-serif;">same line from 150 tokens</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Words left after each cleaning rule</title>
+<desc id="d">A horizontal bar chart. Ten invented web pages hold 223 words. After nine rules modeled on the T5 paper, five pages and 112 words are left. Each bar is the words left after one rule; the numbers beside the bars are the words each rule removed.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<text x="10" y="43" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Raw pages</text>
+<rect x="190" y="28" width="330" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="528" y="45" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">223</text>
+<text x="10" y="77" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Drop pages with {</text>
+<rect x="190" y="62" width="297.444" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="495.444" y="79" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">201</text>
+<text x="700" y="79" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-22</text>
+<text x="10" y="111" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Drop lorem ipsum</text>
+<rect x="190" y="96" width="270.807" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="468.807" y="113" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">183</text>
+<text x="700" y="113" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-18</text>
+<text x="10" y="145" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Drop Javascript lines</text>
+<rect x="190" y="130" width="261.928" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="459.928" y="147" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">177</text>
+<text x="700" y="147" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-6</text>
+<text x="10" y="179" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Drop policy lines</text>
+<rect x="190" y="164" width="242.691" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="440.691" y="181" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">164</text>
+<text x="700" y="181" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-13</text>
+<text x="10" y="213" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Keep full sentences</text>
+<rect x="190" y="198" width="223.453" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="421.453" y="215" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">151</text>
+<text x="700" y="215" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-13</text>
+<text x="10" y="247" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Strip citation marks</text>
+<rect x="190" y="232" width="221.973" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="419.973" y="249" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">150</text>
+<text x="700" y="249" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-1</text>
+<text x="10" y="281" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Drop short pages</text>
+<rect x="190" y="266" width="214.574" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="412.574" y="283" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">145</text>
+<text x="700" y="283" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-5</text>
+<text x="10" y="315" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Keep English pages</text>
+<rect x="190" y="300" width="189.417" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--c3)" stroke-width="1.5"/>
+<text x="387.417" y="317" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor">128</text>
+<text x="700" y="317" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-17</text>
+<text x="10" y="349" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="currentColor">Remove repeated spans</text>
+<rect x="190" y="334" width="165.74" height="22" rx="3" fill="var(--c3)" fill-opacity="0.4" stroke="var(--accent)" stroke-width="2.5"/>
+<text x="363.74" y="351" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="start" fill="currentColor" font-weight="600">112</text>
+<text x="700" y="351" font-size="14" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="end" fill="var(--muted)">-16</text>
+<text x="700" y="18" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">removed</text>
+<text x="10" y="388" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">Words are whitespace words. Pages left: 10, 9, 8, 8, 8, 7, 7, 6, 5, 5.</text>
+</svg>

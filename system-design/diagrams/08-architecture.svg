@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Box Office as reviewed</title>
+<desc id="d">Buyers reach a waiting room that admits 400 per second to the hold service. The hold service writes to one primary database with two replicas and calls a payment provider that another company runs. Seat-map reads go to a cache in front of the primary. Traces, metrics and logs come from every component.</desc>
+<defs><marker id="ah-fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fg)"/></marker></defs>
+<rect x="20" y="150" width="80" height="60" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="60" y="185.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Buyers</text>
+<rect x="125" y="150" width="125" height="60" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="187.5" y="176" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Waiting room</text>
+<text x="187.5" y="194" font-size="13" text-anchor="middle" style="fill:var(--muted)">admits 400/s</text>
+<rect x="285" y="150" width="150" height="60" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="360" y="176" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Hold service</text>
+<text x="360" y="194" font-size="13" text-anchor="middle" style="fill:var(--muted)">conditional update</text>
+<rect x="480" y="150" width="110" height="60" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="535" y="176.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Primary</text>
+<text x="535" y="194.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">400 holds/s</text>
+<rect x="625" y="90" width="90" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="670" y="123" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica 1</text>
+<rect x="625" y="214" width="90" height="56" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="670" y="247" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Replica 2</text>
+<rect x="480" y="40" width="110" height="60" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.18"/>
+<text x="535" y="66" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Seat-map</text>
+<text x="535" y="84" font-size="13" text-anchor="middle" style="fill:var(--muted)">cache</text>
+<rect x="305" y="290" width="110" height="60" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" stroke-dasharray="6 4" fill-opacity="0.18"/>
+<text x="360" y="316" font-size="14" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Payment</text>
+<text x="360" y="334" font-size="13" text-anchor="middle" style="fill:var(--muted)">not ours</text>
+<line x1="100" y1="180" x2="125" y2="180" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="250" y1="180" x2="285" y2="180" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="435" y1="180" x2="480" y2="180" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="590" y1="165" x2="625" y2="125" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="590" y1="195" x2="625" y2="235" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="535" y1="100" x2="535" y2="150" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<line x1="360" y1="210" x2="360" y2="290" style="stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<path d="M60,150 L60,70 L480,70" style="fill:none;stroke:var(--fg);stroke-width:2" marker-end="url(#ah-fg)"/>
+<text x="545" y="130" font-size="13" text-anchor="start" style="fill:var(--muted)">on a miss</text>
+<text x="80" y="60" font-size="13" text-anchor="start" style="fill:var(--muted)">seat-map reads</text>
+<text x="20" y="385" font-size="13" text-anchor="start" style="fill:var(--muted)">Traces, metrics and logs come from every box (Lecture 7). Dashed outline: run by someone else.</text>
+</svg>

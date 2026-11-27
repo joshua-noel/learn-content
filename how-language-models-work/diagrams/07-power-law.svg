@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+<title id="t">Loss as a power law in model size</title>
+<desc id="d">A log-log chart of Kaplan's fitted loss against non-embedding parameters from one thousand to one trillion. The line falls from about 6.8 nats at one thousand parameters to about 1.4 at one trillion. It is solid from 768 to 1.5 billion parameters, the range Kaplan measured, and dashed beyond. A bracket shows that multiplying parameters by ten multiplies the loss by 0.84.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<line x1="70" y1="324" x2="690" y2="324" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="24" x2="70" y2="324" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="70" y1="324" x2="70" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<text x="70" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1K</text>
+<line x1="138.889" y1="324" x2="138.889" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="207.778" y1="324" x2="207.778" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="276.667" y1="324" x2="276.667" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<text x="276.667" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1M</text>
+<line x1="345.556" y1="324" x2="345.556" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="414.444" y1="324" x2="414.444" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="483.333" y1="324" x2="483.333" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<text x="483.333" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1B</text>
+<line x1="552.222" y1="324" x2="552.222" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="621.111" y1="324" x2="621.111" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<line x1="690" y1="324" x2="690" y2="329" stroke="var(--border)" stroke-width="1.5"/>
+<text x="690" y="346" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">1T</text>
+<line x1="65" y1="243.221" x2="70" y2="243.221" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="248.221" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">2</text>
+<line x1="65" y1="133.61" x2="70" y2="133.61" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="138.61" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">4</text>
+<line x1="65" y1="24" x2="70" y2="24" stroke="var(--border)" stroke-width="1.5"/>
+<text x="62" y="29" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--muted)">8</text>
+<text x="380" y="370" font-size="14" font-family="system-ui, sans-serif" text-anchor="middle" fill="var(--muted)">non-embedding parameters N</text>
+<text x="10" y="16" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">loss, nats per token</text>
+<path d="M 70 49.965 L 76.8889 52.7323 L 83.7778 55.4996 L 90.6667 58.2669 L 97.5556 61.0342 L 104.444 63.8015 L 111.333 66.5688 L 118.222 69.3361 L 125.111 72.1034 L 132 74.8707 L 138.889 77.638 L 145.778 80.4053 L 152.667 83.1726 L 159.556 85.9399 L 166.444 88.7072 L 173.333 91.4745 L 180.222 94.2417 L 187.111 97.009 L 194 99.7763 L 200.889 102.544 L 207.778 105.311 L 214.667 108.078 L 221.556 110.846 L 228.444 113.613 L 235.333 116.38 L 242.222 119.147 L 249.111 121.915 L 256 124.682 L 262.889 127.449 L 269.778 130.217 L 276.667 132.984 L 283.556 135.751 L 290.444 138.518 L 297.333 141.286 L 304.222 144.053 L 311.111 146.82 L 318 149.588 L 324.889 152.355 L 331.778 155.122 L 338.667 157.89 L 345.556 160.657 L 352.444 163.424 L 359.333 166.191 L 366.222 168.959 L 373.111 171.726 L 380 174.493 L 386.889 177.261 L 393.778 180.028 L 400.667 182.795 L 407.556 185.563 L 414.444 188.33 L 421.333 191.097 L 428.222 193.864 L 435.111 196.632 L 442 199.399 L 448.889 202.166 L 455.778 204.934 L 462.667 207.701 L 469.556 210.468 L 476.444 213.236 L 483.333 216.003 L 490.222 218.77" stroke="var(--c5)" stroke-width="3" fill="none"/>
+<path d="M 495.464 220.876 L 497.111 221.537 L 504 224.305 L 510.889 227.072 L 517.778 229.839 L 524.667 232.607 L 531.556 235.374 L 538.444 238.141 L 545.333 240.908 L 552.222 243.676 L 559.111 246.443 L 566 249.21 L 572.889 251.978 L 579.778 254.745 L 586.667 257.512 L 593.556 260.28 L 600.444 263.047 L 607.333 265.814 L 614.222 268.581 L 621.111 271.349 L 628 274.116 L 634.889 276.883 L 641.778 279.651 L 648.667 282.418 L 655.556 285.185 L 662.444 287.953 L 669.333 290.72 L 676.222 293.487 L 683.111 296.254 L 690 299.022" stroke="var(--c5)" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="111.475" y="40.6258" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c5)" font-weight="600">measured range</text>
+<text x="585.091" y="226.879" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--c5)">extrapolated</text>
+<path d="M 414.444 188.33 L 483.333 188.33 L 483.333 216.003" stroke="var(--accent)" stroke-width="2.5" fill="none"/>
+<text x="408.444" y="178.33" font-size="14" font-family="system-ui, sans-serif" text-anchor="end" fill="var(--accent)" font-weight="600">x10 parameters</text>
+<text x="491.333" y="207.166" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--accent)" font-weight="600">loss x0.84</text>
+<text x="10" y="388" font-size="14" font-family="system-ui, sans-serif" text-anchor="start" fill="var(--muted)">L(N) = (8.8e13 / N)^0.076, from Kaplan et al. The constant depends on the tokenizer and data.</text>
+</svg>

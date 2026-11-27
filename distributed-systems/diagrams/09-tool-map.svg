@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+<title id="t">Which tool answers which question</title>
+<desc id="d">Four kinds of check, from cheapest to most expensive: property tests of code and rules, model checking of a protocol design, deterministic simulation of an implementation, and history checking of a real running system under faults. Each row says what the tool is good at and what it cannot tell you.</desc>
+<defs></defs>
+<text x="20" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Tool</text>
+<text x="210" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Good for</text>
+<text x="480" y="26" font-size="14" text-anchor="start" font-weight="bold" style="fill:var(--fg)">Cannot tell you</text>
+<rect x="20" y="40" width="180" height="74" rx="8" style="fill:var(--c2);stroke:var(--c2);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="110" y="82.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Property tests</text>
+<rect x="210" y="40" width="260" height="74" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.06"/>
+<text x="340" y="72.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">rules and functions:</text>
+<text x="340" y="90.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">random inputs, shrunk example</text>
+<rect x="480" y="40" width="220" height="74" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="590" y="72.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the order of events</text>
+<text x="590" y="90.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">across machines</text>
+<rect x="20" y="128" width="180" height="74" rx="8" style="fill:var(--c3);stroke:var(--c3);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="110" y="170.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Model checking</text>
+<rect x="210" y="128" width="260" height="74" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.06"/>
+<text x="340" y="160.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">a design: every state</text>
+<text x="340" y="178.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">of a small model</text>
+<rect x="480" y="128" width="220" height="74" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="590" y="160.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">whether the code</text>
+<text x="590" y="178.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">matches the model</text>
+<rect x="20" y="216" width="180" height="74" rx="8" style="fill:var(--c4);stroke:var(--c4);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="110" y="258.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">Simulation</text>
+<rect x="210" y="216" width="260" height="74" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.06"/>
+<text x="340" y="248.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the code: seeded runs</text>
+<text x="340" y="266.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">you can replay</text>
+<rect x="480" y="216" width="220" height="74" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="590" y="248.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">bugs the simulator</text>
+<text x="590" y="266.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">cannot express</text>
+<rect x="20" y="304" width="180" height="74" rx="8" style="fill:var(--c1);stroke:var(--c1);stroke-width:1.5" fill-opacity="0.2"/>
+<text x="110" y="346.5" font-size="15" text-anchor="middle" font-weight="bold" style="fill:var(--fg)">History checking</text>
+<rect x="210" y="304" width="260" height="74" rx="8" style="fill:var(--border);stroke:var(--border);stroke-width:1.5" fill-opacity="0.06"/>
+<text x="340" y="336.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the real system: what</text>
+<text x="340" y="354.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">clients actually saw</text>
+<rect x="480" y="304" width="220" height="74" rx="8" style="fill:var(--c5);stroke:var(--c5);stroke-width:1.5" fill-opacity="0.1"/>
+<text x="590" y="336.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">the runs you did</text>
+<text x="590" y="354.5" font-size="13" text-anchor="middle" style="fill:var(--muted)">not do</text>
+<text x="20" y="405" font-size="13" text-anchor="start" style="fill:var(--muted)">A test plan uses all four; each one covers a gap the others leave.</text>
+</svg>

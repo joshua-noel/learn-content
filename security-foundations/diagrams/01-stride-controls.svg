@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 386" font-family="system-ui, sans-serif">
+  <title>Each STRIDE threat, the property it breaks, the control that answers it and the lecture that teaches it</title>
+  <desc>A table with six rows, one per STRIDE threat. Each row names the threat in a box in the alert color, the property it violates, a family of controls in a box in the control color, and the lectures of this course that teach the control. Spoofing breaks authentication and is answered by passwords, multi-factor sign-in and sessions in lectures 2 and 4. Tampering breaks integrity and is answered by message authentication codes, bound queries and limited writes in lectures 3, 4 and 5. Repudiation breaks accounting and is answered by an append-only audit log in lectures 3 and 7. Information disclosure breaks confidentiality and is answered by a check at the data and encryption in lectures 2 and 4. Denial of service breaks availability and is answered by size, rate and resource limits in lectures 2 and 6. Elevation of privilege breaks authorization and is answered by one decision function and least privilege in lectures 2, 3 and 6. The mapping is the author's own.</desc>
+  <text x="20" y="26" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Threat</text>
+  <text x="222" y="26" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Breaks</text>
+  <text x="346" y="26" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">Control family</text>
+  <text x="700" y="26" text-anchor="end" font-size="14" font-weight="bold" fill="currentColor">Lectures</text>
+  <rect x="20" y="42" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="68.9" text-anchor="middle" font-size="14" fill="currentColor">Spoofing</text>
+  <text x="222" y="69" text-anchor="start" font-size="14" fill="currentColor">Authentication</text>
+  <rect x="346" y="42" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="68.55" text-anchor="middle" font-size="13" fill="currentColor">passwords, MFA, sessions</text>
+  <text x="700" y="69" text-anchor="end" font-size="14" fill="currentColor">2, 4</text>
+  <rect x="20" y="94" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="120.9" text-anchor="middle" font-size="14" fill="currentColor">Tampering</text>
+  <text x="222" y="121" text-anchor="start" font-size="14" fill="currentColor">Integrity</text>
+  <rect x="346" y="94" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="120.55" text-anchor="middle" font-size="13" fill="currentColor">MACs, bound queries, limited writes</text>
+  <text x="700" y="121" text-anchor="end" font-size="14" fill="currentColor">3, 4, 5</text>
+  <rect x="20" y="146" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="172.9" text-anchor="middle" font-size="14" fill="currentColor">Repudiation</text>
+  <text x="222" y="173" text-anchor="start" font-size="14" fill="currentColor">Accounting</text>
+  <rect x="346" y="146" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="172.55" text-anchor="middle" font-size="13" fill="currentColor">append-only audit log</text>
+  <text x="700" y="173" text-anchor="end" font-size="14" fill="currentColor">3, 7</text>
+  <rect x="20" y="198" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="224.9" text-anchor="middle" font-size="14" fill="currentColor">Information disclosure</text>
+  <text x="222" y="225" text-anchor="start" font-size="14" fill="currentColor">Confidentiality</text>
+  <rect x="346" y="198" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="224.55" text-anchor="middle" font-size="13" fill="currentColor">check at the data, encryption</text>
+  <text x="700" y="225" text-anchor="end" font-size="14" fill="currentColor">2, 4</text>
+  <rect x="20" y="250" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="276.9" text-anchor="middle" font-size="14" fill="currentColor">Denial of service</text>
+  <text x="222" y="277" text-anchor="start" font-size="14" fill="currentColor">Availability</text>
+  <rect x="346" y="250" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="276.55" text-anchor="middle" font-size="13" fill="currentColor">size, rate and resource limits</text>
+  <text x="700" y="277" text-anchor="end" font-size="14" fill="currentColor">2, 6</text>
+  <rect x="20" y="302" width="186" height="44" rx="8" fill="var(--surface)" stroke="var(--c6)" stroke-width="2"/>
+  <text x="113" y="328.9" text-anchor="middle" font-size="14" fill="currentColor">Elevation of privilege</text>
+  <text x="222" y="329" text-anchor="start" font-size="14" fill="currentColor">Authorization</text>
+  <rect x="346" y="302" width="294" height="44" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="493" y="328.55" text-anchor="middle" font-size="13" fill="currentColor">one decision function, least privilege</text>
+  <text x="700" y="329" text-anchor="end" font-size="14" fill="currentColor">2, 3, 6</text>
+  <text x="20" y="368" text-anchor="start" font-size="13" fill="var(--muted)">The mapping to lectures is my own; Hernan and colleagues give the threat and property columns.</text>
+</svg>

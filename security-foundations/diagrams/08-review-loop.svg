@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" font-family="system-ui, sans-serif">
+  <title>The security review loop</title>
+  <desc>Six steps in a loop. A change to the system starts it. The reviewer reconciles the model with what is deployed, asks the rubric questions row by row, records findings, decides a response with an owner and a date, and adds a check that can fail. The next change starts the loop again.</desc>
+  <defs><marker id="m-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <rect x="14" y="40" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--c2)" stroke-width="2"/>
+  <text x="116" y="69.45" text-anchor="middle" font-size="14" fill="currentColor">1. The system changes</text>
+  <text x="116" y="86.65" text-anchor="middle" font-size="13" fill="var(--muted)">new component, flow or data</text>
+  <rect x="258" y="40" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360" y="69.45" text-anchor="middle" font-size="14" fill="currentColor">2. Reconcile</text>
+  <text x="360" y="86.65" text-anchor="middle" font-size="13" fill="var(--muted)">model against deployment</text>
+  <rect x="502" y="40" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="604" y="69.45" text-anchor="middle" font-size="14" fill="currentColor">3. Ask the rubric</text>
+  <text x="604" y="86.65" text-anchor="middle" font-size="13" fill="var(--muted)">one question per row</text>
+  <rect x="502" y="190" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <text x="604" y="219.45" text-anchor="middle" font-size="14" fill="currentColor">4. Record findings</text>
+  <text x="604" y="236.65" text-anchor="middle" font-size="13" fill="var(--muted)">fact, row, element</text>
+  <rect x="258" y="190" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="360" y="219.45" text-anchor="middle" font-size="14" fill="currentColor">5. Decide</text>
+  <text x="360" y="236.65" text-anchor="middle" font-size="13" fill="var(--muted)">response, owner, date</text>
+  <rect x="14" y="190" width="204" height="66" rx="8" fill="var(--surface)" stroke="var(--c5)" stroke-width="2"/>
+  <text x="116" y="219.45" text-anchor="middle" font-size="14" fill="currentColor">6. Add a check</text>
+  <text x="116" y="236.65" text-anchor="middle" font-size="13" fill="var(--muted)">one that can fail</text>
+  <line x1="218" y1="73" x2="258" y2="73" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="462" y1="73" x2="502" y2="73" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="604" y1="106" x2="604" y2="190" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="502" y1="223" x2="462" y2="223" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="258" y1="223" x2="218" y2="223" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <line x1="116" y1="190" x2="116" y2="106" stroke="var(--muted)" stroke-width="2" marker-end="url(#m-muted)"/>
+  <text x="12" y="22" text-anchor="start" font-size="14" font-weight="bold" fill="currentColor">A review is a loop, not an event</text>
+  <text x="12" y="280" text-anchor="start" font-size="13" fill="var(--muted)">control hue: a check or a decision; the first box is our own code changing</text>
+</svg>
