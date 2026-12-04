@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.750
+The easy way to let an agent act for you is to hand it your key.
+
+2
+00:00:06.257 --> 00:00:10.927
+That key opens everything: your email, your files, your billing, forever.
+
+3
+00:00:11.440 --> 00:00:14.990
+If the agent is fooled just once, so is every one of those doors.
+
+4
+00:00:16.313 --> 00:00:18.093
+Instead, give it a token.
+
+5
+00:00:18.473 --> 00:00:20.233
+A token is a card with limits.
+
+6
+00:00:20.758 --> 00:00:22.968
+The audience says which service accepts it.
+
+7
+00:00:23.288 --> 00:00:25.058
+The scope says which operations.
+
+8
+00:00:25.586 --> 00:00:27.186
+The lifetime says how long.
+
+9
+00:00:27.536 --> 00:00:32.006
+A fourth limit, the holder, says who may present it, by proving a key.
+
+10
+00:00:32.510 --> 00:00:35.220
+Our small demo only records which agent is acting.
+
+11
+00:00:35.741 --> 00:00:38.301
+Now only one door opens, and only partway.
+
+12
+00:00:39.614 --> 00:00:44.664
+The user decides. A consent screen names the agent, the service and the permission.
+
+13
+00:00:45.193 --> 00:00:48.923
+You click approve. The authorization server issues the card.
+
+14
+00:00:49.465 --> 00:00:52.885
+Notice what you approved: reading issues, at one service.
+
+15
+00:00:53.421 --> 00:00:57.421
+The card says nothing about which issues you may see; that is a separate check.
+
+16
+00:00:58.779 --> 00:01:01.349
+Now the service checks the card on every request.
+
+17
+00:01:01.869 --> 00:01:04.349
+Ten seconds in, reading issues works.
+
+18
+00:01:04.699 --> 00:01:08.229
+The same card sent to the billing service is refused: wrong audience.
+
+19
+00:01:08.759 --> 00:01:11.559
+Trying to write an issue is refused: wrong scope.
+
+20
+00:01:12.086 --> 00:01:15.446
+And at exactly three hundred seconds, the card has expired.
+
+21
+00:01:15.806 --> 00:01:17.786
+Same card, four answers.
+
+22
+00:01:19.127 --> 00:01:20.397
+How much does that help?
+
+23
+00:01:20.817 --> 00:01:22.547
+Count permissions times minutes.
+
+24
+00:01:23.072 --> 00:01:25.862
+This is our own rough measure, not a standard one,
+
+25
+00:01:26.022 --> 00:01:27.952
+and it treats every permission as equal.
+
+26
+00:01:28.465 --> 00:01:31.865
+This card allows one scope for five minutes: five units.
+
+27
+00:01:32.391 --> 00:01:36.251
+A broad token with forty scopes for an hour is two thousand four hundred.
+
+28
+00:01:36.786 --> 00:01:40.616
+The narrow card exposes four hundred and eighty times less if it leaks.
+
+29
+00:01:41.128 --> 00:01:45.368
+Audience and holder shrink the damage further, in ways this count does not show.
+
+30
+00:01:46.674 --> 00:01:50.044
+But where does the card come from, and where is the real key kept?
+
+31
+00:01:50.566 --> 00:01:54.136
+In a broker, a small program outside the agent's sandbox.
+
+32
+00:01:54.666 --> 00:01:59.096
+The agent asks. The broker checks policy, writes down what it decided,
+
+33
+00:01:59.286 --> 00:02:03.336
+and either adds the real secret to the request itself or hands back a narrow card.
+
+34
+00:02:03.850 --> 00:02:05.640
+The agent never sees the secret.
+
+35
+00:02:05.970 --> 00:02:07.780
+The broker now holds the secrets,
+
+36
+00:02:07.850 --> 00:02:10.800
+so keep it small and separate, and log every decision.
+
+37
+00:02:12.111 --> 00:02:14.216
+One last rule. A service that receives
+
+38
+00:02:14.236 --> 00:02:16.801
+your card must not forward it to someone else.
+
+39
+00:02:17.328 --> 00:02:21.878
+The next service must check the audience, see that it is not its own, and refuse.
+
+40
+00:02:22.411 --> 00:02:24.491
+If the first service needs another service,
+
+41
+00:02:24.581 --> 00:02:27.311
+it gets its own card, issued for that service.
+
+42
+00:02:27.841 --> 00:02:31.981
+That also keeps the logs honest, because each service sees who really called it.
+
+43
+00:02:33.311 --> 00:02:37.901
+So remember this. Make every token narrow in audience, scope and lifetime.
+
+44
+00:02:38.412 --> 00:02:39.852
+Check it on every request.
+
+45
+00:02:40.072 --> 00:02:41.652
+Never pass tokens along.
+
+46
+00:02:42.154 --> 00:02:45.594
+And keep the real secrets with a broker, far away from the agent.
+
+47
+00:02:46.130 --> 00:02:48.260
+Assume the agent will sometimes be fooled,
+
+48
+00:02:48.460 --> 00:02:51.120
+and make sure the card in its hand is worth very little.

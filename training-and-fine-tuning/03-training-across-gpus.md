@@ -6,7 +6,7 @@ slug: training-across-gpus
 title: Training across GPUs
 promise: Choose between data, sharded, tensor, pipeline, sequence and expert parallelism for a given model and cluster, and compute the memory, traffic and idle time of each choice, including a worked layout for 64 GPUs.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Explain why one GPU is not enough for training, in memory terms and in time terms

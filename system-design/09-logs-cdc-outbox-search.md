@@ -6,7 +6,7 @@ slug: logs-cdc-outbox-search
 title: Logs, change data capture, the outbox, and search
 promise: Keep a cache, a search index and an email queue in step with the database without losing or duplicating an event, and explain what each guarantee costs.
 visibility: public
-video: false
+video: true
 minutes: 70
 objectives:
   - Show why writing to a database and then to a broker loses events, and fix it with a transactional outbox and with change data capture.

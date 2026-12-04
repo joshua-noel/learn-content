@@ -6,7 +6,7 @@ slug: text-becomes-tokens
 title: Text becomes tokens
 promise: Predict how a tokenizer will split a piece of text, say how each tokenizer family learns and encodes, and explain what the split costs and hides, including the chat template that wraps every request.
 visibility: public
-video: false
+video: true
 minutes: 44
 objectives:
   - Run byte pair encoding by hand on a small corpus, list the merges in order, and encode a new word by replaying them by rank.

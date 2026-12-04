@@ -6,7 +6,7 @@ slug: partial-failure-and-clocks
 title: Partial failure and clocks
 promise: Explain why a timeout is only a guess, choose one by its cost, and order events by cause and effect when no two clocks agree.
 visibility: public
-video: false
+video: true
 minutes: 52
 objectives:
   - Name the ways one machine in a group can fail while the rest carry on, and say what each looks like from outside.

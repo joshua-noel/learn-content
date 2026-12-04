@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.460
+A web crawl is not a library.
+
+2
+00:00:04.690 --> 00:00:05.460
+It is a heap.
+
+3
+00:00:05.754 --> 00:00:09.704
+Menus, error messages, placeholder text, cookie banners.
+
+4
+00:00:10.024 --> 00:00:11.914
+A model trained on the heap learns the heap.
+
+5
+00:00:12.279 --> 00:00:15.929
+So before it reads a word, someone has to decide what stays,
+
+6
+00:00:16.089 --> 00:00:18.689
+what goes, and how often each part is read.
+
+7
+00:00:19.314 --> 00:00:23.714
+GPT-3 started with forty-five terabytes of compressed crawl.
+
+8
+00:00:24.021 --> 00:00:27.871
+Filtering and deduplication together kept five hundred seventy gigabytes.
+
+9
+00:00:28.147 --> 00:00:29.977
+That is one point three percent.
+
+10
+00:00:30.357 --> 00:00:32.147
+The filter was a small classifier,
+
+11
+00:00:32.307 --> 00:00:36.897
+trained to separate pages like WebText, Wikipedia and books from raw crawl.
+
+12
+00:00:37.149 --> 00:00:38.899
+It does not know what quality is.
+
+13
+00:00:39.149 --> 00:00:40.959
+It knows what the examples look like.
+
+14
+00:00:41.612 --> 00:00:45.182
+Now duplicates. Take two pages that differ by one word.
+
+15
+00:00:45.479 --> 00:00:47.379
+Cut each into three-word windows.
+
+16
+00:00:47.569 --> 00:00:48.899
+Each page has twelve.
+
+17
+00:00:49.248 --> 00:00:52.168
+Eleven are shared. The union is thirteen.
+
+18
+00:00:52.468 --> 00:00:55.378
+Eleven over thirteen is zero point eight four six.
+
+19
+00:00:55.654 --> 00:00:59.904
+That number is the Jaccard similarity: shared, divided by everything.
+
+20
+00:01:00.515 --> 00:01:03.015
+Comparing every pair of pages is impossible.
+
+21
+00:01:03.385 --> 00:01:05.365
+So each page gets a short signature.
+
+22
+00:01:05.636 --> 00:01:09.616
+Hash every window, turning it into a number, keep the smallest value,
+
+23
+00:01:09.716 --> 00:01:12.096
+and repeat with a hundred different hash functions.
+
+24
+00:01:12.376 --> 00:01:16.356
+The chance two signatures agree in one slot equals the Jaccard similarity.
+
+25
+00:01:16.637 --> 00:01:18.677
+Here, eighty-three slots match.
+
+26
+00:01:19.037 --> 00:01:21.137
+The estimate is zero point eight three.
+
+27
+00:01:21.753 --> 00:01:24.103
+Group the signature into twenty bands of five.
+
+28
+00:01:24.427 --> 00:01:28.437
+If any band matches completely, the pair becomes a candidate for removal.
+
+29
+00:01:28.702 --> 00:01:32.612
+Six bands match here. At similarity zero point eight five,
+
+30
+00:01:32.782 --> 00:01:34.672
+the pair is flagged almost always.
+
+31
+00:01:34.948 --> 00:01:36.288
+At zero point three,
+
+32
+00:01:36.408 --> 00:01:40.238
+a pair that merely shares a template is flagged under five percent of the time.
+
+33
+00:01:40.854 --> 00:01:42.324
+The last step is the mix.
+
+34
+00:01:42.544 --> 00:01:46.154
+GPT-3 did not read sources in proportion to their size.
+
+35
+00:01:46.422 --> 00:01:49.272
+Of its five sources, Common Crawl was eighty-two percent
+
+36
+00:01:49.292 --> 00:01:52.052
+of the tokens but sixty percent of the mix.
+
+37
+00:01:52.318 --> 00:01:56.198
+Wikipedia was under one percent of the tokens but three percent of the mix.
+
+38
+00:01:56.466 --> 00:01:57.766
+The weights are a policy:
+
+39
+00:01:57.956 --> 00:02:01.276
+a bet that some text is worth reading more than its size suggests.
+
+40
+00:02:01.900 --> 00:02:05.130
+Reading a small source more often means reading it more than once.
+
+41
+00:02:05.394 --> 00:02:08.894
+Give a ten billion token source half of a one trillion token run,
+
+42
+00:02:09.104 --> 00:02:10.994
+and the model sees it fifty times.
+
+43
+00:02:11.274 --> 00:02:13.444
+In one study of about four hundred runs,
+
+44
+00:02:13.534 --> 00:02:18.024
+up to four passes cost almost nothing, and beyond that the extra value fades.
+
+45
+00:02:18.289 --> 00:02:22.099
+Cap it at four passes, and the source gets forty billion tokens,
+
+46
+00:02:22.249 --> 00:02:23.519
+four percent of the run.
+
+47
+00:02:24.125 --> 00:02:27.354
+Nobody can read this much text, so data choices are tested
+
+48
+00:02:27.374 --> 00:02:30.335
+by training small models on them and measuring how they do.
+
+49
+00:02:30.590 --> 00:02:33.230
+A result on a small model may not hold on a big one,
+
+50
+00:02:33.370 --> 00:02:35.540
+so teams check it again at larger scale.
+
+51
+00:02:35.803 --> 00:02:38.903
+Curation is a set of decisions about what the model will become.
+
+52
+00:02:39.164 --> 00:02:43.094
+Each one is made, and measured, before the expensive run begins.
+
+53
+00:02:43.370 --> 00:02:47.790
+And each one has a cost: whatever the filters remove, the model never sees.

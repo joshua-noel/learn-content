@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.030
+In a test table of one million narrow rows,
+
+2
+00:00:05.120 --> 00:00:07.790
+the table takes ten thousand three hundred ten pages.
+
+3
+00:00:08.058 --> 00:00:09.998
+You ask for one row by its id.
+
+4
+00:00:10.289 --> 00:00:13.149
+With no index, the database reads every page.
+
+5
+00:00:13.427 --> 00:00:16.717
+It tests every row, and throws away all but one of them.
+
+6
+00:00:16.974 --> 00:00:20.484
+That is ten thousand three hundred ten page reads, for one row.
+
+7
+00:00:21.106 --> 00:00:23.146
+Now build a B-tree index on id.
+
+8
+00:00:23.466 --> 00:00:25.316
+The same query reads four pages.
+
+9
+00:00:25.589 --> 00:00:27.929
+That is about twenty-six hundred times fewer.
+
+10
+00:00:28.199 --> 00:00:31.779
+The index itself takes two thousand seven hundred forty-five pages,
+
+11
+00:00:31.919 --> 00:00:33.799
+about a quarter of the size of the table.
+
+12
+00:00:34.319 --> 00:00:36.049
+Which four pages does it read?
+
+13
+00:00:36.683 --> 00:00:38.753
+An index page is eight kilobytes.
+
+14
+00:00:39.003 --> 00:00:42.503
+For a four byte key it holds about three hundred sixty-six entries.
+
+15
+00:00:42.770 --> 00:00:46.820
+So one page narrows the search three hundred sixty-six ways, not two.
+
+16
+00:00:47.084 --> 00:00:50.674
+A binary tree over a million keys would be about twenty levels deep.
+
+17
+00:00:51.044 --> 00:00:52.644
+This tree is three levels deep.
+
+18
+00:00:53.268 --> 00:00:55.548
+The root says which internal page to open.
+
+19
+00:00:55.816 --> 00:00:57.336
+That page says which leaf.
+
+20
+00:00:57.816 --> 00:01:00.076
+The leaf holds the key and the address of the row.
+
+21
+00:01:00.347 --> 00:01:02.547
+Then one table page holds the row itself.
+
+22
+00:01:02.984 --> 00:01:07.314
+That is the usual path: root, internal page, leaf, table.
+
+23
+00:01:07.673 --> 00:01:11.253
+Four reads. A billion rows would need only one more level.
+
+24
+00:01:11.900 --> 00:01:13.600
+Now insert the key twenty-five.
+
+25
+00:01:13.930 --> 00:01:17.060
+The database walks down the same path to the leaf where it belongs.
+
+26
+00:01:17.325 --> 00:01:21.575
+If the leaf has room, the entry is written in order, and that is the whole job.
+
+27
+00:01:21.902 --> 00:01:23.992
+Here the leaf is full, so it splits.
+
+28
+00:01:24.262 --> 00:01:27.502
+A new page is added, about half the entries move to it,
+
+29
+00:01:27.672 --> 00:01:30.462
+and the parent gets one new entry that points to the new page.
+
+30
+00:01:31.086 --> 00:01:33.336
+If the parent is full, it splits too.
+
+31
+00:01:33.616 --> 00:01:35.196
+The split climbs toward the root.
+
+32
+00:01:35.536 --> 00:01:38.106
+If the root splits, a new root appears above it.
+
+33
+00:01:38.364 --> 00:01:40.534
+That is the only way a tree gets taller.
+
+34
+00:01:40.826 --> 00:01:42.786
+So every leaf stays at the same depth,
+
+35
+00:01:42.986 --> 00:01:45.416
+and every lookup costs the same number of pages.
+
+36
+00:01:46.039 --> 00:01:47.799
+Now watch how full the pages get.
+
+37
+00:01:48.169 --> 00:01:51.399
+Keys that arrive in ascending order always land on the rightmost leaf.
+
+38
+00:01:51.786 --> 00:01:54.186
+Each split leaves the left page nearly full.
+
+39
+00:01:54.443 --> 00:01:56.163
+In this lecture's simulation,
+
+40
+00:01:56.283 --> 00:01:59.863
+two hundred thousand ascending keys left the leaves ninety percent full.
+
+41
+00:02:00.130 --> 00:02:02.210
+In a real PostgreSQL index,
+
+42
+00:02:02.310 --> 00:02:04.715
+the write-ahead log showed five hundred forty-seven splits
+
+43
+00:02:04.735 --> 00:02:07.860
+and three new-root records, counting the first page.
+
+44
+00:02:08.478 --> 00:02:10.218
+Random keys land on any leaf.
+
+45
+00:02:10.588 --> 00:02:14.318
+A full leaf splits down the middle, so many pages sit half empty.
+
+46
+00:02:14.573 --> 00:02:17.263
+In the same simulation, random inserts left leaves
+
+47
+00:02:17.283 --> 00:02:19.783
+between sixty-five and eighty percent full,
+
+48
+00:02:20.003 --> 00:02:21.893
+depending on how many rows had arrived.
+
+49
+00:02:22.180 --> 00:02:25.713
+In a real index, two hundred thousand random keys took more pages
+
+50
+00:02:25.733 --> 00:02:27.720
+than the same keys in ascending order:
+
+51
+00:02:27.900 --> 00:02:31.040
+about six hundred fifty, against five hundred fifty-one.
+
+52
+00:02:31.660 --> 00:02:35.481
+Each index is its own tree, so every insert must walk down it,
+
+53
+00:02:35.690 --> 00:02:37.801
+write a leaf, and sometimes split it.
+
+54
+00:02:38.057 --> 00:02:42.117
+With no index, each inserted row wrote eighty bytes to the write-ahead log.
+
+55
+00:02:42.421 --> 00:02:45.721
+With four random indexes, it wrote three hundred eighty-one.
+
+56
+00:02:46.010 --> 00:02:48.470
+An index makes reads cheap and writes dearer.
+
+57
+00:02:48.761 --> 00:02:51.881
+These numbers come from one machine, so measure your own.

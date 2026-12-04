@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.520
+To write token one hundred, the model needs the saved notes
+
+2
+00:00:05.540 --> 00:00:09.010
+of tokens one to ninety-nine, called keys and values.
+
+3
+00:00:09.286 --> 00:00:11.686
+Recomputing those every time wastes work.
+
+4
+00:00:12.296 --> 00:00:16.070
+In a toy model, generating 12 tokens took 162 key
+
+5
+00:00:16.090 --> 00:00:20.366
+and value projections without saving anything, and 19 with a cache.
+
+6
+00:00:20.856 --> 00:00:22.116
+The text was identical.
+
+7
+00:00:22.737 --> 00:00:26.897
+Each token leaves behind two vectors in every layer: a key and a value.
+
+8
+00:00:27.171 --> 00:00:30.891
+They depend only on the token and the ones before it, so they never change.
+
+9
+00:00:31.156 --> 00:00:34.506
+The server stores them. Each new token adds one cell.
+
+10
+00:00:34.816 --> 00:00:36.216
+Old cells are only read.
+
+11
+00:00:36.865 --> 00:00:39.601
+How big is it? Take a model with 32 layers
+
+12
+00:00:39.621 --> 00:00:42.905
+and 8 key-value heads of 128 numbers each.
+
+13
+00:00:43.169 --> 00:00:49.769
+Two for key and value, times 32, times 8, times 128, times 2 bytes.
+
+14
+00:00:50.069 --> 00:00:52.749
+That is 128 kibibytes for every token.
+
+15
+00:00:53.348 --> 00:00:59.328
+An 8,192 token conversation needs one gibibyte, a little over a billion bytes.
+
+16
+00:00:59.611 --> 00:01:01.591
+Say 50 billion bytes are free.
+
+17
+00:01:01.961 --> 00:01:04.831
+Then 46 conversations fit, not fifty.
+
+18
+00:01:05.095 --> 00:01:10.385
+A 47th does not. So cache memory sets how many people one GPU can serve.
+
+19
+00:01:11.077 --> 00:01:12.677
+The cache also costs time.
+
+20
+00:01:13.027 --> 00:01:16.107
+Every decode pass reads the whole cache of every request.
+
+21
+00:01:16.401 --> 00:01:21.031
+For this model, once the whole batch holds about 122,000 tokens,
+
+22
+00:01:21.231 --> 00:01:23.681
+reading the cache costs more than reading the weights.
+
+23
+00:01:24.131 --> 00:01:26.161
+A bigger model reaches that point later.
+
+24
+00:01:26.803 --> 00:01:28.633
+Grouped-query attention shares them.
+
+25
+00:01:29.003 --> 00:01:31.903
+32 query heads are split into 8 groups of 4,
+
+26
+00:01:32.063 --> 00:01:34.133
+and each group shares one key-value head.
+
+27
+00:01:34.411 --> 00:01:39.381
+The cache shrinks 4 times: 512 kibibytes down to 128.
+
+28
+00:01:39.659 --> 00:01:42.199
+The same memory now holds 46 requests,
+
+29
+00:01:42.319 --> 00:01:45.489
+instead of the 11 that a multi-head version of this model would hold.
+
+30
+00:01:45.791 --> 00:01:47.971
+With long conversations and a full batch,
+
+31
+00:01:48.081 --> 00:01:51.791
+the cache dominates, so throughput rises by about 4 times.
+
+32
+00:01:52.056 --> 00:01:56.856
+In the original paper's tests, on one summarization model, quality stayed close.
+
+33
+00:01:57.124 --> 00:01:59.844
+Llama 3 uses this layout at every size.
+
+34
+00:02:00.466 --> 00:02:02.461
+Now the waste. Take an average request
+
+35
+00:02:02.481 --> 00:02:06.566
+of 499 tokens in a system that reserves 2,048.
+
+36
+00:02:06.842 --> 00:02:10.132
+Reserving the maximum holds 24 percent useful memory.
+
+37
+00:02:10.411 --> 00:02:13.731
+The paper measured twenty to thirty-eight percent in older systems.
+
+38
+00:02:14.001 --> 00:02:18.071
+Paging hands out small blocks of 16 tokens as the response grows.
+
+39
+00:02:18.348 --> 00:02:23.358
+The same request wastes at most one partly empty block, and uses 97.5 percent.
+
+40
+00:02:24.062 --> 00:02:26.462
+A block table also lets requests share.
+
+41
+00:02:26.872 --> 00:02:29.532
+Two samples of one prompt point at the same blocks.
+
+42
+00:02:29.798 --> 00:02:32.758
+When one needs to write, only that one block is copied.
+
+43
+00:02:33.208 --> 00:02:34.668
+Everything else stays shared.
+
+44
+00:02:35.300 --> 00:02:37.360
+So the cache is the quiet constraint.
+
+45
+00:02:37.720 --> 00:02:40.520
+Its size per token sets how many users fit,
+
+46
+00:02:40.680 --> 00:02:43.820
+how fast each pass runs, and what a token costs.
+
+47
+00:02:44.155 --> 00:02:46.455
+Fewer key-value heads shrink every entry.
+
+48
+00:02:46.865 --> 00:02:49.095
+Paged blocks stop memory from sitting idle.
+
+49
+00:02:49.347 --> 00:02:51.717
+Next time a service limits your context length,
+
+50
+00:02:51.927 --> 00:02:54.907
+or slows down on a long chat, you will know where to look.

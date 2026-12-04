@@ -6,7 +6,7 @@ slug: input-handling-and-injection
 title: Input handling and injection
 promise: Trace untrusted input from where it enters to every place that interprets it, and keep it on the data side of each interpreter with bound parameters, argument lists, output encoding, path checks, data-only formats and checked destinations.
 visibility: public
-video: false
+video: true
 minutes: 56
 objectives:
   - Explain injection as untrusted data reaching an interpreter that treats part of it as instructions, and name the defense that keeps data on the data side for SQL, shell commands, HTML, templates, paths, serialized objects and outgoing requests.

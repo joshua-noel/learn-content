@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.830
+Type "Hello world" into a language model.
+
+2
+00:00:05.140 --> 00:00:06.730
+The model does not see letters.
+
+3
+00:00:07.146 --> 00:00:10.506
+It does not see words. It sees a short list of numbers.
+
+4
+00:00:10.933 --> 00:00:13.093
+Those numbers decide what the model costs,
+
+5
+00:00:13.193 --> 00:00:16.043
+how much it can read, and what it can never look inside.
+
+6
+00:00:16.433 --> 00:00:17.663
+Here is where they come from.
+
+7
+00:00:18.570 --> 00:00:20.769
+Twelve characters become three pieces.
+
+8
+00:00:21.010 --> 00:00:23.780
+Hello. Space-world. And a period.
+
+9
+00:00:24.191 --> 00:00:27.051
+Each piece has a fixed number in the tokenizer's list.
+
+10
+00:00:27.489 --> 00:00:31.759
+In one widely used list, those numbers are nine thousand nine hundred six,
+
+11
+00:00:31.849 --> 00:00:34.419
+one thousand nine hundred seventeen and thirteen.
+
+12
+00:00:34.837 --> 00:00:37.447
+The model only ever receives those three numbers.
+
+13
+00:00:38.361 --> 00:00:40.181
+Why not cut text into words?
+
+14
+00:00:40.491 --> 00:00:43.031
+There are too many of them, and new ones keep coming.
+
+15
+00:00:43.442 --> 00:00:45.932
+A word the list does not contain is lost.
+
+16
+00:00:46.357 --> 00:00:50.377
+Why not letters? Then every text gets five and a half times longer,
+
+17
+00:00:50.467 --> 00:00:53.427
+and the model must carry meaning across all those extra steps.
+
+18
+00:00:53.851 --> 00:00:55.121
+Pieces sit in the middle.
+
+19
+00:00:55.481 --> 00:00:59.951
+In one published count on a German corpus, pieces came out nearly as short as words,
+
+20
+00:01:00.141 --> 00:01:02.131
+with a list about twenty-eight times smaller.
+
+21
+00:01:03.076 --> 00:01:04.566
+Where does the list come from?
+
+22
+00:01:04.896 --> 00:01:06.146
+It is a counting game.
+
+23
+00:01:06.591 --> 00:01:09.591
+Start with single characters and a mark for the end of each word.
+
+24
+00:01:10.033 --> 00:01:11.533
+Count every neighboring pair.
+
+25
+00:01:11.903 --> 00:01:13.933
+The pair e-s appears nine times.
+
+26
+00:01:14.093 --> 00:01:16.573
+So merge it into one piece, es.
+
+27
+00:01:17.495 --> 00:01:22.165
+Count again. Now the pair es and t also appears nine times.
+
+28
+00:01:22.588 --> 00:01:26.318
+Merge. Then est and the end-of-word mark, nine again.
+
+29
+00:01:26.732 --> 00:01:29.562
+Merge. Now the ending est is one piece.
+
+30
+00:01:29.980 --> 00:01:33.610
+Keep going. After ten merges, low is one piece,
+
+31
+00:01:33.710 --> 00:01:37.340
+newest is one piece, and widest is wi, d, est.
+
+32
+00:01:37.761 --> 00:01:40.201
+The ordered list of merges is the tokenizer.
+
+33
+00:01:41.139 --> 00:01:44.299
+To tokenize a new word, replay the merges in order.
+
+34
+00:01:44.748 --> 00:01:46.648
+Lowest becomes low and est.
+
+35
+00:01:46.908 --> 00:01:49.378
+A letter the list never saw is a problem.
+
+36
+00:01:49.793 --> 00:01:54.813
+So many real tokenizers use bytes: some start from them, and some fall back to them.
+
+37
+00:01:55.221 --> 00:01:59.211
+There are only two hundred fifty-six, and any text can be written with them.
+
+38
+00:02:00.127 --> 00:02:02.337
+The same sentence, six languages.
+
+39
+00:02:02.567 --> 00:02:04.127
+English takes eight pieces.
+
+40
+00:02:04.542 --> 00:02:07.272
+German takes twelve. Spanish thirteen.
+
+41
+00:02:07.612 --> 00:02:08.712
+Hindi takes thirty.
+
+42
+00:02:09.134 --> 00:02:12.235
+You pay by the piece, and your limit is counted in pieces.
+
+43
+00:02:12.655 --> 00:02:15.415
+So the same limit holds far less Hindi than English.
+
+44
+00:02:15.864 --> 00:02:18.534
+These are my own counts, from one sentence I translated
+
+45
+00:02:18.554 --> 00:02:22.314
+and one vendor's tokenizer, so treat them as a hint, not a rate.
+
+46
+00:02:23.227 --> 00:02:25.977
+One more consequence. In that same list,
+
+47
+00:02:25.997 --> 00:02:29.237
+the word strawberry arrives as str, aw, berry.
+
+48
+00:02:29.667 --> 00:02:31.877
+To the model, berry is one number.
+
+49
+00:02:32.157 --> 00:02:33.407
+It cannot look inside it.
+
+50
+00:02:33.830 --> 00:02:37.110
+Spelling is something it learned from data, not something it reads.
+
+51
+00:02:38.024 --> 00:02:40.214
+Tokens are pieces chosen by counting.
+
+52
+00:02:40.504 --> 00:02:42.604
+Your cost and your limit are counted in them.
+
+53
+00:02:43.003 --> 00:02:44.933
+And the model cannot see inside them.
+
+54
+00:02:45.293 --> 00:02:48.133
+Next, we find out what the model does with those numbers.

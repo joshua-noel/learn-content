@@ -6,7 +6,7 @@ slug: speculative-decoding
 title: Speculative decoding
 promise: Explain why a cheap model's guesses can be checked by the large model at almost the cost of one step without changing the output distribution, compute the speedup, and decide when drafting, tree verification and batch size make it pay.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Compute the acceptance probability and the correction distribution for a draft token, and show that the output distribution equals the target's.

@@ -6,7 +6,7 @@ slug: memory
 title: Memory
 promise: Separate current context, retrieval and durable state, design how an agent writes, ranks, forgets and isolates what it remembers, and test whether the memory works.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Distinguish current context, a retrieval store and durable application state by how each is written, read and trusted, and map the working, episodic, semantic and procedural memory types onto them.

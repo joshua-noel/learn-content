@@ -6,7 +6,7 @@ slug: query-plans
 title: Query plans
 promise: Read an EXPLAIN ANALYZE plan, say why the planner chose each scan, join and sort, find the estimate that misled it, and find the slow query in the first place.
 visibility: public
-video: false
+video: true
 minutes: 60
 objectives:
   - Compute a sequential scan's estimated cost and a filter's estimated row count from the catalog statistics.

@@ -6,7 +6,7 @@ slug: consensus-and-raft
 title: Consensus and Raft
 promise: Follow a Raft cluster through an election, a log repair, a commit and a linearizable read, and say which rule prevents each way the log could be lost or a stale answer given.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Explain why a candidate needs a majority, why a server votes once per term, and apply the election restriction to decide whether a server grants its vote.

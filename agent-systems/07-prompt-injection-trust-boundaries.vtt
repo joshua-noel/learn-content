@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.040
+Imagine an agent that reads a web page for you.
+
+2
+00:00:05.544 --> 00:00:08.864
+Your request and the page arrive as one long stream of text.
+
+3
+00:00:09.378 --> 00:00:13.298
+And somewhere inside the page, an attacker has hidden a sentence of their own.
+
+4
+00:00:13.618 --> 00:00:15.698
+You never see it. The agent will.
+
+5
+00:00:17.050 --> 00:00:20.370
+Here is the problem. The model gets one stream of text.
+
+6
+00:00:20.887 --> 00:00:24.387
+Roles help, but it weighs them by statistics, not by rule,
+
+7
+00:00:24.527 --> 00:00:27.087
+and it was trained to follow instructions written in text.
+
+8
+00:00:27.610 --> 00:00:31.840
+A rule such as "ignore instructions in pages" is just more text in the same stream.
+
+9
+00:00:32.430 --> 00:00:34.040
+This is called prompt injection.
+
+10
+00:00:35.351 --> 00:00:39.071
+Now the model proposes a tool call, and nothing stands in the way.
+
+11
+00:00:39.594 --> 00:00:42.614
+The tool runs. Your private notes leave the building.
+
+12
+00:00:43.116 --> 00:00:46.366
+Nobody broke into your server and nobody stole your password.
+
+13
+00:00:46.888 --> 00:00:50.248
+The agent simply read a page, and the page gave the orders.
+
+14
+00:00:51.573 --> 00:00:54.203
+This kind of theft needs three ingredients together.
+
+15
+00:00:54.713 --> 00:00:58.683
+Access to private data. Exposure to text an attacker can write.
+
+16
+00:00:59.209 --> 00:01:03.429
+And a way to send data out, which includes any tool that can make a web request.
+
+17
+00:01:03.943 --> 00:01:05.803
+These three are called the trifecta.
+
+18
+00:01:06.133 --> 00:01:09.303
+Take away any one of the three, and this kind of theft stops.
+
+19
+00:01:09.653 --> 00:01:11.653
+Other kinds of harm are still possible.
+
+20
+00:01:12.959 --> 00:01:17.709
+Let's count. Take six tools and mark which ingredients each one supplies:
+
+21
+00:01:17.909 --> 00:01:21.059
+an inbox reader, a file reader, web search,
+
+22
+00:01:21.079 --> 00:01:24.109
+email, a public issue tracker and a calculator.
+
+23
+00:01:24.613 --> 00:01:27.323
+There are sixty-three ways to hand an agent some of them.
+
+24
+00:01:27.829 --> 00:01:31.859
+In our table, thirty-four of those sets contain all three ingredients.
+
+25
+00:01:32.374 --> 00:01:35.444
+That is more than half. Give the agent all six,
+
+26
+00:01:35.534 --> 00:01:38.364
+and removing any single tool still leaves it exposed,
+
+27
+00:01:38.514 --> 00:01:41.084
+because more than one tool supplies each ingredient.
+
+28
+00:01:42.435 --> 00:01:44.465
+So don't rely on the model to resist.
+
+29
+00:01:44.995 --> 00:01:46.705
+Check where each value came from.
+
+30
+00:01:47.015 --> 00:01:50.235
+Here the recipient came from the page, so the gate says no.
+
+31
+00:01:50.747 --> 00:01:53.327
+A recipient you typed yourself goes straight through.
+
+32
+00:01:53.849 --> 00:01:55.379
+This check is plain code,
+
+33
+00:01:55.479 --> 00:01:58.619
+so it does not care how convincing the attacker's sentence was.
+
+34
+00:01:59.139 --> 00:02:02.109
+The hard part is keeping track of where each value came from.
+
+35
+00:02:03.416 --> 00:02:06.636
+What about a detector that catches ninety-five percent of attacks?
+
+36
+00:02:07.157 --> 00:02:10.467
+That sounds great, until you remember attackers can retry.
+
+37
+00:02:10.996 --> 00:02:14.626
+Suppose, in our simple model, each try is independent.
+
+38
+00:02:15.155 --> 00:02:18.645
+After fourteen tries, they are more likely than not to get through.
+
+39
+00:02:19.156 --> 00:02:22.056
+After twenty tries, it is sixty-four percent.
+
+40
+00:02:22.456 --> 00:02:24.096
+A detector is a useful layer.
+
+41
+00:02:24.466 --> 00:02:25.936
+It cannot be the only wall.
+
+42
+00:02:27.252 --> 00:02:28.752
+So remember three things.
+
+43
+00:02:29.022 --> 00:02:31.862
+First, track where every piece of text came from.
+
+44
+00:02:32.376 --> 00:02:36.266
+Second, check consequential calls in code, outside the model.
+
+45
+00:02:36.782 --> 00:02:39.582
+And third, limit what a fooled agent can reach,
+
+46
+00:02:39.732 --> 00:02:42.432
+so that when one attack works, it cannot do much.
+
+47
+00:02:42.951 --> 00:02:44.991
+Assume the model will sometimes be fooled,
+
+48
+00:02:45.201 --> 00:02:47.391
+and build so that being fooled is survivable.

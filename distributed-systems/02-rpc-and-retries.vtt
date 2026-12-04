@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.980
+A client asks a server to charge a card.
+
+2
+00:00:05.264 --> 00:00:06.574
+The server does the work.
+
+3
+00:00:06.964 --> 00:00:10.184
+Then the reply is lost, and the client hears only silence.
+
+4
+00:00:10.458 --> 00:00:14.858
+In this lecture's simulation, the request is lost five percent of the time,
+
+5
+00:00:15.038 --> 00:00:18.368
+the reply five percent, and the server crashes one percent.
+
+6
+00:00:18.652 --> 00:00:20.982
+About one attempt in ten ended in silence.
+
+7
+00:00:21.260 --> 00:00:24.700
+In forty-eight point six percent of those, the work had been done.
+
+8
+00:00:25.323 --> 00:00:29.873
+So the client retries. In this lecture's gRPC run on one machine,
+
+9
+00:00:30.023 --> 00:00:33.143
+the server was made to fail the first attempt after the work was done.
+
+10
+00:00:33.411 --> 00:00:35.491
+The library retried, as told.
+
+11
+00:00:35.901 --> 00:00:39.401
+Two attempts reached the server, and the customer was charged twice.
+
+12
+00:00:39.683 --> 00:00:42.563
+The library cannot know that the first attempt had an effect.
+
+13
+00:00:43.190 --> 00:00:47.960
+The fix is a name. The client makes a request ID once and sends it on every attempt.
+
+14
+00:00:48.238 --> 00:00:51.158
+The server keeps a table of IDs and the answers it gave.
+
+15
+00:00:51.480 --> 00:00:53.510
+The retry arrives with the same ID,
+
+16
+00:00:53.630 --> 00:00:56.320
+so the server replies from the table and runs nothing.
+
+17
+00:00:56.582 --> 00:01:00.382
+In the same run, with the table, the customer was charged once.
+
+18
+00:01:01.004 --> 00:01:02.774
+Two rules make the table work.
+
+19
+00:01:03.084 --> 00:01:05.354
+Record the ID and the effect in one step.
+
+20
+00:01:05.709 --> 00:01:07.569
+And keep the table through a restart.
+
+21
+00:01:07.899 --> 00:01:10.249
+Over two hundred thousand simulated calls,
+
+22
+00:01:10.419 --> 00:01:12.341
+retries with no table ran the work twice
+
+23
+00:01:12.361 --> 00:01:14.699
+for ten thousand eight hundred four of them.
+
+24
+00:01:14.951 --> 00:01:18.041
+A table in memory still let one thousand thirty-one through,
+
+25
+00:01:18.201 --> 00:01:19.681
+because every crash emptied it.
+
+26
+00:01:20.016 --> 00:01:22.736
+A table recorded with the effect let none through.
+
+27
+00:01:23.352 --> 00:01:25.382
+The client sends Put k equals ten.
+
+28
+00:01:25.742 --> 00:01:27.102
+The first copy is delayed.
+
+29
+00:01:27.396 --> 00:01:30.886
+The client times out and sends a second copy, which is acknowledged.
+
+30
+00:01:31.155 --> 00:01:33.185
+Then it sends Put k equals twenty.
+
+31
+00:01:33.595 --> 00:01:36.455
+The delayed first copy lands, and k is ten again.
+
+32
+00:01:36.719 --> 00:01:39.409
+Put is idempotent, and the answer is still wrong.
+
+33
+00:01:39.695 --> 00:01:41.675
+How often depends on the delay tail:
+
+34
+00:01:41.865 --> 00:01:46.295
+from a quarter of one percent to eleven percent, in this lecture's simulation.
+
+35
+00:01:46.900 --> 00:01:51.570
+The ID stops it. The late copy carries an ID the server has already applied,
+
+36
+00:01:51.770 --> 00:01:53.050
+so the server ignores it.
+
+37
+00:01:53.316 --> 00:01:55.960
+The client sent Put k equals twenty only after some copy
+
+38
+00:01:55.980 --> 00:01:58.276
+of the first put was applied and acknowledged.
+
+39
+00:01:58.556 --> 00:02:03.056
+So the first copy to arrive always goes first, and every later copy is dropped.
+
+40
+00:02:03.340 --> 00:02:08.380
+In the simulation, wrong final values: zero percent, at every delay tail.
+
+41
+00:02:08.997 --> 00:02:13.777
+After one hundred thousand requests, an ID table holds one hundred thousand entries.
+
+42
+00:02:14.058 --> 00:02:18.618
+A slot table keeps one entry per slot, a numbered lane, sixty-four here.
+
+43
+00:02:18.879 --> 00:02:21.919
+A request names its slot and carries a sequence number.
+
+44
+00:02:22.171 --> 00:02:24.261
+One more than the last is new: run it.
+
+45
+00:02:24.543 --> 00:02:28.093
+Equal to the last is a retransmission: send the cached reply.
+
+46
+00:02:28.353 --> 00:02:30.913
+Below the last is an old copy: refuse it.
+
+47
+00:02:31.197 --> 00:02:33.487
+The price is one request in flight per slot.
+
+48
+00:02:34.130 --> 00:02:36.320
+Remember three things and one definition.
+
+49
+00:02:36.650 --> 00:02:39.600
+Retries without memory trade lost work for double work.
+
+50
+00:02:39.865 --> 00:02:42.885
+Idempotent does not stop an old copy that arrives late.
+
+51
+00:02:43.160 --> 00:02:47.430
+And when the last attempt fails, the client holds an unknown, not a no.
+
+52
+00:02:47.683 --> 00:02:50.833
+The definition: exactly once, in practice,
+
+53
+00:02:50.963 --> 00:02:53.823
+means at-least-once delivery plus a server that remembers.

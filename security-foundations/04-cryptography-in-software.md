@@ -6,7 +6,7 @@ slug: cryptography-in-software
 title: Cryptography in software
 promise: Choose the right tool among hashes, MACs, encryption, signatures and TLS by asking who can verify or decrypt what, use each one through a maintained library, and recognize the classic misuses before they ship.
 visibility: public
-video: false
+video: true
 minutes: 58
 objectives:
   - State what a hash, a MAC, authenticated encryption and a signature each promise, and who can check or open each one.

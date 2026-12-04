@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.270
+A model does not read words.
+
+2
+00:00:04.520 --> 00:00:05.590
+It reads vectors.
+
+3
+00:00:05.895 --> 00:00:09.005
+Here are three tokens, each one a row of four numbers.
+
+4
+00:00:09.284 --> 00:00:12.214
+A real model uses thousands, but four is enough.
+
+5
+00:00:12.593 --> 00:00:15.823
+A block takes this table and returns a table of the same shape.
+
+6
+00:00:16.102 --> 00:00:20.742
+The weights here are small, simple numbers I chose by hand, not a trained model.
+
+7
+00:00:21.367 --> 00:00:25.967
+Step one is attention. First, each row is scaled to a steady size.
+
+8
+00:00:26.241 --> 00:00:28.601
+Each token then makes three small vectors.
+
+9
+00:00:28.901 --> 00:00:30.671
+A query says what it is looking for.
+
+10
+00:00:30.926 --> 00:00:32.466
+A key says what it offers.
+
+11
+00:00:32.816 --> 00:00:35.066
+A value is what it hands over if chosen.
+
+12
+00:00:35.325 --> 00:00:37.595
+Token three has a query of two, two.
+
+13
+00:00:38.199 --> 00:00:42.109
+Compare the query with each key, and scale by the square root of the key length.
+
+14
+00:00:42.492 --> 00:00:44.592
+The scores are three point seven nine,
+
+15
+00:00:44.702 --> 00:00:47.952
+three point seven nine, and five point six six.
+
+16
+00:00:48.233 --> 00:00:51.243
+Softmax turns scores into weights that add up to one.
+
+17
+00:00:51.498 --> 00:00:54.138
+Token three gives point seven six to itself,
+
+18
+00:00:54.358 --> 00:00:56.168
+and point one two to each of the others.
+
+19
+00:00:56.440 --> 00:01:00.080
+A token can only look backward, or at itself, never ahead.
+
+20
+00:01:00.362 --> 00:01:03.172
+Token three is last, so it sees all three.
+
+21
+00:01:03.776 --> 00:01:05.796
+Mix the values using those weights.
+
+22
+00:01:06.136 --> 00:01:08.146
+Twelve percent of the first, twelve percent
+
+23
+00:01:08.166 --> 00:01:10.966
+of the second, seventy-six percent of itself.
+
+24
+00:01:11.339 --> 00:01:14.709
+The result is one point eight four, one point eight four.
+
+25
+00:01:14.965 --> 00:01:17.075
+Now add it to the token's original row.
+
+26
+00:01:17.356 --> 00:01:19.546
+We add. We do not replace.
+
+27
+00:01:19.846 --> 00:01:21.666
+The old information is still there.
+
+28
+00:01:22.283 --> 00:01:24.443
+Step two works on each token alone.
+
+29
+00:01:24.793 --> 00:01:27.653
+First, scale the row again to a steady size.
+
+30
+00:01:27.934 --> 00:01:29.724
+Widen the row to six numbers.
+
+31
+00:01:30.034 --> 00:01:32.164
+Any negative ones would be set to zero.
+
+32
+00:01:32.460 --> 00:01:34.880
+Here there are none, so nothing changes.
+
+33
+00:01:35.150 --> 00:01:36.430
+Narrow it back to four.
+
+34
+00:01:36.684 --> 00:01:38.994
+This is the original, plain design.
+
+35
+00:01:39.254 --> 00:01:42.824
+Modern models use a gated version, but the shape stays the same.
+
+36
+00:01:43.076 --> 00:01:44.776
+Add the result to the row again.
+
+37
+00:01:45.106 --> 00:01:48.436
+For token three, the block outputs three point eight four,
+
+38
+00:01:48.566 --> 00:01:52.646
+two point eight four, three point eight four, two point eight four.
+
+39
+00:01:53.249 --> 00:01:57.349
+Because the shape never changes, blocks stack.
+
+40
+00:01:57.369 --> 00:01:58.879
+GPT-2 small stacks twelve.
+
+41
+00:01:59.220 --> 00:02:01.780
+Llama 3 eight billion stacks thirty-two.
+
+42
+00:02:02.100 --> 00:02:04.810
+A thin line runs through the whole stack: the stream.
+
+43
+00:02:05.065 --> 00:02:07.165
+Every block reads from it and adds to it.
+
+44
+00:02:07.486 --> 00:02:11.696
+Nothing is ever erased, so the early rows are still in the stream at the very end.
+
+45
+00:02:12.335 --> 00:02:15.485
+Now count a real model, Llama 3 eight billion.
+
+46
+00:02:15.745 --> 00:02:19.575
+It shares keys and values among heads and has a gated feed-forward layer,
+
+47
+00:02:19.735 --> 00:02:21.405
+so its counts differ from the toy.
+
+48
+00:02:21.670 --> 00:02:23.976
+One block has about forty-two million attention weights
+
+49
+00:02:23.996 --> 00:02:26.980
+and one hundred seventy-six million feed-forward weights.
+
+50
+00:02:27.255 --> 00:02:29.735
+That is two hundred eighteen million per block.
+
+51
+00:02:30.023 --> 00:02:34.623
+Times thirty-two, plus the embedding tables, is eight point oh three billion.
+
+52
+00:02:35.235 --> 00:02:36.785
+One block has two parts.
+
+53
+00:02:37.065 --> 00:02:39.555
+Attention mixes information between positions.
+
+54
+00:02:39.841 --> 00:02:42.471
+The feed-forward layer works on each position alone.
+
+55
+00:02:42.754 --> 00:02:44.574
+Both add their result to the stream.
+
+56
+00:02:44.864 --> 00:02:47.513
+Stack the same shape many times, put an embedding table
+
+57
+00:02:47.533 --> 00:02:51.354
+before it and an output layer after it, and you have a language model.

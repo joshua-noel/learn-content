@@ -6,7 +6,7 @@ slug: transactions-and-mvcc
 title: Transactions and MVCC
 promise: Explain how PostgreSQL keeps old row versions so that readers see a consistent snapshot while writers continue, read xmin and xmax to predict what any session sees, and say what that design costs in cleanup.
 visibility: public
-video: false
+video: true
 minutes: 40
 objectives:
   - Explain what a transaction guarantees, and what happens to a transaction after one statement in it fails.

@@ -6,7 +6,7 @@ slug: mcp
 title: MCP
 promise: Explain how an MCP host discovers and calls a server, say what each side is trusted to do and how a hostile server attacks, and decide when MCP is the right tool at all.
 visibility: public
-video: false
+video: true
 minutes: 44
 objectives:
   - Name the roles of host, client and server, and say which one decides what the model may use.

@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.340
+One transaction changes rows on two servers.
+
+2
+00:00:05.650 --> 00:00:07.850
+Each server can make its own change atomic.
+
+3
+00:00:08.136 --> 00:00:09.356
+Neither can see the other.
+
+4
+00:00:09.666 --> 00:00:13.896
+So we need an atomic commit: every participant commits, or none does.
+
+5
+00:00:14.162 --> 00:00:16.472
+The standard protocol is two-phase commit.
+
+6
+00:00:16.722 --> 00:00:18.002
+A coordinator runs it.
+
+7
+00:00:18.685 --> 00:00:21.475
+In phase one, the coordinator sends PREPARE.
+
+8
+00:00:21.825 --> 00:00:23.405
+It arrives at one millisecond.
+
+9
+00:00:23.716 --> 00:00:26.866
+Each participant forces its changes and its locks to disk.
+
+10
+00:00:27.195 --> 00:00:28.975
+Only then does it vote YES.
+
+11
+00:00:29.275 --> 00:00:32.295
+The vote is a promise, and a promise must survive a crash.
+
+12
+00:00:32.560 --> 00:00:36.810
+These are toy numbers: one millisecond a message, five a forced write.
+
+13
+00:00:37.443 --> 00:00:40.343
+Now the coordinator forces its decision to its own log.
+
+14
+00:00:40.610 --> 00:00:42.180
+Only then does it send COMMIT.
+
+15
+00:00:42.440 --> 00:00:45.780
+Each participant forces a commit record and releases its locks.
+
+16
+00:00:46.047 --> 00:00:50.447
+Count the cost. Three message delays: prepare, vote, commit.
+
+17
+00:00:50.774 --> 00:00:55.244
+Three forced writes: the prepare record, the decision, the commit record.
+
+18
+00:00:55.538 --> 00:00:58.988
+In this model, that is eighteen milliseconds with the locks held.
+
+19
+00:00:59.619 --> 00:01:03.259
+Between its YES vote and the decision, a participant is in doubt.
+
+20
+00:01:03.534 --> 00:01:06.304
+It has promised, and it does not know the answer.
+
+21
+00:01:06.560 --> 00:01:09.050
+In this model that window is seven milliseconds.
+
+22
+00:01:09.326 --> 00:01:13.656
+At five hundred transactions a second, three and a half are in doubt at any moment.
+
+23
+00:01:14.294 --> 00:01:16.974
+Now crash the coordinator at each possible moment.
+
+24
+00:01:17.251 --> 00:01:21.541
+Early on, a participant has not voted, so the survivors can abort.
+
+25
+00:01:21.817 --> 00:01:25.137
+Late on, one has committed, so the others may commit.
+
+26
+00:01:25.414 --> 00:01:29.374
+But after both YES votes, and before any COMMIT arrives, they are stuck.
+
+27
+00:01:29.650 --> 00:01:31.680
+Maybe the coordinator decided commit.
+
+28
+00:01:31.980 --> 00:01:34.930
+Maybe not. The only record is on its dead disk.
+
+29
+00:01:35.568 --> 00:01:39.078
+B cannot abort alone, because A may already have committed.
+
+30
+00:01:39.367 --> 00:01:42.787
+B cannot commit alone, because A may have voted no.
+
+31
+00:01:43.060 --> 00:01:45.190
+So B waits, holding its locks.
+
+32
+00:01:45.470 --> 00:01:47.780
+A yes vote gives up the right to abort alone.
+
+33
+00:01:48.032 --> 00:01:51.022
+The decision exists only once the coordinator has logged it.
+
+34
+00:01:51.644 --> 00:01:53.934
+One stuck transaction holds two locks.
+
+35
+00:01:54.164 --> 00:01:57.634
+Other transactions that need them wait, and they hold locks of their own.
+
+36
+00:01:57.896 --> 00:01:59.746
+In this lecture's simulation,
+
+37
+00:01:59.906 --> 00:02:01.945
+throughput falls from about five hundred a second
+
+38
+00:02:01.965 --> 00:02:04.596
+to one hundred thirty-one by second forty-five.
+
+39
+00:02:04.906 --> 00:02:08.836
+Seven thousand one hundred transactions are waiting by second forty-nine.
+
+40
+00:02:09.083 --> 00:02:12.983
+When the coordinator returns thirty seconds later, the queue drains.
+
+41
+00:02:13.251 --> 00:02:16.291
+If it returns in two seconds, there is no dip at all.
+
+42
+00:02:16.898 --> 00:02:18.468
+A saga takes another road.
+
+43
+00:02:18.848 --> 00:02:21.678
+Each step is a local transaction that commits at once.
+
+44
+00:02:21.950 --> 00:02:24.960
+No lock is held across steps, so nothing blocks.
+
+45
+00:02:25.236 --> 00:02:28.856
+If the third step fails, compensations run in reverse order.
+
+46
+00:02:29.130 --> 00:02:31.930
+A compensation undoes a step in business terms.
+
+47
+00:02:32.203 --> 00:02:33.913
+An email cannot be undone.
+
+48
+00:02:34.293 --> 00:02:37.153
+And until the end, every reader sees the seat held.
+
+49
+00:02:37.784 --> 00:02:41.624
+Two-phase commit is atomic, and it blocks when the coordinator is lost.
+
+50
+00:02:41.889 --> 00:02:44.109
+Real systems replicate the coordinator,
+
+51
+00:02:44.249 --> 00:02:47.509
+as Paxos Commit and Spanner do, so the wait is bounded.
+
+52
+00:02:47.804 --> 00:02:49.994
+The in-doubt window never reaches zero.
+
+53
+00:02:50.284 --> 00:02:52.934
+A saga never blocks, but it is not isolated.
+
+54
+00:02:53.314 --> 00:02:55.424
+Choose by what a partial result costs.

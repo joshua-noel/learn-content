@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:02.650 --> 00:00:04.770
+Here is one request to a language model.
+
+2
+00:00:05.031 --> 00:00:08.741
+1,000 tokens go in. 200 tokens should come out.
+
+3
+00:00:09.022 --> 00:00:11.132
+How long will that take, and why?
+
+4
+00:00:11.612 --> 00:00:15.232
+The answer has two parts, and the two parts behave very differently.
+
+5
+00:00:15.502 --> 00:00:19.642
+Once you see why, you can estimate the best-case time of a request in your head.
+
+6
+00:00:20.323 --> 00:00:23.953
+First comes prefill. Every prompt token is already known,
+
+7
+00:00:24.073 --> 00:00:26.193
+so the model takes them all in one pass.
+
+8
+00:00:26.473 --> 00:00:28.823
+That pass produces the first output token.
+
+9
+00:00:29.053 --> 00:00:33.163
+On our assumed example GPU, it takes about 53 milliseconds.
+
+10
+00:00:33.780 --> 00:00:37.520
+Then comes decode. Each new token depends on the one before it,
+
+11
+00:00:37.650 --> 00:00:40.210
+so the model must run again for every single token.
+
+12
+00:00:40.474 --> 00:00:44.254
+200 output tokens means 199 more passes.
+
+13
+00:00:44.564 --> 00:00:48.434
+They cannot run side by side, because the next input does not exist yet.
+
+14
+00:00:49.037 --> 00:00:52.387
+Why 8 milliseconds? Take an eight-billion-parameter model stored
+
+15
+00:00:52.407 --> 00:00:54.007
+in sixteen-bit numbers.
+
+16
+00:00:54.282 --> 00:00:57.832
+Every pass must read all 16 gigabytes of its weights from memory.
+
+17
+00:00:58.102 --> 00:01:02.802
+Our assumed chip reads 2 terabytes per second, so the read takes 8 milliseconds.
+
+18
+00:01:03.075 --> 00:01:05.295
+The same chip does three hundred teraflops,
+
+19
+00:01:05.365 --> 00:01:08.395
+so the math for one token takes five hundredths of a millisecond.
+
+20
+00:01:08.672 --> 00:01:11.462
+The chip spends nearly all of its time waiting for memory.
+
+21
+00:01:12.100 --> 00:01:16.460
+Prefill reads the same weights once, but it does 1,000 tokens of math with them.
+
+22
+00:01:16.724 --> 00:01:20.164
+So for a long prompt, prefill is limited by arithmetic,
+
+23
+00:01:20.354 --> 00:01:22.124
+and decode is limited by memory.
+
+24
+00:01:22.388 --> 00:01:26.758
+A lone output token costs 150 times as much time as a prompt token.
+
+25
+00:01:27.367 --> 00:01:33.687
+Add it up. 53 milliseconds of prefill, then 1,592 milliseconds of decode.
+
+26
+00:01:33.979 --> 00:01:36.669
+Total: about 1.65 seconds.
+
+27
+00:01:36.889 --> 00:01:37.989
+That is a best case.
+
+28
+00:01:38.256 --> 00:01:41.156
+In this example, almost all of the time is decode.
+
+29
+00:01:41.503 --> 00:01:44.283
+For a short prompt, output length sets the cost.
+
+30
+00:01:44.926 --> 00:01:49.836
+Try a prediction. Swap the lengths: 200 tokens in, 1,000 out.
+
+31
+00:01:50.104 --> 00:01:52.704
+Same 1,200 tokens in total.
+
+32
+00:01:53.074 --> 00:01:55.894
+But now there are 999 decode passes.
+
+33
+00:01:56.172 --> 00:01:59.432
+The request takes 8 seconds, almost five times longer.
+
+34
+00:01:59.752 --> 00:02:03.212
+For a lone request, output tokens are the expensive ones.
+
+35
+00:02:03.484 --> 00:02:07.064
+Sharing a pass, as the next scene shows, narrows the gap.
+
+36
+00:02:07.723 --> 00:02:08.953
+Here is the useful part.
+
+37
+00:02:09.273 --> 00:02:11.713
+64 different requests can share one read.
+
+38
+00:02:12.016 --> 00:02:17.196
+One pass carries 64 tokens, one per user, and still takes 8 milliseconds.
+
+39
+00:02:17.459 --> 00:02:20.679
+In this simple model, each user sees the same speed.
+
+40
+00:02:20.972 --> 00:02:25.812
+The machine delivers 8,000 tokens per second instead of 125, at best.
+
+41
+00:02:26.433 --> 00:02:29.363
+The free ride ends. On this assumed GPU,
+
+42
+00:02:29.463 --> 00:02:33.273
+at about 150 tokens per pass, the arithmetic catches up.
+
+43
+00:02:33.570 --> 00:02:37.490
+Real GPUs sit between about one hundred fifty and three hundred.
+
+44
+00:02:37.768 --> 00:02:40.038
+And every request also brings its own saved notes
+
+45
+00:02:40.058 --> 00:02:42.328
+from the prompt and from earlier tokens,
+
+46
+00:02:42.488 --> 00:02:45.718
+called keys and values, kept in what is called the cache.
+
+47
+00:02:46.001 --> 00:02:49.771
+The cache must be read too, and it is what limits batching in practice.
+
+48
+00:02:50.038 --> 00:02:52.078
+It is the subject of the next lecture.

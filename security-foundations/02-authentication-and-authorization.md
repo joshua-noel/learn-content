@@ -6,7 +6,7 @@ slug: authentication-and-authorization
 title: Authentication and authorization
 promise: Tell who is acting apart from what they may do, and write a request path that checks both on every request, at the data, through sessions, tokens, delegated sign-in and cookies.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Separate authentication (who is acting) from authorization (what they may do), and say which HTTP status code each failure maps to.

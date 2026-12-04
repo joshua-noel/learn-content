@@ -6,7 +6,7 @@ slug: sharding-and-data-processing
 title: Sharding and data processing
 promise: Choose how to split data and work across machines, predict the cost of a request that fans out, and explain how a map, shuffle and reduce job survives crashes, stragglers and retries.
 visibility: public
-video: false
+video: true
 minutes: 36
 objectives:
   - Compare hash and range sharding by where a stream of rising keys lands and how many shards a range query touches.

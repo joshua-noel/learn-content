@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:06.070
+A cluster's configuration is the list of servers whose votes count.
+
+2
+00:00:06.359 --> 00:00:08.679
+A majority means a majority of that list.
+
+3
+00:00:08.950 --> 00:00:13.070
+Now change the list. Say we jump from three servers to five in one step.
+
+4
+00:00:13.443 --> 00:00:15.843
+Servers do not all switch at the same moment.
+
+5
+00:00:16.139 --> 00:00:17.729
+Some are still on the old list.
+
+6
+00:00:17.959 --> 00:00:19.229
+Others are on the new one.
+
+7
+00:00:19.850 --> 00:00:22.620
+Servers one and two are a majority of the old three.
+
+8
+00:00:22.877 --> 00:00:26.337
+Servers three, four and five are a majority of the new five.
+
+9
+00:00:26.691 --> 00:00:29.437
+They share no server. Each group can elect a leader
+
+10
+00:00:29.457 --> 00:00:32.001
+in the same term, and decide on its own.
+
+11
+00:00:32.291 --> 00:00:33.311
+That is the failure.
+
+12
+00:00:33.927 --> 00:00:36.647
+The lecture's check is exhaustive for small clusters.
+
+13
+00:00:36.946 --> 00:00:38.874
+For each change, list every majority
+
+14
+00:00:38.894 --> 00:00:41.746
+of the old list and every majority of the new one.
+
+15
+00:00:42.004 --> 00:00:43.934
+Look for a pair that shares no server.
+
+16
+00:00:44.192 --> 00:00:49.102
+Adding one server, or removing one, from one configuration never gives such a pair.
+
+17
+00:00:49.362 --> 00:00:51.312
+Jumping from three to five does.
+
+18
+00:00:51.572 --> 00:00:53.612
+So does replacing one of three at once.
+
+19
+00:00:54.226 --> 00:00:56.452
+Why is one server safe? Take a majority
+
+20
+00:00:56.472 --> 00:00:59.266
+of the smaller list and a majority of the larger one.
+
+21
+00:00:59.527 --> 00:01:02.507
+Together they hold more servers than the larger list has.
+
+22
+00:01:02.791 --> 00:01:06.821
+So they must share one. Bigger changes are several single steps in a row.
+
+23
+00:01:07.073 --> 00:01:09.213
+Joint consensus is the other answer.
+
+24
+00:01:09.563 --> 00:01:12.863
+It needs a majority of the old list and of the new list at once.
+
+25
+00:01:13.478 --> 00:01:18.038
+Now a real trap, on a real three-member etcd cluster on one machine.
+
+26
+00:01:18.352 --> 00:01:22.622
+Three voters are up. Add a fourth as a voter, and never start it.
+
+27
+00:01:22.926 --> 00:01:25.156
+The quorum becomes three of four at once.
+
+28
+00:01:25.433 --> 00:01:27.733
+With the old three up, writes still work.
+
+29
+00:01:28.021 --> 00:01:31.021
+Nothing warns you. Then one old member fails.
+
+30
+00:01:31.299 --> 00:01:33.784
+Two of four are up. Writes stop.
+
+31
+00:01:33.899 --> 00:01:40.229
+And, as etcd's documentation says, a membership change needs a majority too,
+
+32
+00:01:40.399 --> 00:01:42.329
+so the cluster cannot repair itself.
+
+33
+00:01:43.047 --> 00:01:44.547
+Add it as a learner instead.
+
+34
+00:01:44.946 --> 00:01:46.727
+A learner receives the leader's log.
+
+35
+00:01:47.013 --> 00:01:50.023
+It never votes, and it does not count toward the quorum.
+
+36
+00:01:50.282 --> 00:01:54.502
+So the quorum stays at two of three, even if the new machine never starts.
+
+37
+00:01:54.774 --> 00:01:56.574
+The learner rejects client writes.
+
+38
+00:01:56.844 --> 00:01:59.484
+After it catches up, you promote it to a voter.
+
+39
+00:02:00.087 --> 00:02:01.707
+A log cannot grow forever.
+
+40
+00:02:02.067 --> 00:02:06.007
+So each server takes snapshots on its own, of committed entries only.
+
+41
+00:02:06.270 --> 00:02:09.980
+A snapshot holds the state, the last included index and term,
+
+42
+00:02:10.140 --> 00:02:11.690
+and the latest configuration.
+
+43
+00:02:11.950 --> 00:02:13.830
+The entries before it are thrown away.
+
+44
+00:02:14.240 --> 00:02:16.980
+The snapshot plus the log after it equals the whole log.
+
+45
+00:02:17.616 --> 00:02:19.286
+Now a follower falls behind.
+
+46
+00:02:19.656 --> 00:02:21.146
+The entries it needs are gone.
+
+47
+00:02:21.420 --> 00:02:23.530
+So the leader sends the snapshot itself.
+
+48
+00:02:24.180 --> 00:02:27.960
+In this lecture's etcd run, with snapshots every twenty entries
+
+49
+00:02:27.980 --> 00:02:31.750
+and five entries kept, a follower missed a hundred and ten writes.
+
+50
+00:02:32.016 --> 00:02:33.596
+The leader sent it a snapshot,
+
+51
+00:02:33.796 --> 00:02:36.876
+but on the Windows build used here the follower failed to apply it.
+
+52
+00:02:37.527 --> 00:02:39.527
+Change the list one server at a time,
+
+53
+00:02:39.667 --> 00:02:42.517
+and let a new leader commit an entry of its own term first.
+
+54
+00:02:42.775 --> 00:02:47.955
+Without that rule, a bug found in 2015 let two leaders start rival changes,
+
+55
+00:02:48.095 --> 00:02:49.755
+and two majorities could form.
+
+56
+00:02:50.011 --> 00:02:51.681
+Add new servers as learners.
+
+57
+00:02:51.961 --> 00:02:53.911
+Keep the log finite with snapshots.

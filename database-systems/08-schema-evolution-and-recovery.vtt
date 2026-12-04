@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.650 --> 00:00:06.140
+Here is a busy table. Short reads flow through it all day.
+
+2
+00:00:06.392 --> 00:00:09.302
+One old transaction has read from it and has not finished.
+
+3
+00:00:09.563 --> 00:00:11.873
+Now a schema change arrives to add a column.
+
+4
+00:00:12.130 --> 00:00:15.580
+It needs the strongest table lock, called access exclusive.
+
+5
+00:00:15.921 --> 00:00:19.871
+That lock conflicts with every other lock, even the one a plain read takes.
+
+6
+00:00:20.496 --> 00:00:24.886
+The change cannot start, because the old transaction holds a lock that conflicts.
+
+7
+00:00:25.167 --> 00:00:28.647
+So it waits. The command itself would take a millisecond.
+
+8
+00:00:28.917 --> 00:00:31.287
+But it must wait until the old transaction ends,
+
+9
+00:00:31.397 --> 00:00:33.477
+and that could take seconds, or minutes.
+
+10
+00:00:34.094 --> 00:00:35.644
+Now a new reader arrives.
+
+11
+00:00:35.844 --> 00:00:38.454
+It conflicts with nothing the old transaction holds.
+
+12
+00:00:38.721 --> 00:00:40.761
+But it queues behind the waiting change,
+
+13
+00:00:40.941 --> 00:00:43.051
+because that change is ahead of it in the line.
+
+14
+00:00:43.314 --> 00:00:45.604
+Every later query lines up the same way.
+
+15
+00:00:45.868 --> 00:00:48.698
+One waiting command can stall every reader and writer,
+
+16
+00:00:48.848 --> 00:00:52.108
+for as long as the old transaction that holds a lock on the table lasts.
+
+17
+00:00:52.729 --> 00:00:56.689
+In this lecture's test, an old transaction stayed open for two seconds.
+
+18
+00:00:56.963 --> 00:00:58.483
+A schema change waited for it.
+
+19
+00:00:58.933 --> 00:01:03.233
+A reader arrived two tenths of a second later, and waited one point eight seconds.
+
+20
+00:01:03.504 --> 00:01:06.264
+That is nearly the whole time, for a plain read.
+
+21
+00:01:06.896 --> 00:01:08.726
+The fix is lock timeout.
+
+22
+00:01:09.126 --> 00:01:10.706
+With five hundred milliseconds,
+
+23
+00:01:10.816 --> 00:01:14.026
+the change gave up after half a second, and the line drained.
+
+24
+00:01:14.300 --> 00:01:16.660
+The reader waited only three tenths of a second.
+
+25
+00:01:16.948 --> 00:01:19.668
+The change failed, but the table kept serving.
+
+26
+00:01:20.058 --> 00:01:22.018
+A failed change can be tried again.
+
+27
+00:01:22.628 --> 00:01:26.328
+Then retry. Try with a timeout of one hundred milliseconds.
+
+28
+00:01:26.599 --> 00:01:29.969
+If the change gives up, pause half a second and try again.
+
+29
+00:01:30.226 --> 00:01:34.586
+In the test, the third attempt succeeded, once the old transaction had ended.
+
+30
+00:01:34.859 --> 00:01:37.569
+If it keeps failing, find the old transaction.
+
+31
+00:01:37.839 --> 00:01:39.249
+Do not raise the timeout.
+
+32
+00:01:39.894 --> 00:01:41.924
+Some changes cannot be made in place.
+
+33
+00:01:42.234 --> 00:01:44.426
+So they are made in steps, and each step works
+
+34
+00:01:44.446 --> 00:01:47.194
+with both the old and the new version of the application.
+
+35
+00:01:47.536 --> 00:01:51.036
+First, expand. Add the new column, empty.
+
+36
+00:01:51.456 --> 00:01:53.006
+That changes only the catalog.
+
+37
+00:01:53.276 --> 00:01:55.486
+Then the application writes both columns.
+
+38
+00:01:55.796 --> 00:01:59.476
+Then comes the expensive step: filling the new column for the old rows.
+
+39
+00:02:00.099 --> 00:02:02.629
+In this lecture's test, with autovacuum off,
+
+40
+00:02:02.869 --> 00:02:06.539
+one update of a million rows held its locks for six point one seconds.
+
+41
+00:02:06.817 --> 00:02:10.707
+The table doubled, from sixty-four to one hundred twenty-seven megabytes,
+
+42
+00:02:10.897 --> 00:02:12.767
+because every row got a second version.
+
+43
+00:02:13.035 --> 00:02:15.606
+Batches of fifty thousand rows cut the longest transaction
+
+44
+00:02:15.626 --> 00:02:17.455
+to three tenths of a second.
+
+45
+00:02:17.744 --> 00:02:21.464
+But without vacuum, the table still reached one hundred twenty-seven.
+
+46
+00:02:21.724 --> 00:02:24.884
+With a vacuum after each batch, it ended at eighty-seven.
+
+47
+00:02:25.142 --> 00:02:27.862
+The price was time: five point eight seconds,
+
+48
+00:02:27.952 --> 00:02:31.742
+against four point four, and the unvacuumed runs still owe a vacuum.
+
+49
+00:02:32.354 --> 00:02:34.734
+Last, switch the reads to the new column.
+
+50
+00:02:34.992 --> 00:02:38.042
+Add a check or foreign key constraint as not valid first,
+
+51
+00:02:38.202 --> 00:02:40.622
+then validate it, which still lets writes through.
+
+52
+00:02:40.916 --> 00:02:43.266
+Then stop writing the old column and drop it.
+
+53
+00:02:43.541 --> 00:02:46.561
+Every quick step runs under a lock timeout with a retry.
+
+54
+00:02:46.820 --> 00:02:50.120
+And every step can be deployed, and undone, on its own.

@@ -6,7 +6,7 @@ slug: replication-and-state-machines
 title: Replication and state machines
 promise: Explain why replicas that apply the same commands in the same order stay identical, what conditions that needs, what breaks it, and what a primary loses at a crash when it acknowledges before replicating.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - "State the state machine replication rule and the conditions that make it work: same start, deterministic commands, agreement and order, and a failure model."

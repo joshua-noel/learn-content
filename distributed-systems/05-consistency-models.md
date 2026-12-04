@@ -6,7 +6,7 @@ slug: consistency-models
 title: Consistency models
 promise: Say what a reader may see under linearizable, sequential, session and eventual consistency, check a history against each by hand and by code, say exactly what the CAP theorem rules out, and choose the cheapest read policy that keeps a client's promises.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - State what linearizability, sequential consistency, causal consistency, read-your-writes, monotonic reads and eventual consistency each promise.

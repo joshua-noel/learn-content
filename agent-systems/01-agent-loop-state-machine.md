@@ -6,7 +6,7 @@ slug: agent-loop-state-machine
 title: The agent loop as a state machine
 promise: Write an agent loop as named states and exits, price and time a run, and decide whether the task needs a loop at all.
 visibility: public
-video: false
+video: true
 minutes: 42
 objectives:
   - Draw the agent loop as states and transitions, and name every exit and what it returns.

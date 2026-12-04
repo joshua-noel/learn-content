@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:02.650 --> 00:00:06.120
+Here is a problem. Attention can look at every word in the input.
+
+2
+00:00:06.391 --> 00:00:09.241
+But on its own it has no idea which word came first.
+
+3
+00:00:09.515 --> 00:00:13.085
+Dog bites man and man bites dog make the same pile of cards.
+
+4
+00:00:13.356 --> 00:00:15.596
+I checked this with random vectors.
+
+5
+00:00:15.826 --> 00:00:19.966
+With no mask, shuffle the input, and the output is the same, shuffled.
+
+6
+00:00:20.232 --> 00:00:22.612
+The model needs to be told where each word sits.
+
+7
+00:00:23.232 --> 00:00:26.022
+The first fix is to add a position vector to each word.
+
+8
+00:00:26.321 --> 00:00:30.331
+GPT-2 uses a learned table with one row per position.
+
+9
+00:00:30.594 --> 00:00:32.894
+It has one thousand twenty-four rows.
+
+10
+00:00:33.124 --> 00:00:36.714
+Ask for position one thousand twenty-five, and there is no row.
+
+11
+00:00:37.154 --> 00:00:38.754
+The table is also a hard limit.
+
+12
+00:00:39.378 --> 00:00:40.958
+The second fix is to rotate.
+
+13
+00:00:41.358 --> 00:00:43.508
+Turn each query and key by an angle,
+
+14
+00:00:43.598 --> 00:00:46.298
+measured in radians, that grows with its position.
+
+15
+00:00:46.580 --> 00:00:49.080
+Take one pair of numbers, both the same length.
+
+16
+00:00:49.468 --> 00:00:51.578
+Position five is turned half a radian.
+
+17
+00:00:51.888 --> 00:00:53.738
+Position two is turned two tenths.
+
+18
+00:00:54.008 --> 00:00:55.488
+They are three tenths apart.
+
+19
+00:00:55.958 --> 00:00:58.898
+At positions ten and seven they are still three tenths apart.
+
+20
+00:00:59.160 --> 00:01:02.310
+The score is the same, zero point nine five five.
+
+21
+00:01:02.641 --> 00:01:06.751
+In the full scheme, position enters only as the distance between two words.
+
+22
+00:01:07.369 --> 00:01:11.189
+This is what attention looks like in a real model, GPT-2 small.
+
+23
+00:01:11.445 --> 00:01:13.405
+One head just looks at the previous word.
+
+24
+00:01:13.694 --> 00:01:17.784
+It is the clearest of all one hundred forty-four heads, not a typical one.
+
+25
+00:01:18.045 --> 00:01:22.295
+Another head, at the word it, puts eighty-seven percent of its weight on cat.
+
+26
+00:01:22.549 --> 00:01:26.989
+One sentence, one small model: an illustration, not a finding.
+
+27
+00:01:27.606 --> 00:01:30.306
+The table of who looks at whom grows with the square of the length.
+
+28
+00:01:30.707 --> 00:01:34.707
+Per head and layer, about a thousand tokens give about a million entries.
+
+29
+00:01:34.972 --> 00:01:37.382
+At about eight thousand, sixty-seven million.
+
+30
+00:01:37.612 --> 00:01:41.742
+At a context of 128 thousand tokens, seventeen billion.
+
+31
+00:01:42.013 --> 00:01:46.063
+Sixteen times longer text makes a table two hundred fifty-six times bigger.
+
+32
+00:01:46.731 --> 00:01:49.261
+Fitting in the window is not the same as being used.
+
+33
+00:01:49.533 --> 00:01:52.273
+Researchers hid the answer among twenty documents.
+
+34
+00:01:52.773 --> 00:01:58.283
+With the answer first, one 2023 model, GPT-3.5-Turbo,
+
+35
+00:01:58.493 --> 00:02:00.403
+was right seventy-six percent of the time.
+
+36
+00:02:00.660 --> 00:02:02.190
+In the middle, fifty-four.
+
+37
+00:02:02.620 --> 00:02:07.340
+Last, sixty-three. With no documents at all, it scored fifty-six.
+
+38
+00:02:07.590 --> 00:02:09.030
+The middle was worse than no help.
+
+39
+00:02:09.669 --> 00:02:11.409
+There are ways to stretch the window.
+
+40
+00:02:11.699 --> 00:02:14.499
+One squeezes positions into the range the model knows.
+
+41
+00:02:14.773 --> 00:02:17.703
+A model trained on two thousand forty-eight positions is asked
+
+42
+00:02:17.723 --> 00:02:19.113
+to read eight thousand.
+
+43
+00:02:19.404 --> 00:02:22.294
+Position eight thousand becomes position two thousand,
+
+44
+00:02:22.404 --> 00:02:24.024
+with a short round of fine-tuning.
+
+45
+00:02:24.294 --> 00:02:28.774
+Another changes the rotation speeds: Llama 3 chose a larger base from the start.
+
+46
+00:02:29.026 --> 00:02:32.426
+Its largest model also grew its context in six stages,
+
+47
+00:02:32.566 --> 00:02:35.526
+from eight thousand up to one hundred twenty-eight thousand tokens.
+
+48
+00:02:35.790 --> 00:02:39.920
+Each method has a price, and none removes the need to train on long text.
+
+49
+00:02:40.547 --> 00:02:44.507
+Attention cannot tell order, so position is added or rotated in.
+
+50
+00:02:44.778 --> 00:02:47.218
+The window has limits: the trained length,
+
+51
+00:02:47.348 --> 00:02:50.298
+the cost, and how well the model uses what it holds.
+
+52
+00:02:50.571 --> 00:02:53.951
+A long window is a capacity, not a reliable memory.

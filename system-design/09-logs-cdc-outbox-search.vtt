@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.430
+A sale changes the database,
+
+2
+00:00:04.580 --> 00:00:07.910
+and the news must also reach email, search and the seat map.
+
+3
+00:00:08.168 --> 00:00:10.918
+Those are two systems with no shared transaction.
+
+4
+00:00:11.188 --> 00:00:14.818
+Try the first order: commit the sale, then publish the event.
+
+5
+00:00:15.099 --> 00:00:17.039
+In this lecture's simulation,
+
+6
+00:00:17.139 --> 00:00:19.409
+each of two thousand sales had a five percent chance
+
+7
+00:00:19.429 --> 00:00:21.929
+that the service dies between the two writes.
+
+8
+00:00:22.419 --> 00:00:24.849
+Eighty-seven did, and nobody was told.
+
+9
+00:00:25.483 --> 00:00:28.383
+Now try the other order: publish, then commit.
+
+10
+00:00:28.663 --> 00:00:32.113
+The same crash leaves eighty-seven events for sales that never happened.
+
+11
+00:00:32.390 --> 00:00:34.900
+A buyer is emailed about a seat nobody holds.
+
+12
+00:00:35.168 --> 00:00:39.008
+Retries do not help, because the crash kills the thing that would retry.
+
+13
+00:00:39.620 --> 00:00:42.050
+The fix is to let one commit decide what happened.
+
+14
+00:00:42.324 --> 00:00:47.224
+Write the event as a row, called an outbox row, in the same transaction as the sale.
+
+15
+00:00:47.480 --> 00:00:51.640
+Now the crash falls inside the transaction, and both rows roll back together.
+
+16
+00:00:51.906 --> 00:00:53.026
+In the simulation,
+
+17
+00:00:53.126 --> 00:00:57.156
+all one thousand nine hundred thirteen committed sales have their event,
+
+18
+00:00:57.326 --> 00:00:58.776
+and no event is invented.
+
+19
+00:00:59.429 --> 00:01:02.609
+A separate relay reads the new rows and publishes them to a log,
+
+20
+00:01:02.779 --> 00:01:06.449
+a broker's append-only list of records, and then marks them published.
+
+21
+00:01:06.712 --> 00:01:09.312
+It can die after publishing and before marking.
+
+22
+00:01:09.567 --> 00:01:12.117
+Then the next poll publishes the same rows again.
+
+23
+00:01:12.367 --> 00:01:15.807
+In the simulation, the relay dies in one batch out of five.
+
+24
+00:01:16.149 --> 00:01:18.797
+The log ended with two thousand one hundred fifty-seven records
+
+25
+00:01:18.817 --> 00:01:21.709
+for one thousand nine hundred thirteen sales.
+
+26
+00:01:22.149 --> 00:01:24.099
+That is two hundred forty-four repeats.
+
+27
+00:01:24.734 --> 00:01:27.084
+So every consumer must cope with a repeat.
+
+28
+00:01:27.371 --> 00:01:29.221
+Each outbox row has an id.
+
+29
+00:01:29.651 --> 00:01:33.761
+The consumer remembers the ids it has applied, and ignores a second copy.
+
+30
+00:01:34.067 --> 00:01:35.957
+Here it applied every one of them once,
+
+31
+00:01:36.037 --> 00:01:38.457
+and ignored the two hundred forty-four repeats.
+
+32
+00:01:38.728 --> 00:01:42.868
+In a real system, the ids are stored in the same transaction as the effect.
+
+33
+00:01:43.154 --> 00:01:47.444
+Exactly once means at least once delivery, plus an effect that happens once.
+
+34
+00:01:48.064 --> 00:01:50.984
+The log is not a queue. Reading removes nothing.
+
+35
+00:01:51.243 --> 00:01:54.433
+Each record has an offset, its number in its partition,
+
+36
+00:01:54.623 --> 00:01:56.853
+and each consumer group keeps its own position.
+
+37
+00:01:57.167 --> 00:01:59.243
+In the lecture's model, twelve events spread
+
+38
+00:01:59.263 --> 00:02:02.337
+over three partitions, six, three and three.
+
+39
+00:02:02.602 --> 00:02:06.902
+The email group read two records in partition zero and committed offset two.
+
+40
+00:02:07.170 --> 00:02:10.180
+The search group, still at zero, saw all six.
+
+41
+00:02:10.801 --> 00:02:13.601
+There is a second way to make the commit the only decision:
+
+42
+00:02:13.751 --> 00:02:15.951
+read the database's own write-ahead log.
+
+43
+00:02:16.251 --> 00:02:19.371
+Postgres logical decoding turns it into row changes,
+
+44
+00:02:19.572 --> 00:02:21.921
+and in the lecture's run a small decoder read them.
+
+45
+00:02:22.175 --> 00:02:25.555
+A sale that touched a seat and an order arrives as one unit,
+
+46
+00:02:25.705 --> 00:02:27.695
+and a rolled back change never appears.
+
+47
+00:02:27.976 --> 00:02:30.936
+A replication slot, a saved reading position,
+
+48
+00:02:31.126 --> 00:02:33.516
+that nobody reads keeps log files piling up.
+
+49
+00:02:33.763 --> 00:02:35.873
+In the lecture's run it held more than five megabytes
+
+50
+00:02:35.893 --> 00:02:38.353
+after fifty thousand unrelated inserts.
+
+51
+00:02:38.969 --> 00:02:43.139
+The rule is this. Never write to a database and a broker in one code path.
+
+52
+00:02:43.476 --> 00:02:47.416
+Let one commit decide, through an outbox row or the database log,
+
+53
+00:02:47.566 --> 00:02:49.076
+and derive everything else from it.
+
+54
+00:02:49.455 --> 00:02:51.505
+Make every consumer safe to repeat.
+
+55
+00:02:51.875 --> 00:02:54.715
+And watch three lags: the oldest unpublished row,
+
+56
+00:02:54.835 --> 00:02:57.345
+each group's offsets, and the slot's bytes.

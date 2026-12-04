@@ -6,7 +6,7 @@ slug: data-models-transaction-boundaries
 title: Data models and transaction boundaries
 promise: Model Box Office's data from its access patterns, choose a store, decide which service owns each fact and which updates must be atomic, and predict what two overlapping transactions do at each isolation level.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Write a schema with keys and indexes from a list of access patterns, and choose between a relational, key-value, document and search store for each.

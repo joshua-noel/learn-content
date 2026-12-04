@@ -6,7 +6,7 @@ slug: software-supply-chain
 title: The software supply chain and the build pipeline
 promise: Trace what runs in production back to who wrote it and who built it, and add the checks that make each step verifiable.
 visibility: public
-video: false
+video: true
 minutes: 60
 objectives:
   - Count the direct and transitive dependencies of a project from a lockfile, and explain what each one adds to the set of parties you trust.

@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.760
+A query says which rows you want, never how to find them.
+
+2
+00:00:06.016 --> 00:00:08.530
+Before it reads a single row, the planner builds a tree
+
+3
+00:00:08.550 --> 00:00:11.646
+of steps and picks the tree with the lowest estimated cost.
+
+4
+00:00:11.914 --> 00:00:14.404
+This query counts refunded orders per city.
+
+5
+00:00:14.714 --> 00:00:18.754
+Its plan has two scans, a hash join, and an aggregate on top.
+
+6
+00:00:19.380 --> 00:00:21.430
+Rows flow up the tree from the leaves.
+
+7
+00:00:21.704 --> 00:00:24.274
+The scan of orders reads all twelve hundred seventy-four pages
+
+8
+00:00:24.294 --> 00:00:26.604
+and tests two hundred thousand rows.
+
+9
+00:00:26.873 --> 00:00:29.463
+It throws away one hundred ninety-six thousand.
+
+10
+00:00:29.853 --> 00:00:32.243
+Four thousand refunded orders reach the join.
+
+11
+00:00:32.508 --> 00:00:35.758
+The planner had expected four thousand forty, which is close.
+
+12
+00:00:36.375 --> 00:00:39.335
+The second leaf scans events, a thousand rows.
+
+13
+00:00:39.604 --> 00:00:41.834
+A hash join starts by building from them.
+
+14
+00:00:42.086 --> 00:00:45.636
+Each event goes into a bucket, chosen from its event id.
+
+15
+00:00:45.895 --> 00:00:49.995
+The finished table takes fifty-one kilobytes, in one batch, in memory.
+
+16
+00:00:50.515 --> 00:00:52.465
+The four thousand orders wait their turn.
+
+17
+00:00:53.075 --> 00:00:56.375
+Now the probe. Each order takes its event id,
+
+18
+00:00:56.475 --> 00:00:59.495
+looks in the table, and finds its event and its city.
+
+19
+00:00:59.754 --> 00:01:02.134
+No index and no sorted input is needed.
+
+20
+00:01:02.469 --> 00:01:04.909
+Four thousand joined rows move up to the aggregate,
+
+21
+00:01:05.109 --> 00:01:07.269
+which groups them by city into ten rows.
+
+22
+00:01:07.888 --> 00:01:11.068
+The planner picks the join method from its estimated row counts.
+
+23
+00:01:11.331 --> 00:01:14.611
+A nested loop probes an index once for every outer row.
+
+24
+00:01:14.865 --> 00:01:16.645
+That is superb for one row,
+
+25
+00:01:16.745 --> 00:01:20.205
+and terrible for four hundred thousand, as the last scenes show.
+
+26
+00:01:20.463 --> 00:01:25.073
+A hash join reads each input once, so its cost grows with the sum of the two sizes.
+
+27
+00:01:25.694 --> 00:01:31.164
+Now a second query. It joins a log table, the hold log, to orders for event seven.
+
+28
+00:01:31.425 --> 00:01:34.725
+The planner expects one hundred ninety-nine rows and gets two hundred.
+
+29
+00:01:35.033 --> 00:01:39.113
+It chooses a nested loop, and the query finishes in under two milliseconds.
+
+30
+00:01:39.737 --> 00:01:43.467
+Then four hundred thousand new rows arrive, all for event seven.
+
+31
+00:01:43.731 --> 00:01:48.001
+Autovacuum is switched off for this table, so the statistics are not refreshed.
+
+32
+00:01:48.265 --> 00:01:50.895
+The join estimate stays at one hundred ninety-nine.
+
+33
+00:01:51.157 --> 00:01:53.857
+The true count is four hundred thousand two hundred.
+
+34
+00:01:54.131 --> 00:01:55.761
+The planner keeps the nested loop,
+
+35
+00:01:55.941 --> 00:01:59.171
+which now makes four hundred thousand two hundred index probes.
+
+36
+00:01:59.437 --> 00:02:03.127
+It took over two seconds in this run, and under one second in another.
+
+37
+00:02:03.739 --> 00:02:07.399
+Run ANALYZE, and the estimate becomes about four hundred thousand.
+
+38
+00:02:07.687 --> 00:02:09.617
+Now the planner chooses a hash join.
+
+39
+00:02:09.927 --> 00:02:12.427
+It builds from the orders and streams the log past it.
+
+40
+00:02:12.686 --> 00:02:14.656
+Timings on this machine were noisy,
+
+41
+00:02:14.806 --> 00:02:17.746
+so the row counts are the evidence, not the milliseconds.
+
+42
+00:02:18.378 --> 00:02:21.568
+So when a query is slow, read the plan from the bottom.
+
+43
+00:02:21.822 --> 00:02:25.382
+At each step, compare the estimated rows with the actual rows.
+
+44
+00:02:25.719 --> 00:02:28.549
+Find the first step where they disagree by a large factor.
+
+45
+00:02:28.813 --> 00:02:32.473
+That is where the planner was misled, and that is where the fix belongs.

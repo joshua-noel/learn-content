@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.150
+A large model writes one token per pass.
+
+2
+00:00:05.417 --> 00:00:09.757
+Each pass takes 8 milliseconds, almost all of it spent reading weights from memory.
+
+3
+00:00:10.014 --> 00:00:12.094
+The arithmetic units are nearly idle.
+
+4
+00:00:12.584 --> 00:00:15.634
+Speculative decoding puts that idle arithmetic to work,
+
+5
+00:00:15.944 --> 00:00:19.234
+and it does so without changing the large model's output distribution.
+
+6
+00:00:19.840 --> 00:00:21.810
+Add a small, fast draft model.
+
+7
+00:00:22.170 --> 00:00:27.050
+It reads the same text and guesses the next 4 tokens: fox, jumps, over, the.
+
+8
+00:00:27.304 --> 00:00:31.934
+Each guess takes only half a millisecond: the draft has half a billion parameters,
+
+9
+00:00:32.084 --> 00:00:36.314
+sixteen times fewer than the large model, so it has little to read from memory.
+
+10
+00:00:36.940 --> 00:00:40.240
+Now the large model reads all 4 guesses in a single pass.
+
+11
+00:00:40.505 --> 00:00:42.665
+Because the pass is waiting on memory anyway,
+
+12
+00:00:42.805 --> 00:00:46.675
+checking 4 tokens costs about the same 8 milliseconds as producing one.
+
+13
+00:00:47.289 --> 00:00:49.309
+Keep the guesses up to the first mistake.
+
+14
+00:00:49.620 --> 00:00:52.680
+Replace the mistaken one with the large model's own choice.
+
+15
+00:00:52.978 --> 00:00:55.848
+Here, 3 guesses are kept and one is corrected.
+
+16
+00:00:56.226 --> 00:01:00.846
+4 tokens from one big pass, where ordinary decoding would have needed 4 passes.
+
+17
+00:01:01.117 --> 00:01:03.497
+Even when the draft is wrong at the first token,
+
+18
+00:01:03.657 --> 00:01:05.777
+the round still gives one correct token.
+
+19
+00:01:06.038 --> 00:01:08.998
+So the large model never runs more passes than before.
+
+20
+00:01:09.261 --> 00:01:12.871
+Passes are not time, though: each round also pays for the draft.
+
+21
+00:01:13.513 --> 00:01:15.913
+How do we know the distribution is unchanged?
+
+22
+00:01:16.175 --> 00:01:20.435
+Take a toy example with four possible tokens, and made-up probabilities.
+
+23
+00:01:20.714 --> 00:01:24.434
+Accept a guess with probability p over q, capped at one.
+
+24
+00:01:24.688 --> 00:01:27.688
+The accepted share is the overlap of the two distributions.
+
+25
+00:01:28.001 --> 00:01:32.141
+Here the overlap is 0.8 in total, so most guesses are accepted.
+
+26
+00:01:32.790 --> 00:01:34.880
+When a guess is rejected, pick a replacement
+
+27
+00:01:34.900 --> 00:01:37.700
+from what the large model wanted more than the draft did.
+
+28
+00:01:37.983 --> 00:01:40.670
+For token A, three tenths come from accepted guesses
+
+29
+00:01:40.690 --> 00:01:42.783
+and two tenths from replacements.
+
+30
+00:01:43.061 --> 00:01:47.151
+Together, one half. Exactly the large model's own probability.
+
+31
+00:01:47.408 --> 00:01:49.748
+A better draft only makes the scheme faster.
+
+32
+00:01:50.048 --> 00:01:52.158
+A worse draft never changes the answer.
+
+33
+00:01:52.783 --> 00:01:55.223
+Suppose the acceptance rate is 80 percent,
+
+34
+00:01:55.383 --> 00:01:58.833
+with each guess accepted independently, and there are 4 guesses.
+
+35
+00:01:59.108 --> 00:02:02.868
+In this model, each round yields about 3.4 tokens.
+
+36
+00:02:03.136 --> 00:02:06.836
+The 4 draft steps add 2 milliseconds to the 8 millisecond check.
+
+37
+00:02:07.114 --> 00:02:11.314
+The net speedup, for one user, is about 2.7 times.
+
+38
+00:02:11.674 --> 00:02:13.714
+It is a model, not a forecast.
+
+39
+00:02:14.332 --> 00:02:16.882
+There is a catch. Checking guesses is only cheap
+
+40
+00:02:16.902 --> 00:02:18.932
+while the machine has spare arithmetic.
+
+41
+00:02:19.234 --> 00:02:22.534
+As more users share each pass, that spare room vanishes,
+
+42
+00:02:22.704 --> 00:02:24.814
+and rejected guesses become real cost.
+
+43
+00:02:25.072 --> 00:02:28.432
+In my own simple cost model, which ignores cache reads,
+
+44
+00:02:28.612 --> 00:02:33.332
+the gain is 2.7 times for a lone user, and it is gone by batch 94.
+
+45
+00:02:33.742 --> 00:02:35.052
+Real engines differ.
+
+46
+00:02:35.672 --> 00:02:39.762
+So speculative decoding gives you samples from the large model's distribution,
+
+47
+00:02:39.932 --> 00:02:43.142
+up to rounding in the hardware, with fewer large passes.
+
+48
+00:02:43.423 --> 00:02:46.213
+In my model it shines when the machine is lightly loaded,
+
+49
+00:02:46.363 --> 00:02:48.993
+and long contexts can move that limit out.
+
+50
+00:02:49.273 --> 00:02:51.983
+On a busy server, measure before you turn it on.
