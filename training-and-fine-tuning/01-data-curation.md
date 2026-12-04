@@ -6,7 +6,7 @@ slug: data-curation
 title: Data curation
 promise: Explain how a raw web crawl becomes a measured training mix, build and test each stage (extraction, filters, deduplication, decontamination, mixing), and compute what the weights and the epoch cap do to it.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Explain why extraction, language identification, filtering, deduplication, decontamination and mixing are separate steps with separate failure modes

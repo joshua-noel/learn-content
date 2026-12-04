@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.210
+A language model reads text and writes text.
+
+2
+00:00:05.475 --> 00:00:10.045
+That is all it does. Ask it about the weather in Paris and it cannot look outside.
+
+3
+00:00:10.317 --> 00:00:14.957
+What it can do is write a request, in a fixed format, asking for a weather tool.
+
+4
+00:00:15.221 --> 00:00:17.501
+But the model cannot run that request itself.
+
+5
+00:00:17.873 --> 00:00:20.763
+It has no hands. Something else has to act.
+
+6
+00:00:21.395 --> 00:00:22.965
+Your code stands in the gap.
+
+7
+00:00:23.225 --> 00:00:24.375
+It reads the request.
+
+8
+00:00:24.646 --> 00:00:26.496
+It checks that the request is allowed.
+
+9
+00:00:26.786 --> 00:00:27.836
+It runs the tool.
+
+10
+00:00:28.090 --> 00:00:29.826
+Then it adds the result to the growing pile
+
+11
+00:00:29.846 --> 00:00:32.680
+of text and hands the whole pile back to the model.
+
+12
+00:00:32.931 --> 00:00:35.571
+The model reads everything again and writes its next sheet.
+
+13
+00:00:35.921 --> 00:00:37.491
+That cycle is the agent loop.
+
+14
+00:00:38.119 --> 00:00:41.419
+Draw it as a state machine: a fixed set of named states.
+
+15
+00:00:41.746 --> 00:00:45.976
+First, call the model. Second, route on the reason it stopped.
+
+16
+00:00:46.256 --> 00:00:48.236
+If it asked for tools, run them.
+
+17
+00:00:48.676 --> 00:00:51.796
+Then pass a guard that checks your limits, and go around again.
+
+18
+00:00:52.056 --> 00:00:55.056
+Any other stop reason leaves the ring by one of four exits:
+
+19
+00:00:55.206 --> 00:00:59.476
+done, truncated because the output was cut off, refused, or error.
+
+20
+00:00:59.729 --> 00:01:03.069
+And when the guard hits a cap, the run exits as stopped.
+
+21
+00:01:03.336 --> 00:01:06.526
+Every exit has a name, and your code owns all of them.
+
+22
+00:01:07.136 --> 00:01:12.146
+Now look at the cost. Here is a run with five model calls, using sizes we assumed.
+
+23
+00:01:12.434 --> 00:01:15.024
+The first call reads 1,040 tokens.
+
+24
+00:01:15.384 --> 00:01:20.494
+The second reads 1,960, because the first answer and its tool result were added.
+
+25
+00:01:20.780 --> 00:01:26.740
+The third reads 3,425. The fourth reads 3,785.
+
+26
+00:01:27.042 --> 00:01:32.392
+The last reads 5,960. Each call rereads everything that came before it.
+
+27
+00:01:33.128 --> 00:01:37.308
+Add the five calls and you get 16,170 tokens read.
+
+28
+00:01:37.590 --> 00:01:40.670
+The last window held only 5,960.
+
+29
+00:01:40.990 --> 00:01:45.000
+So this short run read 2.71 times the size of its final window.
+
+30
+00:01:45.258 --> 00:01:47.008
+Longer runs make the gap wider.
+
+31
+00:01:47.318 --> 00:01:50.338
+This is why a loop costs more than one question and one answer,
+
+32
+00:01:50.548 --> 00:01:52.748
+and why caching the start of the prompt matters.
+
+33
+00:01:53.366 --> 00:01:55.956
+Now set a budget of 8,000 input tokens.
+
+34
+00:01:56.234 --> 00:02:01.504
+After three calls, the input tokens read so far total 6,425.
+
+35
+00:02:01.815 --> 00:02:04.855
+A fourth call would take it to 10,210.
+
+36
+00:02:05.160 --> 00:02:08.720
+So the guard stops the run, and the exit is called stopped budget.
+
+37
+00:02:09.052 --> 00:02:10.612
+Your code made that choice.
+
+38
+00:02:10.862 --> 00:02:11.882
+The model did not.
+
+39
+00:02:12.180 --> 00:02:14.270
+Notice that the third tool already ran.
+
+40
+00:02:14.640 --> 00:02:16.230
+The model never saw its result.
+
+41
+00:02:16.862 --> 00:02:19.012
+Long loops also compound mistakes.
+
+42
+00:02:19.312 --> 00:02:22.212
+Suppose each step is right ninety-five percent of the time.
+
+43
+00:02:22.461 --> 00:02:26.591
+After two steps, the chance of being right both times is ninety percent.
+
+44
+00:02:26.873 --> 00:02:29.613
+After ten steps, it is only sixty percent.
+
+45
+00:02:29.887 --> 00:02:33.697
+That is our own toy model, because real steps are not independent.
+
+46
+00:02:33.980 --> 00:02:37.020
+It still shows why long loops need checks between steps.
+
+47
+00:02:37.639 --> 00:02:40.399
+Remember three things. The model asks.
+
+48
+00:02:40.599 --> 00:02:41.969
+Your code acts.
+
+49
+00:02:42.248 --> 00:02:44.428
+And your code decides when the loop stops.
+
+50
+00:02:44.695 --> 00:02:48.745
+Before you ship an agent, write down every exit, and test each one.

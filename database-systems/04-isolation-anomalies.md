@@ -6,7 +6,7 @@ slug: isolation-anomalies
 title: Isolation anomalies
 promise: Reproduce each isolation anomaly with two real sessions, say which PostgreSQL isolation level stops it and with what error, and choose between a stronger level, a lock and a rewrite for a given rule.
 visibility: public
-video: false
+video: true
 minutes: 40
 objectives:
   - Define dirty read, non-repeatable read, phantom, lost update, read skew, write skew and the read-only anomaly, and reproduce each with two sessions.

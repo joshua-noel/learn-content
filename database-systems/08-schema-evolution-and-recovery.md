@@ -6,7 +6,7 @@ slug: schema-evolution-and-recovery
 title: Schema evolution and recovery
 promise: Change a table's schema on a live PostgreSQL server without stopping the traffic, and take, verify and restore backups to a chosen point in time, knowing what each step locks, rewrites, records and can lose.
 visibility: public
-video: false
+video: true
 minutes: 70
 objectives:
   - Say which ALTER TABLE forms rewrite the table and which lock level each takes, and choose a form that does neither for a long time.

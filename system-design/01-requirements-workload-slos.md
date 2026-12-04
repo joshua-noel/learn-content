@@ -6,7 +6,7 @@ slug: requirements-workload-slos
 title: Requirements, workload, and SLOs
 promise: Turn a user need into a request rate, storage and bandwidth estimates, a latency and availability target, and a cost envelope, and say which designs those numbers rule out.
 visibility: public
-video: false
+video: true
 minutes: 40
 objectives:
   - Compute average, peak-hour, and burst request rates from users, sessions, and requests per session, and estimate storage, bandwidth, and memory from them.

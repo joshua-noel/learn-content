@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.630
+It is hard to write a perfect answer.
+
+2
+00:00:04.887 --> 00:00:06.957
+It is easy to say which of two is better.
+
+3
+00:00:07.244 --> 00:00:11.254
+So we collect rankings. Rank four answers and you get six pairs.
+
+4
+00:00:11.525 --> 00:00:13.535
+Rank nine and you get thirty-six.
+
+5
+00:00:13.855 --> 00:00:16.115
+That is the raw material of preference tuning.
+
+6
+00:00:16.737 --> 00:00:19.817
+In route one, reinforcement learning from human feedback,
+
+7
+00:00:20.097 --> 00:00:24.017
+we train a critic, called a reward model, to give each answer a score.
+
+8
+00:00:24.277 --> 00:00:27.567
+Take four answers with made-up scores: one point two,
+
+9
+00:00:27.627 --> 00:00:31.457
+zero point four, zero point one and minus zero point five.
+
+10
+00:00:31.777 --> 00:00:34.677
+The six pair losses average zero point three six.
+
+11
+00:00:34.950 --> 00:00:37.147
+A critic that cannot tell the answers apart would
+
+12
+00:00:37.167 --> 00:00:40.390
+score zero point six nine three on every pair.
+
+13
+00:00:41.007 --> 00:00:44.247
+Then the model practices against the critic, but on a leash.
+
+14
+00:00:44.522 --> 00:00:47.152
+The leash is a penalty for drifting from where it started,
+
+15
+00:00:47.292 --> 00:00:48.992
+set by a dial called beta.
+
+16
+00:00:49.249 --> 00:00:50.889
+A big beta keeps it close.
+
+17
+00:00:51.259 --> 00:00:54.899
+In a toy example with four answers, with beta zero point five,
+
+18
+00:00:55.109 --> 00:00:58.179
+the best answer grows from ten percent to seventy-five percent.
+
+19
+00:00:58.457 --> 00:01:01.507
+With beta zero point one, it takes nearly everything.
+
+20
+00:01:02.129 --> 00:01:03.999
+Why a leash, or a time limit?
+
+21
+00:01:04.459 --> 00:01:06.099
+Because the critic is imperfect.
+
+22
+00:01:06.372 --> 00:01:09.722
+Push hard against a proxy and the true quality eventually drops,
+
+23
+00:01:09.872 --> 00:01:12.422
+even as the proxy score keeps climbing.
+
+24
+00:01:12.681 --> 00:01:16.121
+DeepSeek saw this. With a helpfulness reward,
+
+25
+00:01:16.291 --> 00:01:18.601
+the reward rose while a coding score fell,
+
+26
+00:01:18.801 --> 00:01:20.064
+so they used that reward only
+
+27
+00:01:20.084 --> 00:01:23.241
+for the last four hundred of one thousand seven hundred steps.
+
+28
+00:01:23.504 --> 00:01:27.334
+In one study, the leash alone did not clearly protect the true score.
+
+29
+00:01:27.946 --> 00:01:30.436
+Route two is direct preference optimization.
+
+30
+00:01:30.826 --> 00:01:32.756
+The reward model vanishes from the math,
+
+31
+00:01:33.036 --> 00:01:35.396
+but an implicit reward stays inside the model.
+
+32
+00:01:35.659 --> 00:01:39.609
+Take the log-probability ratio of the chosen answer against the starting model,
+
+33
+00:01:39.779 --> 00:01:43.759
+subtract the same ratio for the rejected answer, and push that difference up.
+
+34
+00:01:44.479 --> 00:01:46.499
+It is a plain classification loss.
+
+35
+00:01:47.114 --> 00:01:50.674
+DPO weighs each pair by how wrongly the model ranks it.
+
+36
+00:01:51.004 --> 00:01:55.334
+Take one pair, with beta zero point one and made-up log-probabilities.
+
+37
+00:01:55.606 --> 00:01:59.486
+At the start the margin is zero and the loss is zero point six nine three.
+
+38
+00:01:59.757 --> 00:02:01.707
+If the model has learned to rank it right,
+
+39
+00:02:01.837 --> 00:02:06.217
+the loss is zero point five nine eight and the weight is zero point four five.
+
+40
+00:02:06.518 --> 00:02:09.848
+If it ranks it wrongly, the weight is zero point five seven.
+
+41
+00:02:10.188 --> 00:02:11.648
+Mistakes get more attention.
+
+42
+00:02:12.259 --> 00:02:15.869
+Do the two routes meet? I ran both on four candidate answers,
+
+43
+00:02:15.999 --> 00:02:18.349
+the best case, where every pair is ranked.
+
+44
+00:02:18.628 --> 00:02:20.478
+The closed form says the best policy gives
+
+45
+00:02:20.498 --> 00:02:23.058
+about seventy-five percent to the best answer,
+
+46
+00:02:23.298 --> 00:02:24.748
+twenty percent to the second,
+
+47
+00:02:24.978 --> 00:02:27.748
+four percent to the third and under one percent to the last.
+
+48
+00:02:28.063 --> 00:02:32.223
+RLHF landed there. DPO landed there too.
+
+49
+00:02:32.573 --> 00:02:34.533
+Same destination, different road.
+
+50
+00:02:34.823 --> 00:02:37.343
+Which route does better on real models is not settled.
+
+51
+00:02:37.978 --> 00:02:39.528
+Remember three questions.
+
+52
+00:02:39.768 --> 00:02:42.328
+Who did the ranking, and how much did they agree?
+
+53
+00:02:42.591 --> 00:02:44.983
+How long is the leash? And does the score you
+
+54
+00:02:45.003 --> 00:02:47.241
+are climbing still match what you actually want?
+
+55
+00:02:47.522 --> 00:02:51.322
+Preference tuning is powerful, but it only knows what the rankings tell it.

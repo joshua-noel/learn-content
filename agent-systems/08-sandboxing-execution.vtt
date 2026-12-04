@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.520
+An agent that can run shell commands can run any command.
+
+2
+00:00:06.068 --> 00:00:09.818
+Maybe one is a mistake. Maybe one came from a hostile web page.
+
+3
+00:00:10.343 --> 00:00:12.223
+You cannot check them all in advance.
+
+4
+00:00:12.403 --> 00:00:16.063
+So instead of making every command safe, you make the place it runs small.
+
+5
+00:00:17.427 --> 00:00:19.307
+First layer, namespaces.
+
+6
+00:00:19.477 --> 00:00:21.797
+A namespace gives the process its own view.
+
+7
+00:00:22.310 --> 00:00:24.530
+In a run of our own on one Linux machine,
+
+8
+00:00:24.650 --> 00:00:28.130
+the host showed forty-seven processes and five network interfaces.
+
+9
+00:00:28.662 --> 00:00:31.740
+Inside new namespaces, the process saw four processes
+
+10
+00:00:31.760 --> 00:00:34.402
+and one network interface, the loopback.
+
+11
+00:00:34.939 --> 00:00:36.849
+It cannot reach what it cannot see.
+
+12
+00:00:37.209 --> 00:00:38.969
+But a namespace hides things.
+
+13
+00:00:39.490 --> 00:00:42.000
+It does not limit how much the process can use.
+
+14
+00:00:43.326 --> 00:00:45.286
+Second layer, control groups.
+
+15
+00:00:45.536 --> 00:00:46.846
+They put a meter on the wall.
+
+16
+00:00:47.371 --> 00:00:50.351
+In our test, with a limit of sixteen processes,
+
+17
+00:00:50.451 --> 00:00:53.881
+a fork bomb got fifteen children and then the next fork failed.
+
+18
+00:00:54.438 --> 00:00:56.958
+With a memory limit of sixty-four mebibytes,
+
+19
+00:00:57.038 --> 00:00:59.368
+a process that held fifty mebibytes was killed
+
+20
+00:00:59.388 --> 00:01:02.988
+when it asked for more, exit code 137.
+
+21
+00:01:03.502 --> 00:01:07.722
+And fifty thousand microseconds per hundred thousand is exactly half a processor.
+
+22
+00:01:09.103 --> 00:01:12.123
+Third layer, a system call filter called seccomp,
+
+23
+00:01:12.323 --> 00:01:13.993
+which is short for secure computing.
+
+24
+00:01:14.515 --> 00:01:16.793
+Every request to the kernel passes a tiny program
+
+25
+00:01:16.813 --> 00:01:19.415
+that reads the call number and its arguments.
+
+26
+00:01:19.929 --> 00:01:21.509
+Open and write may pass.
+
+27
+00:01:21.709 --> 00:01:23.809
+Socket is refused with a permission error.
+
+28
+00:01:24.340 --> 00:01:27.170
+That is only a demonstration of how a filter works.
+
+29
+00:01:27.687 --> 00:01:29.867
+The real network control comes in a moment.
+
+30
+00:01:30.377 --> 00:01:34.737
+The filter is inherited by every child, and it never follows a pointer into memory,
+
+31
+00:01:34.917 --> 00:01:37.917
+so the program cannot trick it by changing memory after the check.
+
+32
+00:01:39.282 --> 00:01:40.992
+Now the part that is about agents.
+
+33
+00:01:41.192 --> 00:01:43.352
+Limit the files, and also the network.
+
+34
+00:01:43.909 --> 00:01:47.479
+If you only limit files, the agent can still send the workspace away.
+
+35
+00:01:48.012 --> 00:01:51.582
+If you only limit the network, it can change files and find a way out.
+
+36
+00:01:52.094 --> 00:01:54.234
+So the sandbox has no direct network.
+
+37
+00:01:54.514 --> 00:01:58.654
+It has one socket, to a proxy outside, which checks every destination.
+
+38
+00:01:59.168 --> 00:02:03.868
+A hostname check alone can miss things, but it is the wall the sandbox cannot edit.
+
+39
+00:02:05.176 --> 00:02:08.716
+One problem remains. All of this runs on the host's kernel.
+
+40
+00:02:09.249 --> 00:02:11.689
+A kernel bug can break every layer at once.
+
+41
+00:02:12.215 --> 00:02:14.975
+So the strongest designs give the code its own kernel.
+
+42
+00:02:15.482 --> 00:02:18.212
+gVisor puts a user-space kernel in the way.
+
+43
+00:02:18.735 --> 00:02:21.895
+A microVM runs a whole guest kernel on virtual hardware.
+
+44
+00:02:22.419 --> 00:02:25.649
+Both shrink what the code can reach, and each has a price:
+
+45
+00:02:25.729 --> 00:02:30.679
+gVisor gives up some compatibility, and a microVM costs boot time and memory.
+
+46
+00:02:31.976 --> 00:02:35.086
+Look at the table. Each attack meets a different layer.
+
+47
+00:02:35.633 --> 00:02:38.223
+A fork bomb is not stopped by hiding files,
+
+48
+00:02:38.363 --> 00:02:40.773
+and a network block does not stop a memory hog.
+
+49
+00:02:41.296 --> 00:02:43.106
+That is why you stack the layers.
+
+50
+00:02:43.356 --> 00:02:44.876
+The first two rows we measured.
+
+51
+00:02:45.425 --> 00:02:48.745
+The last three are design choices, and the glue around them,
+
+52
+00:02:48.855 --> 00:02:51.575
+like the proxy, is where real failures happened.
+
+53
+00:02:52.108 --> 00:02:54.528
+And keep your secrets outside the box entirely.
+
+54
+00:02:55.065 --> 00:02:58.565
+A credential that never enters the sandbox cannot be stolen from it,
+
+55
+00:02:58.815 --> 00:02:59.865
+whatever the cause.

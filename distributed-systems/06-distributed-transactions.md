@@ -6,7 +6,7 @@ slug: distributed-transactions
 title: Distributed transactions
 promise: Explain two-phase commit step by step, say exactly why it blocks and what that costs in locks, compare the ways to avoid the blocking, and choose between an atomic commit and a saga.
 visibility: public
-video: false
+video: true
 minutes: 38
 objectives:
   - Trace two-phase commit through a failure-free run, and say which writes to disk must happen before which messages.

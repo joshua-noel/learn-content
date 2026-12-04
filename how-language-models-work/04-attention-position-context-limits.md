@@ -6,7 +6,7 @@ slug: attention-position-context-limits
 title: Attention, position, and context limits
 promise: Explain how a model learns token order, prove that rotary embeddings make scores depend on distance, choose a way to extend a trained window, and say why a long window is not a reliable memory.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Explain why attention without position information cannot tell order, and why a causal model can still recover some position.

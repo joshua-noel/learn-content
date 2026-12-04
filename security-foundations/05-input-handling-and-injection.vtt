@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.280
+Parcel has a search box.
+
+2
+00:00:04.830 --> 00:00:08.690
+In this lecture's demo, the table holds two hundred one made-up files,
+
+3
+00:00:08.840 --> 00:00:11.800
+and Mallory, who is logged in, owns eleven of them.
+
+4
+00:00:12.066 --> 00:00:15.336
+The code takes her text and glues it into a database query.
+
+5
+00:00:15.598 --> 00:00:19.378
+She types report dash four, and the query returns one file.
+
+6
+00:00:19.640 --> 00:00:23.070
+That is what the programmer meant, because the text stays text.
+
+7
+00:00:23.698 --> 00:00:26.198
+Now she types a few letters, then a quote,
+
+8
+00:00:26.358 --> 00:00:29.878
+then an extra condition: one equals one, and two dashes.
+
+9
+00:00:30.165 --> 00:00:32.645
+The quote ends the text the programmer started.
+
+10
+00:00:32.972 --> 00:00:34.822
+The extra condition is always true.
+
+11
+00:00:35.192 --> 00:00:39.222
+The dashes turn the rest of the line into a comment, which the database ignores.
+
+12
+00:00:39.496 --> 00:00:43.506
+The database gets one string, and cannot tell which part the programmer wrote.
+
+13
+00:00:43.789 --> 00:00:48.429
+It returns two hundred one rows, every file in the table, including Alice's.
+
+14
+00:00:49.065 --> 00:00:50.975
+The fix is to stop using one channel.
+
+15
+00:00:51.246 --> 00:00:55.716
+Send the query with a placeholder, and send her text separately, as a value.
+
+16
+00:00:56.018 --> 00:00:58.858
+Here, the database parses the query first.
+
+17
+00:00:59.138 --> 00:01:02.148
+Only then does it use the value, as text to look for.
+
+18
+00:01:02.404 --> 00:01:05.544
+The same hostile string now matches nothing: zero rows.
+
+19
+00:01:05.820 --> 00:01:10.640
+And a visitor searching for O'Brien, who broke the pasted query, now finds the file.
+
+20
+00:01:11.242 --> 00:01:15.242
+Test it with a canary: a set of hostile strings that should never get through.
+
+21
+00:01:15.490 --> 00:01:17.770
+Take six, run each through the search,
+
+22
+00:01:17.860 --> 00:01:20.680
+and count the ones that return a row Mallory does not own.
+
+23
+00:01:20.942 --> 00:01:23.132
+The pasted query leaked five of the six.
+
+24
+00:01:23.405 --> 00:01:24.755
+The sixth raised an error.
+
+25
+00:01:25.125 --> 00:01:26.655
+The bound query leaked none.
+
+26
+00:01:27.261 --> 00:01:29.271
+The same shape appears in the thumbnailer.
+
+27
+00:01:29.661 --> 00:01:34.821
+A visitor uploads a file named photo dot png, semicolon, echo pwned.
+
+28
+00:01:35.105 --> 00:01:37.775
+The code pastes the name into a command line.
+
+29
+00:01:38.044 --> 00:01:40.364
+A shell would read that line as six pieces,
+
+30
+00:01:40.514 --> 00:01:43.344
+and one of them is a semicolon that starts a second command.
+
+31
+00:01:43.734 --> 00:01:45.544
+One string, two commands.
+
+32
+00:01:46.173 --> 00:01:47.683
+The fix has the same shape.
+
+33
+00:01:48.023 --> 00:01:50.243
+Pass an argument list, and no shell.
+
+34
+00:01:50.503 --> 00:01:53.173
+Now the program receives exactly two arguments,
+
+35
+00:01:53.303 --> 00:01:56.393
+and the semicolon sits inside the first one as part of a name.
+
+36
+00:01:56.655 --> 00:01:59.035
+The same hostile text is now only data.
+
+37
+00:01:59.640 --> 00:02:02.263
+Every interpreter, every program that reads text
+
+38
+00:02:02.283 --> 00:02:05.090
+as instructions, needs its own separator.
+
+39
+00:02:05.380 --> 00:02:07.940
+For a database, it is a bound parameter.
+
+40
+00:02:08.256 --> 00:02:10.316
+For a command, an argument list.
+
+41
+00:02:10.726 --> 00:02:15.616
+For a page, output encoding, and for a file path, resolve and then check.
+
+42
+00:02:16.023 --> 00:02:20.533
+Binding does not decide who may read a file, so the authorization check stays.
+
+43
+00:02:20.808 --> 00:02:24.248
+And keep the database role small, in case one fix is missed.
+
+44
+00:02:24.875 --> 00:02:27.695
+So follow each input from where it enters to every sink,
+
+45
+00:02:27.885 --> 00:02:29.405
+every place that interprets it.
+
+46
+00:02:29.662 --> 00:02:32.812
+In Parcel, one upload field reaches six of them.
+
+47
+00:02:33.071 --> 00:02:36.461
+Each has its own interpreter, and each needs its own defense.

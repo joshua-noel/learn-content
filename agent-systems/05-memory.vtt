@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.760
+A language model does not remember anything between calls.
+
+2
+00:00:06.037 --> 00:00:09.277
+Whatever it seems to remember is text that your program sent again.
+
+3
+00:00:09.559 --> 00:00:11.749
+So memory is not a feature of the model.
+
+4
+00:00:12.016 --> 00:00:13.726
+It is a job for your program.
+
+5
+00:00:13.976 --> 00:00:15.246
+And it has three parts.
+
+6
+00:00:15.918 --> 00:00:17.778
+First, the current context.
+
+7
+00:00:18.028 --> 00:00:19.958
+That is what is in the window for this one call.
+
+8
+00:00:20.224 --> 00:00:22.704
+It is small, and it is gone afterwards.
+
+9
+00:00:22.985 --> 00:00:26.625
+Second, retrieval. That is a large store of notes,
+
+10
+00:00:26.685 --> 00:00:29.025
+searched by how much they resemble your question.
+
+11
+00:00:29.335 --> 00:00:31.105
+Third, application state.
+
+12
+00:00:31.465 --> 00:00:35.525
+That is exact data, such as a setting or a booking, looked up by key.
+
+13
+00:00:35.789 --> 00:00:38.849
+A memory policy in your code moves data among the three.
+
+14
+00:00:39.506 --> 00:00:42.436
+Here are two of the five notes in a tiny toy store we built.
+
+15
+00:00:42.713 --> 00:00:46.943
+One says the user's home city is Lisbon, written in March 2025.
+
+16
+00:00:47.279 --> 00:00:50.749
+The other says Berlin, written in September 2026.
+
+17
+00:00:51.015 --> 00:00:53.455
+We ask: what is the user's home city?
+
+18
+00:00:54.093 --> 00:00:59.663
+Lisbon scores 0.676. Berlin scores 0.455.
+
+19
+00:01:00.013 --> 00:01:01.163
+The old note wins.
+
+20
+00:01:01.433 --> 00:01:04.823
+Our toy score compares words, and both notes share the same words
+
+21
+00:01:04.843 --> 00:01:07.643
+with the question, so the shorter note scores higher.
+
+22
+00:01:07.919 --> 00:01:09.688
+The score knows nothing about time.
+
+23
+00:01:10.029 --> 00:01:14.059
+If we keep only the top result, the agent says Lisbon, and it is wrong.
+
+24
+00:01:14.676 --> 00:01:17.756
+The fix is simple. Give every note a key and a date.
+
+25
+00:01:17.999 --> 00:01:22.359
+Then a resolve step groups notes that are about the same fact, and keeps the newest.
+
+26
+00:01:22.632 --> 00:01:27.302
+In this toy, newest wins; a real system also weighs where each note came from.
+
+27
+00:01:27.559 --> 00:01:29.009
+Now the answer is Berlin.
+
+28
+00:01:29.279 --> 00:01:30.449
+Memory is a hint.
+
+29
+00:01:30.742 --> 00:01:32.782
+The key and the date are what make it checkable.
+
+30
+00:01:33.408 --> 00:01:37.168
+Now the window itself. Say a window holds 8,000 tokens.
+
+31
+00:01:37.482 --> 00:01:41.992
+Fixed instructions take twelve hundred, and each message adds 250.
+
+32
+00:01:42.252 --> 00:01:48.152
+In a MemGPT-style design, at message 18 the prompt passes 5,600 tokens,
+
+33
+00:01:48.242 --> 00:01:51.812
+70 percent, and the system warns the model to save what matters.
+
+34
+00:01:52.078 --> 00:01:55.388
+At message 28 the prompt is at 8,200.
+
+35
+00:01:55.708 --> 00:01:56.418
+It is full.
+
+36
+00:01:57.055 --> 00:02:00.335
+So the system flushes. It evicts 16 messages,
+
+37
+00:02:00.355 --> 00:02:03.475
+which is 4,000 tokens, and stores them in retrieval.
+
+38
+00:02:03.748 --> 00:02:06.318
+It leaves a 300-token summary behind.
+
+39
+00:02:06.658 --> 00:02:09.508
+The window drops to 4,500 tokens.
+
+40
+00:02:09.783 --> 00:02:11.323
+The messages are not lost.
+
+41
+00:02:11.513 --> 00:02:14.273
+They are one search away, if the model knows to look.
+
+42
+00:02:14.901 --> 00:02:17.341
+One more reason to keep memory outside the model.
+
+43
+00:02:17.605 --> 00:02:19.965
+In the retrieval-augmented generation paper,
+
+44
+00:02:20.095 --> 00:02:22.805
+the authors swapped the index and the answers changed.
+
+45
+00:02:23.112 --> 00:02:26.002
+For about eighty-two world leaders who had changed office,
+
+46
+00:02:26.142 --> 00:02:29.562
+the right index for each year gave seventy and sixty-eight percent correct.
+
+47
+00:02:29.853 --> 00:02:32.173
+The wrong index gave twelve and four percent.
+
+48
+00:02:32.523 --> 00:02:33.943
+The model was not retrained.
+
+49
+00:02:34.585 --> 00:02:36.035
+Remember the three stores.
+
+50
+00:02:36.255 --> 00:02:38.145
+The window is small and temporary.
+
+51
+00:02:38.430 --> 00:02:40.800
+Retrieval is fuzzy, and it can be stale.
+
+52
+00:02:41.080 --> 00:02:43.940
+Application state is exact, and it is the record.
+
+53
+00:02:44.228 --> 00:02:46.028
+Write each fact where it belongs,
+
+54
+00:02:46.148 --> 00:02:48.758
+with a key and a date, and check it before you act.

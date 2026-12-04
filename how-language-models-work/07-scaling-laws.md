@@ -6,7 +6,7 @@ slug: scaling-laws
 title: Scaling laws
 promise: Predict how loss falls with model size, data and compute, use C ≈ 6ND with a fitted loss formula to choose a size and a token count for a budget, and turn that budget into days and into hyperparameters.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Derive C ≈ 6ND, check it against reported figures, and turn a compute budget into training days with model FLOPs utilization.

@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:02.630 --> 00:00:05.440
+Do not copy the state. Copy the commands.
+
+2
+00:00:05.705 --> 00:00:08.235
+The leader keeps one ordered log of eight commands.
+
+3
+00:00:08.501 --> 00:00:11.481
+Each replica runs it in order, at its own speed.
+
+4
+00:00:11.770 --> 00:00:15.410
+In this lecture's replay, at one moment the replicas had applied three,
+
+5
+00:00:15.430 --> 00:00:18.620
+seven and four entries, and held three different states.
+
+6
+00:00:18.896 --> 00:00:20.606
+That is lag, not a split.
+
+7
+00:00:21.036 --> 00:00:23.956
+Once all three reached entry eight, they held the same state:
+
+8
+00:00:24.096 --> 00:00:27.016
+a is thirteen, b is nine, c is eight.
+
+9
+00:00:27.631 --> 00:00:29.451
+Take four commands on one number.
+
+10
+00:00:29.681 --> 00:00:30.621
+Set it to ten.
+
+11
+00:00:30.878 --> 00:00:33.268
+Add five. Multiply by two.
+
+12
+00:00:33.538 --> 00:00:37.888
+Add one. Three replicas run them in that order, and each ends at thirty-one.
+
+13
+00:00:38.527 --> 00:00:41.886
+Swap the middle two commands, and the answer is twenty-six.
+
+14
+00:00:42.156 --> 00:00:44.916
+Across all twenty-four orders of these four commands,
+
+15
+00:00:45.096 --> 00:00:46.736
+there are thirteen different results.
+
+16
+00:00:47.021 --> 00:00:50.921
+So replicas must agree on the order, not just on the set of commands.
+
+17
+00:00:51.193 --> 00:00:53.693
+One leader picks the order and writes it in the log.
+
+18
+00:00:54.332 --> 00:00:56.082
+Now a command that reads the clock.
+
+19
+00:00:56.372 --> 00:00:58.793
+Replica clocks differ by a few milliseconds.
+
+20
+00:00:59.058 --> 00:01:03.598
+In this lecture's simulation, one log entry stored three different values:
+
+21
+00:01:03.678 --> 00:01:07.348
+one million, a million and three, and a million minus two.
+
+22
+00:01:07.647 --> 00:01:09.147
+Three states from one log.
+
+23
+00:01:09.437 --> 00:01:10.947
+The fix is to choose once.
+
+24
+00:01:11.212 --> 00:01:14.172
+The leader reads the clock and writes the value into the entry.
+
+25
+00:01:14.448 --> 00:01:17.668
+Random numbers and "any free seat" need the same treatment.
+
+26
+00:01:18.284 --> 00:01:22.574
+Now the simplest setup: a primary takes writes and copies them to backups.
+
+27
+00:01:22.841 --> 00:01:24.451
+When may the primary say done?
+
+28
+00:01:24.851 --> 00:01:28.351
+If it answers at once, and then crashes before any backup has the write,
+
+29
+00:01:28.561 --> 00:01:30.841
+the client was told done about a write that is gone.
+
+30
+00:01:31.115 --> 00:01:33.135
+The backup that gets promoted never saw it.
+
+31
+00:01:33.739 --> 00:01:38.069
+In this lecture's simulation, the primary took a thousand writes a second,
+
+32
+00:01:38.279 --> 00:01:41.429
+and a backup got each one five milliseconds late on average.
+
+33
+00:01:41.705 --> 00:01:45.365
+Answering at once lost four point eight eight acknowledged writes per crash.
+
+34
+00:01:45.639 --> 00:01:49.599
+Rate times lag, a thousand times five milliseconds, is five.
+
+35
+00:01:49.947 --> 00:01:53.537
+Waiting for one backup lost none, and added five milliseconds.
+
+36
+00:01:53.803 --> 00:01:55.883
+Waiting for the faster of two backups,
+
+37
+00:01:55.913 --> 00:01:59.303
+a majority of three, lost none and added two point five.
+
+38
+00:01:59.640 --> 00:02:02.370
+Both assume the promoted backup is one that has the write.
+
+39
+00:02:02.973 --> 00:02:06.613
+When the old primary returns, its history has split from the new one.
+
+40
+00:02:06.883 --> 00:02:08.933
+Its acknowledged entries are overwritten.
+
+41
+00:02:09.233 --> 00:02:10.523
+The way out is one rule.
+
+42
+00:02:10.816 --> 00:02:13.496
+Acknowledge only after a majority has the entry.
+
+43
+00:02:13.759 --> 00:02:18.879
+Then, as etcd's documentation puts it, no committed writes are ever lost.
+
+44
+00:02:19.500 --> 00:02:24.460
+Remember three things. Same start, same commands, same order, same result.
+
+45
+00:02:24.714 --> 00:02:27.864
+Nothing inside a command may depend on the machine it runs on.
+
+46
+00:02:28.130 --> 00:02:30.560
+And acknowledge only after a majority has the write.
+
+47
+00:02:30.864 --> 00:02:32.774
+Who picks the leader is the next lecture.

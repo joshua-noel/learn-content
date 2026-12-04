@@ -6,7 +6,7 @@ slug: pretraining-objectives-data
 title: Pretraining objectives and data
 promise: Follow training text from a raw web crawl to a parameter update, and say what the objective, the loss mask and the data each decide about the model.
 visibility: public
-video: false
+video: true
 minutes: 45
 objectives:
   - Walk one piece of text through tokens, prediction, loss and a parameter update, with real numbers.

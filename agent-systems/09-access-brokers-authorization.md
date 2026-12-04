@@ -6,7 +6,7 @@ slug: access-brokers-authorization
 title: Access brokers and authorization
 promise: Design the path from a user's approval to one narrow, short-lived, audience-bound token, keep real credentials out of the agent's reach, and make retrieval, policy and unattended runs respect what each user may see and do.
 visibility: public
-video: false
+video: true
 minutes: 44
 objectives:
   - Distinguish authentication from authorization, and say which identities are involved when an agent acts for a user.

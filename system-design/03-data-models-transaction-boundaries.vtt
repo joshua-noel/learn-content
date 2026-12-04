@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:06.840
+One seat is left. Say a buyer's read and write are forty milliseconds apart,
+
+2
+00:00:07.010 --> 00:00:08.910
+and two buyers click inside that gap.
+
+3
+00:00:09.217 --> 00:00:10.697
+What does the database do?
+
+4
+00:00:11.027 --> 00:00:13.207
+The answer depends on how you wrote the update.
+
+5
+00:00:13.459 --> 00:00:16.599
+Let us watch it happen on a real PostgreSQL database.
+
+6
+00:00:17.218 --> 00:00:19.198
+Alice reads the seat. Free.
+
+7
+00:00:19.688 --> 00:00:20.658
+Bob reads the seat.
+
+8
+00:00:20.977 --> 00:00:23.097
+Free. Alice writes her name.
+
+9
+00:00:23.397 --> 00:00:24.977
+Bob writes his name over hers.
+
+10
+00:00:25.251 --> 00:00:26.881
+Both are told they got the seat.
+
+11
+00:00:27.241 --> 00:00:28.821
+The database did nothing wrong.
+
+12
+00:00:29.106 --> 00:00:33.006
+Each of them checked, and then acted, and the world changed in between.
+
+13
+00:00:33.627 --> 00:00:35.207
+Now put the check inside the write.
+
+14
+00:00:35.627 --> 00:00:37.727
+Update the seat only where it is still free.
+
+15
+00:00:38.000 --> 00:00:39.970
+Alice's statement changes one row.
+
+16
+00:00:40.300 --> 00:00:44.720
+Bob's statement waits for Alice, looks again, and finds no row to change.
+
+17
+00:00:44.988 --> 00:00:48.508
+Zero rows. His code tells him the seat is taken.
+
+18
+00:00:48.788 --> 00:00:49.918
+Exactly one winner.
+
+19
+00:00:50.546 --> 00:00:53.886
+PostgreSQL hides concurrent work with snapshots.
+
+20
+00:00:54.166 --> 00:00:56.296
+A reader gets a frozen picture of the data.
+
+21
+00:00:56.562 --> 00:00:58.792
+A writer adds a third row and commits.
+
+22
+00:00:59.076 --> 00:01:01.826
+The reader at Repeatable Read still counts two.
+
+23
+00:01:02.076 --> 00:01:04.866
+The reader at Read Committed counts three on the next query.
+
+24
+00:01:05.151 --> 00:01:06.571
+Neither waited for the writer.
+
+25
+00:01:06.901 --> 00:01:09.691
+Other databases name these levels and behave differently.
+
+26
+00:01:10.324 --> 00:01:14.904
+In PostgreSQL at Repeatable Read, two writers can start from the same snapshot.
+
+27
+00:01:15.156 --> 00:01:18.026
+When Bob tries to change a row that Alice already changed,
+
+28
+00:01:18.156 --> 00:01:21.636
+the database refuses with SQL state four zero zero zero one.
+
+29
+00:01:21.901 --> 00:01:24.791
+Bob must roll back and run the whole transaction again.
+
+30
+00:01:25.050 --> 00:01:27.400
+On the second run he sees Alice's change.
+
+31
+00:01:28.036 --> 00:01:31.496
+Eight threads add one to the same counter, one hundred times each.
+
+32
+00:01:31.769 --> 00:01:33.489
+That is eight hundred increments.
+
+33
+00:01:34.039 --> 00:01:37.379
+In one run on our test machine, read, then write,
+
+34
+00:01:37.539 --> 00:01:41.579
+at Read Committed ended at one hundred thirty-six and reported no errors at all.
+
+35
+00:01:41.860 --> 00:01:44.570
+Retrying at Repeatable Read got all eight hundred,
+
+36
+00:01:44.660 --> 00:01:46.690
+after four hundred fourteen retries.
+
+37
+00:01:46.967 --> 00:01:48.667
+An atomic update needed none.
+
+38
+00:01:49.017 --> 00:01:51.227
+The exact counts change from run to run.
+
+39
+00:01:51.838 --> 00:01:55.688
+Now a rule across rows. A buyer may hold at most four seats.
+
+40
+00:01:55.963 --> 00:02:00.453
+Carol holds three. Two transactions each count three, and each add one.
+
+41
+00:02:00.714 --> 00:02:02.724
+At Repeatable Read, both commit.
+
+42
+00:02:03.174 --> 00:02:04.194
+Carol holds five.
+
+43
+00:02:04.538 --> 00:02:09.078
+At Serializable, the database spots that no one-at-a-time order explains this,
+
+44
+00:02:09.208 --> 00:02:11.408
+and fails one, which must retry.
+
+45
+00:02:11.828 --> 00:02:12.898
+Carol holds four.
+
+46
+00:02:13.522 --> 00:02:15.382
+So draw the boundary on purpose.
+
+47
+00:02:15.592 --> 00:02:18.382
+Hold the seat and its expiry in one short transaction.
+
+48
+00:02:18.639 --> 00:02:22.419
+Charge the card outside any transaction, with an idempotency key.
+
+49
+00:02:22.680 --> 00:02:24.420
+Then mark the seat sold in another.
+
+50
+00:02:24.750 --> 00:02:26.860
+If the charge fails, release the hold.
+
+51
+00:02:27.152 --> 00:02:30.242
+If the service crashes, the hold expires by itself,
+
+52
+00:02:30.542 --> 00:02:33.642
+and a reconciliation job settles any charge left behind.
+
+53
+00:02:33.939 --> 00:02:35.699
+Each transaction stays short,
+
+54
+00:02:35.899 --> 00:02:38.489
+and nothing waits on a card company while holding a lock.

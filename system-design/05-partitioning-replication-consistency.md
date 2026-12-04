@@ -6,7 +6,7 @@ slug: partitioning-replication-consistency
 title: Partitioning, replication, and consistency
 promise: Decide how to split data across machines, how to move it and find it, how many copies to keep, and what a reader is allowed to see when copies disagree or a network link fails.
 visibility: public
-video: false
+video: true
 minutes: 48
 objectives:
   - Compare hash-mod-N, consistent hashing, and a fixed number of partitions by the share of keys that move when a node is added, and say what each costs.

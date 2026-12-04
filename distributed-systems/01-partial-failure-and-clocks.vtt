@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.250
+A server sends a heartbeat every tenth of a second.
+
+2
+00:00:05.519 --> 00:00:06.849
+Then the heartbeats stop.
+
+3
+00:00:07.179 --> 00:00:09.159
+The monitor cannot look inside the server.
+
+4
+00:00:09.449 --> 00:00:10.779
+All it has is silence.
+
+5
+00:00:11.443 --> 00:00:13.570
+Here are two worlds. In the top one,
+
+6
+00:00:13.590 --> 00:00:16.823
+the server froze for one and a half seconds, then woke up.
+
+7
+00:00:17.105 --> 00:00:18.925
+In the bottom one, it crashed.
+
+8
+00:00:19.205 --> 00:00:22.775
+With a one second timeout, the monitor declares both dead at the same moment.
+
+9
+00:00:23.039 --> 00:00:26.339
+One verdict is wrong, and the monitor cannot tell which.
+
+10
+00:00:26.614 --> 00:00:28.484
+A timeout is a guess you act on.
+
+11
+00:00:29.126 --> 00:00:30.746
+So how long should the guess be?
+
+12
+00:00:31.216 --> 00:00:32.516
+In this lecture's simulation,
+
+13
+00:00:32.926 --> 00:00:35.246
+a timeout of point one five seconds gave about
+
+14
+00:00:35.266 --> 00:00:37.696
+one hundred ninety-eight false alarms an hour.
+
+15
+00:00:37.988 --> 00:00:39.628
+Three seconds gave under one.
+
+16
+00:00:39.998 --> 00:00:43.248
+But then a real crash goes unnoticed for almost three seconds.
+
+17
+00:00:43.530 --> 00:00:44.990
+Short timeouts cry wolf.
+
+18
+00:00:45.370 --> 00:00:47.050
+Long ones sleep through the fire.
+
+19
+00:00:47.674 --> 00:00:51.014
+Wall clocks, the time of day, have the same problem.
+
+20
+00:00:51.271 --> 00:00:53.301
+Node A writes x equals one.
+
+21
+00:00:53.581 --> 00:00:57.911
+Node B reads it, then writes x equals two, forty milliseconds later.
+
+22
+00:00:58.191 --> 00:01:02.531
+But B's clock runs eighty milliseconds behind, so its stamp is minus forty.
+
+23
+00:01:02.808 --> 00:01:05.588
+A store that keeps the larger stamp keeps the old write.
+
+24
+00:01:05.838 --> 00:01:08.098
+The newer one is dropped, with no error.
+
+25
+00:01:08.736 --> 00:01:12.006
+How often? In this lecture's simulation,
+
+26
+00:01:12.166 --> 00:01:15.176
+B's write follows A's by a hundred milliseconds on average.
+
+27
+00:01:15.456 --> 00:01:17.646
+With B's clock five milliseconds behind,
+
+28
+00:01:17.736 --> 00:01:20.366
+the older write won in four point eight percent of pairs.
+
+29
+00:01:20.641 --> 00:01:23.141
+At twenty milliseconds, eighteen point two.
+
+30
+00:01:23.511 --> 00:01:25.471
+At eighty, fifty-five point two.
+
+31
+00:01:25.841 --> 00:01:27.981
+At two hundred, eighty-six point three.
+
+32
+00:01:28.611 --> 00:01:30.931
+Order events by cause and effect instead.
+
+33
+00:01:31.271 --> 00:01:33.741
+A Lamport clock is one counter per process.
+
+34
+00:01:34.008 --> 00:01:35.658
+Add one before every event.
+
+35
+00:01:35.858 --> 00:01:37.108
+Stamp every message.
+
+36
+00:01:37.385 --> 00:01:39.875
+On receiving one, jump past its stamp.
+
+37
+00:01:40.275 --> 00:01:42.945
+Now a cause always has a smaller stamp than its effect.
+
+38
+00:01:43.223 --> 00:01:46.363
+In the same simulation, with a Lamport clock on B,
+
+39
+00:01:46.513 --> 00:01:48.923
+the older write won in zero percent of pairs.
+
+40
+00:01:49.542 --> 00:01:51.942
+But a smaller stamp does not prove a cause.
+
+41
+00:01:52.210 --> 00:01:54.630
+Process zero's first event has stamp one.
+
+42
+00:01:54.950 --> 00:01:57.280
+Process two's second event has stamp two.
+
+43
+00:01:57.540 --> 00:02:00.570
+No chain of messages links them, so they are concurrent,
+
+44
+00:02:00.720 --> 00:02:02.580
+and a Lamport clock cannot say so.
+
+45
+00:02:02.848 --> 00:02:06.358
+In this lecture's test, in thirty-one point five percent of pairs,
+
+46
+00:02:06.568 --> 00:02:10.398
+the event that ran first had the smaller stamp, with no cause linking them.
+
+47
+00:02:11.026 --> 00:02:13.666
+A vector clock keeps one counter per process.
+
+48
+00:02:13.943 --> 00:02:16.603
+Before each event, add one to your own entry.
+
+49
+00:02:16.869 --> 00:02:21.259
+On receive, take the larger value in each position, then add one to your own.
+
+50
+00:02:21.530 --> 00:02:24.190
+If every entry of one vector is at most the other's,
+
+51
+00:02:24.310 --> 00:02:26.790
+and they differ, the first happened before the second.
+
+52
+00:02:27.050 --> 00:02:29.840
+If neither is below the other, the events are concurrent.
+
+53
+00:02:30.089 --> 00:02:35.581
+Vectors one, zero, zero and zero, zero, two cannot be ordered.
+
+54
+00:02:36.171 --> 00:02:39.721
+For vector clocks, this is a theorem, in both directions.
+
+55
+00:02:39.987 --> 00:02:42.806
+In this lecture's test, vectors and cause and effect agreed
+
+56
+00:02:42.826 --> 00:02:46.347
+on all eighty-three thousand six hundred eighty-six pairs of events,
+
+57
+00:02:46.527 --> 00:02:48.177
+in three thousand random runs.
+
+58
+00:02:48.440 --> 00:02:51.290
+Remember: silence is a clue, not a fact.
+
+59
+00:02:51.568 --> 00:02:53.348
+Never order by two wall clocks.
+
+60
+00:02:53.598 --> 00:02:56.708
+Order by cause, and use vectors to see what is concurrent.

@@ -6,7 +6,7 @@ slug: one-transformer-block
 title: One Transformer block
 promise: Write multi-head causal attention in PyTorch with every tensor shape, explain the mask, the residual stream and where the norm sits, and compute a model's parameter count from its block.
 visibility: public
-video: false
+video: true
 minutes: 52
 objectives:
   - Write batched multi-head causal self-attention in PyTorch, state every tensor shape, and check it against a library implementation.

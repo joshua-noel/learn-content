@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.580
+A parcel arrives late. You need two answers.
+
+2
+00:00:05.868 --> 00:00:07.398
+How often does this happen?
+
+3
+00:00:07.728 --> 00:00:09.528
+And why did this one take so long?
+
+4
+00:00:09.827 --> 00:00:11.817
+Software gives you three tools for that.
+
+5
+00:00:12.177 --> 00:00:15.077
+Metrics count. Traces follow one request.
+
+6
+00:00:15.347 --> 00:00:16.317
+Logs explain.
+
+7
+00:00:16.967 --> 00:00:19.957
+Here are one thousand seat holds from our own synthetic demo.
+
+8
+00:00:20.232 --> 00:00:22.942
+The average is seventy-one point eight milliseconds.
+
+9
+00:00:23.172 --> 00:00:24.502
+The median is fifty-three.
+
+10
+00:00:24.783 --> 00:00:27.493
+That looks healthy. But the ninety-ninth percentile
+
+11
+00:00:27.513 --> 00:00:30.213
+is about one thousand thirty-five milliseconds.
+
+12
+00:00:30.513 --> 00:00:31.993
+The average hides the tail.
+
+13
+00:00:32.617 --> 00:00:34.173
+Our promise is that ninety-nine percent
+
+14
+00:00:34.193 --> 00:00:36.997
+of holds finish in under three hundred milliseconds.
+
+15
+00:00:37.302 --> 00:00:38.912
+Fifteen of a thousand missed.
+
+16
+00:00:39.172 --> 00:00:42.492
+That is one point five percent, against one percent allowed.
+
+17
+00:00:42.784 --> 00:00:44.534
+The burn rate is one point five.
+
+18
+00:00:44.884 --> 00:00:48.434
+If that pace held all month, the budget would be gone in twenty days.
+
+19
+00:00:48.717 --> 00:00:51.547
+That is a ticket, not a three in the morning page,
+
+20
+00:00:51.687 --> 00:00:53.757
+unless the slow share climbs much higher.
+
+21
+00:00:54.386 --> 00:00:57.406
+The slow bucket carries the ID of one such request.
+
+22
+00:00:57.683 --> 00:01:02.763
+Open it as a trace. Each bar is a span, one operation with a start and an end.
+
+23
+00:01:03.060 --> 00:01:06.320
+The gateway took one thousand two hundred twenty-eight milliseconds.
+
+24
+00:01:06.588 --> 00:01:08.818
+Inside it, validate took three and a half.
+
+25
+00:01:09.214 --> 00:01:12.254
+The database update took one thousand two hundred twelve.
+
+26
+00:01:12.636 --> 00:01:14.666
+Almost all the time sits in one span.
+
+27
+00:01:15.317 --> 00:01:17.017
+How does the trace stay together?
+
+28
+00:01:17.427 --> 00:01:19.667
+Each call carries a header named traceparent.
+
+29
+00:01:19.929 --> 00:01:23.279
+It holds the trace ID, and the ID of the calling span.
+
+30
+00:01:23.542 --> 00:01:25.312
+Every service copies it forward.
+
+31
+00:01:25.602 --> 00:01:28.262
+If one service drops it, the journey splits in two.
+
+32
+00:01:28.553 --> 00:01:32.053
+In our test, a hundred requests became two hundred traces.
+
+33
+00:01:32.669 --> 00:01:34.749
+Compare slow traces with fast ones.
+
+34
+00:01:35.029 --> 00:01:36.779
+The validate span is the same in both.
+
+35
+00:01:37.179 --> 00:01:38.969
+The database span is forty milliseconds
+
+36
+00:01:38.989 --> 00:01:42.409
+in fast traces and about eleven hundred in slow ones.
+
+37
+00:01:42.674 --> 00:01:44.274
+Only the database changed.
+
+38
+00:01:44.514 --> 00:01:48.224
+In all fifteen slow traces, it was the longest of the innermost spans.
+
+39
+00:01:48.491 --> 00:01:51.471
+That is because we built this demo with one clean cause.
+
+40
+00:01:51.731 --> 00:01:53.241
+Real incidents are messier.
+
+41
+00:01:53.881 --> 00:01:56.061
+Now search the logs for that trace ID.
+
+42
+00:01:56.329 --> 00:01:57.639
+One line explains it:
+
+43
+00:01:57.829 --> 00:02:02.359
+waited one thousand one hundred eighty-one milliseconds for a row lock on seat six.
+
+44
+00:02:02.626 --> 00:02:05.906
+That points to a hot seat, where another request held the lock.
+
+45
+00:02:06.205 --> 00:02:10.615
+Metrics told us to look, the trace told us where, and the log told us why.
+
+46
+00:02:11.235 --> 00:02:16.585
+One catch. Recording every trace is expensive, so many systems keep a random sample.
+
+47
+00:02:16.863 --> 00:02:18.343
+With a one percent sample,
+
+48
+00:02:18.473 --> 00:02:22.453
+the chance of keeping even one of fifteen slow requests is only fourteen percent.
+
+49
+00:02:22.712 --> 00:02:24.482
+At nine hundred requests a second,
+
+50
+00:02:24.662 --> 00:02:28.142
+a minute holds eight hundred ten slow ones, and you would keep about eight.
+
+51
+00:02:28.478 --> 00:02:30.598
+A rarer problem would not be rescued.
+
+52
+00:02:30.958 --> 00:02:34.858
+One fix is to decide after the trace ends, and keep every slow one.
+
+53
+00:02:35.118 --> 00:02:38.038
+Either way, write the sampling rate on the dashboard,
+
+54
+00:02:38.158 --> 00:02:40.318
+so the next reader knows what they are not seeing.

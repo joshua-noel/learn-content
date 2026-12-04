@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.670 --> 00:00:04.530
+Fine-tuning every weight is expensive.
+
+2
+00:00:05.230 --> 00:00:08.390
+For a sixty-five billion parameter model, the weights,
+
+3
+00:00:08.410 --> 00:00:12.640
+gradients and optimizer state add up to more than seven hundred eighty gigabytes.
+
+4
+00:00:12.903 --> 00:00:16.223
+That is twelve bytes for every parameter, the paper's count.
+
+5
+00:00:16.481 --> 00:00:18.121
+Some setups hold sixteen.
+
+6
+00:00:18.421 --> 00:00:21.501
+A single forty-eight gigabyte GPU is nowhere close.
+
+7
+00:00:22.113 --> 00:00:23.923
+LoRA freezes the big matrix.
+
+8
+00:00:24.153 --> 00:00:28.293
+It learns a correction instead, written as the product of two thin matrices.
+
+9
+00:00:28.558 --> 00:00:31.318
+The output is the frozen result plus the correction.
+
+10
+00:00:31.589 --> 00:00:35.369
+B starts at zero, so at the start the correction is exactly zero,
+
+11
+00:00:35.519 --> 00:00:36.899
+and the model is unchanged.
+
+12
+00:00:37.567 --> 00:00:39.238
+Here are the numbers. A matrix
+
+13
+00:00:39.258 --> 00:00:42.657
+that is four thousand ninety-six by four thousand ninety-six has
+
+14
+00:00:42.677 --> 00:00:44.988
+about sixteen point eight million weights.
+
+15
+00:00:45.253 --> 00:00:48.553
+At rank eight, the correction has only sixty-five thousand.
+
+16
+00:00:48.837 --> 00:00:50.627
+That is point three nine percent.
+
+17
+00:00:50.987 --> 00:00:54.687
+For GPT-3 at rank four on the query and value matrices,
+
+18
+00:00:54.787 --> 00:00:56.897
+about eighteen point nine million numbers.
+
+19
+00:00:57.166 --> 00:01:01.276
+The saved file shrinks from three hundred fifty gigabytes to thirty-five megabytes.
+
+20
+00:01:01.897 --> 00:01:03.467
+How low can the rank go?
+
+21
+00:01:03.867 --> 00:01:06.097
+I built a small sixty-four by sixty-four matrix
+
+22
+00:01:06.117 --> 00:01:09.927
+whose true change has rank two, and trained only the thin pair.
+
+23
+00:01:10.202 --> 00:01:12.842
+With no update the error is two point two three five.
+
+24
+00:01:13.190 --> 00:01:15.980
+Rank one gets to zero point seven four three.
+
+25
+00:01:16.238 --> 00:01:20.148
+The best any rank one update can do is zero point seven three four.
+
+26
+00:01:20.426 --> 00:01:22.896
+Rank two and above reach essentially zero.
+
+27
+00:01:23.216 --> 00:01:27.096
+Two hundred fifty-six numbers replace its four thousand ninety-six weights.
+
+28
+00:01:27.717 --> 00:01:30.497
+LoRA leaves the frozen model at two bytes per weight.
+
+29
+00:01:30.766 --> 00:01:32.866
+QLoRA stores it in four bits.
+
+30
+00:01:33.416 --> 00:01:36.786
+Its sixteen levels sit at quantiles of the normal distribution,
+
+31
+00:01:36.906 --> 00:01:39.846
+so for bell-shaped weights each one covers about the same share.
+
+32
+00:01:40.116 --> 00:01:43.706
+Each block of sixty-four weights shares one scale constant,
+
+33
+00:01:43.856 --> 00:01:46.646
+and those constants are themselves stored in eight bits.
+
+34
+00:01:46.917 --> 00:01:49.427
+The total is four point one two seven bits per weight.
+
+35
+00:01:50.033 --> 00:01:53.163
+At each use, a block is expanded to sixteen bits,
+
+36
+00:01:53.283 --> 00:01:55.733
+used in the multiplication, and thrown away.
+
+37
+00:01:55.998 --> 00:01:59.628
+The adapter stays in sixteen bits and is the only part that trains.
+
+38
+00:01:59.901 --> 00:02:02.401
+Gradients flow through the frozen weights to reach it,
+
+39
+00:02:02.551 --> 00:02:04.341
+but the four-bit weights never change.
+
+40
+00:02:04.994 --> 00:02:06.361
+For sixty-five billion parameters,
+
+41
+00:02:06.771 --> 00:02:10.004
+sixteen-bit weights alone are one hundred thirty gigabytes.
+
+42
+00:02:10.274 --> 00:02:12.068
+At four point one two seven bits each,
+
+43
+00:02:12.088 --> 00:02:15.254
+including the constants, they are thirty-three point five.
+
+44
+00:02:15.603 --> 00:02:17.591
+Add adapters and activations and the paper
+
+45
+00:02:17.611 --> 00:02:19.783
+reports the whole job fits in forty-eight.
+
+46
+00:02:20.036 --> 00:02:24.826
+One GPU, for a job whose full fine-tune needed seven hundred eighty gigabytes.
+
+47
+00:02:25.448 --> 00:02:29.228
+There are limits. On tasks that need large changes,
+
+48
+00:02:29.348 --> 00:02:32.468
+like learning a new programming domain from billions of tokens,
+
+49
+00:02:32.648 --> 00:02:34.878
+one study found standard-rank LoRA learned less
+
+50
+00:02:34.898 --> 00:02:37.898
+than full fine-tuning, though it also forgot less.
+
+51
+00:02:38.163 --> 00:02:40.894
+A higher rank can help. Adapting only the query
+
+52
+00:02:40.914 --> 00:02:44.683
+and value matrices, the old default, can fall short.
+
+53
+00:02:44.933 --> 00:02:47.415
+And QLoRA's authors say they did not establish parity
+
+54
+00:02:47.435 --> 00:02:49.953
+with full fine-tuning at the largest sizes.

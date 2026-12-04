@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:02.650 --> 00:00:05.500
+Here is a word count over a huge pile of documents,
+
+2
+00:00:05.650 --> 00:00:07.760
+run the way the MapReduce paper describes.
+
+3
+00:00:08.034 --> 00:00:12.644
+The input is cut into pieces, typically sixteen to sixty-four megabytes each.
+
+4
+00:00:12.925 --> 00:00:14.635
+One program is the master.
+
+5
+00:00:14.985 --> 00:00:16.165
+The rest are workers.
+
+6
+00:00:16.442 --> 00:00:19.632
+There are M map tasks and R reduce tasks.
+
+7
+00:00:19.908 --> 00:00:24.048
+The master keeps only the bookkeeping: which task is idle, running or done.
+
+8
+00:00:24.664 --> 00:00:27.964
+A map worker reads its piece and emits a pair for every word.
+
+9
+00:00:28.261 --> 00:00:32.291
+The word, and a one. It writes the pairs to its local disk,
+
+10
+00:00:32.361 --> 00:00:34.711
+split into R regions by hash of the key.
+
+11
+00:00:34.971 --> 00:00:36.771
+Then it tells the master where they are.
+
+12
+00:00:37.057 --> 00:00:38.707
+Remember where this data lives.
+
+13
+00:00:38.927 --> 00:00:40.607
+It lives on the worker's own disk.
+
+14
+00:00:41.240 --> 00:00:46.200
+Now the shuffle. Each reduce worker reads its region from every map worker's disk.
+
+15
+00:00:46.484 --> 00:00:49.184
+It sorts by key and adds up the counts for each word.
+
+16
+00:00:49.466 --> 00:00:53.256
+Its output goes to a shared file system, in one atomic rename.
+
+17
+00:00:53.529 --> 00:00:55.509
+Regrouping by key is the shuffle.
+
+18
+00:00:56.079 --> 00:00:59.669
+The partition function decides which reduce worker gets each key,
+
+19
+00:00:59.849 --> 00:01:02.389
+the way a shard key decides which machine holds a row.
+
+20
+00:01:02.994 --> 00:01:06.064
+Now a worker dies. Its running task is lost.
+
+21
+00:01:06.342 --> 00:01:10.742
+So is the finished map work on its disk, because nobody else can read that disk.
+
+22
+00:01:11.033 --> 00:01:13.263
+The master resets those tasks to idle.
+
+23
+00:01:13.513 --> 00:01:16.153
+A finished reduce task needs no rerun.
+
+24
+00:01:16.432 --> 00:01:18.972
+Its output is already in the shared file system.
+
+25
+00:01:19.590 --> 00:01:22.400
+The miniature in this lecture has twelve map tasks,
+
+26
+00:01:22.550 --> 00:01:25.160
+eight reduce tasks and four workers.
+
+27
+00:01:25.429 --> 00:01:28.350
+Worker two dies twice. Sixteen map runs happen
+
+28
+00:01:28.370 --> 00:01:31.389
+for twelve tasks, and nine reduce runs for eight.
+
+29
+00:01:31.682 --> 00:01:33.652
+The output equals a sequential run,
+
+30
+00:01:33.762 --> 00:01:37.502
+as it did in three hundred random runs at every setting in the lecture's table.
+
+31
+00:01:37.776 --> 00:01:41.856
+That holds when the functions are deterministic, and the output commit is atomic.
+
+32
+00:01:42.522 --> 00:01:44.842
+A job ends when its last task ends.
+
+33
+00:01:45.127 --> 00:01:47.227
+One slow machine can hold up everything.
+
+34
+00:01:47.587 --> 00:01:49.487
+The paper's example is a bad disk,
+
+35
+00:01:49.677 --> 00:01:52.517
+whose read speed fell from thirty megabytes a second to one.
+
+36
+00:01:53.077 --> 00:01:54.617
+That machine is a straggler.
+
+37
+00:01:55.254 --> 00:01:56.804
+The fix is a backup task.
+
+38
+00:01:57.094 --> 00:01:58.604
+When the job is close to done,
+
+39
+00:01:58.734 --> 00:02:02.064
+the master runs a second copy of each task still in progress.
+
+40
+00:02:02.334 --> 00:02:04.354
+Whichever copy finishes first counts.
+
+41
+00:02:04.634 --> 00:02:08.914
+This is safe for the same reason as the rerun: a duplicate completion is ignored.
+
+42
+00:02:09.573 --> 00:02:12.813
+Here is what that buys, in this lecture's simulation,
+
+43
+00:02:12.963 --> 00:02:14.633
+averaged over two hundred runs.
+
+44
+00:02:14.895 --> 00:02:17.375
+A thousand tasks, a hundred workers,
+
+45
+00:02:17.465 --> 00:02:21.355
+and slow workers ten times slower, milder than the paper's disk.
+
+46
+00:02:21.638 --> 00:02:25.868
+With one percent slow, the job took one hundred fifty-four point five seconds.
+
+47
+00:02:26.135 --> 00:02:29.045
+With backups, one hundred fifteen point six.
+
+48
+00:02:29.595 --> 00:02:30.995
+With ten percent slow,
+
+49
+00:02:31.215 --> 00:02:33.825
+backups cut it from two hundred thirty-seven point five seconds
+
+50
+00:02:33.845 --> 00:02:35.835
+to one hundred thirty-one point one.
+
+51
+00:02:36.095 --> 00:02:38.455
+The price was about eight percent extra copies.
+
+52
+00:02:39.078 --> 00:02:42.468
+Remember this. Map output lives on the worker's disk,
+
+53
+00:02:42.588 --> 00:02:44.878
+so a dead worker's map tasks run again.
+
+54
+00:02:45.164 --> 00:02:49.114
+Reruns are safe if the functions are deterministic and the commit is atomic.
+
+55
+00:02:49.424 --> 00:02:53.204
+And backup tasks stop the last stragglers from deciding the finish time.

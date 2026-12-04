@@ -6,7 +6,7 @@ slug: rpc-and-retries
 title: RPC and retries
 promise: Design a remote call that can fail after it did the work, so that a retry never runs the effect twice and a late copy never undoes a newer write.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - List the ways one call attempt can end, and compute how often a silent attempt hid a completed effect.

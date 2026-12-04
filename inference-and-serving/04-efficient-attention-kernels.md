@@ -6,7 +6,7 @@ slug: efficient-attention-kernels
 title: Efficient attention kernels
 promise: Explain why attention is limited by memory movement, how tiling with an online softmax computes the exact result without the big matrix, how one GPU kernel is organized, and how prefill and decode kernels differ in serving.
 visibility: public
-video: false
+video: true
 minutes: 52
 objectives:
   - Explain why standard attention is memory-bound and what the N by N score matrix costs in memory and traffic.

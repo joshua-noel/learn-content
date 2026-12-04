@@ -6,7 +6,7 @@ slug: kv-cache-and-gqa
 title: KV cache and GQA
 promise: Size the KV cache of any model from its configuration, bill the whole GPU memory for it, and explain how grouped-query attention, latent attention, quantization, paging and prefix sharing shrink or reuse that memory.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Compute the KV cache size per token and per request from a model's layer count, key/value head count, head dimension and precision, reading the inputs from its config.json.

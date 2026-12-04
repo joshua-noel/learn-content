@@ -6,7 +6,7 @@ slug: prefill-and-decode
 title: Prefill and decode
 promise: Estimate how long one generation takes from the prompt length and the output length on a stated GPU, and explain why serving many users at once is cheap per user only until the arithmetic or the cache catches up.
 visibility: public
-video: false
+video: true
 minutes: 48
 objectives:
   - Explain why a prompt is processed in one parallel pass while output tokens are produced one pass at a time, and what the saved keys and values do and do not save.

@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.470
+Two strangers need a private line.
+
+2
+00:00:04.700 --> 00:00:07.570
+TLS one point three builds it with a short handshake,
+
+3
+00:00:07.700 --> 00:00:09.970
+and each step uses one tool for one job.
+
+4
+00:00:10.238 --> 00:00:12.038
+Key agreement makes a shared key.
+
+5
+00:00:12.378 --> 00:00:14.438
+A signature proves who the server is.
+
+6
+00:00:14.710 --> 00:00:19.490
+A MAC, a tag made with a shared secret, shows the handshake was not changed.
+
+7
+00:00:19.790 --> 00:00:22.340
+Authenticated encryption protects what comes after.
+
+8
+00:00:23.019 --> 00:00:25.679
+First, the client sends a hello with a key share.
+
+9
+00:00:25.970 --> 00:00:27.570
+The server answers with its own.
+
+10
+00:00:27.940 --> 00:00:31.190
+Each side keeps a private value and sends only a public one.
+
+11
+00:00:31.488 --> 00:00:34.168
+From the two, both compute the same secret,
+
+12
+00:00:34.338 --> 00:00:36.668
+and the secret itself never crosses the network.
+
+13
+00:00:36.968 --> 00:00:39.598
+A key derivation function turns it into keys.
+
+14
+00:00:39.898 --> 00:00:42.148
+From here on, every message is encrypted.
+
+15
+00:00:42.788 --> 00:00:45.858
+But key agreement alone does not say who is on the other end.
+
+16
+00:00:46.159 --> 00:00:48.819
+An attacker in the middle can swap in a key of their own,
+
+17
+00:00:48.979 --> 00:00:50.819
+and get a different secret with each side.
+
+18
+00:00:51.110 --> 00:00:55.130
+So the server sends its certificate, then a signature over the whole handshake.
+
+19
+00:00:55.436 --> 00:00:58.446
+Only the private key can sign, and anyone can check it.
+
+20
+00:00:59.053 --> 00:01:01.643
+Then each side sends a MAC over the whole handshake.
+
+21
+00:01:01.942 --> 00:01:04.092
+The client now decides whether to trust.
+
+22
+00:01:04.352 --> 00:01:06.402
+It checks the chain to a trusted root,
+
+23
+00:01:06.462 --> 00:01:09.302
+the name, the dates, and the signature and MAC.
+
+24
+00:01:09.604 --> 00:01:14.634
+In the lecture's test, a wrong name was refused, and so was an expired certificate.
+
+25
+00:01:14.898 --> 00:01:19.258
+With verification switched off, the connection worked, and nothing was verified.
+
+26
+00:01:19.908 --> 00:01:24.278
+Authenticated encryption hides the contents, and it also detects any change.
+
+27
+00:01:24.552 --> 00:01:28.052
+In the lecture's example, twenty-three bytes became thirty-nine.
+
+28
+00:01:28.332 --> 00:01:31.142
+The extra sixteen bytes are the authentication tag.
+
+29
+00:01:31.480 --> 00:01:33.980
+Flip one bit, and the receiver refuses it.
+
+30
+00:01:34.236 --> 00:01:36.426
+One rule keeps this safe: a nonce,
+
+31
+00:01:36.446 --> 00:01:40.786
+a number that must differ for every message, must never repeat under one key.
+
+32
+00:01:41.059 --> 00:01:44.169
+A repeat reveals one message to anyone who knows the other.
+
+33
+00:01:44.816 --> 00:01:47.876
+Now a stored record. In this lecture's design,
+
+34
+00:01:48.056 --> 00:01:51.336
+Parcel seals it with a fresh data key and a random nonce,
+
+35
+00:01:51.446 --> 00:01:53.606
+so no key ever meets a repeated nonce.
+
+36
+00:01:53.888 --> 00:01:57.288
+The record id and a version byte are authenticated along with it.
+
+37
+00:01:57.545 --> 00:01:59.795
+The master key never leaves the key service.
+
+38
+00:02:00.065 --> 00:02:01.675
+It only wraps the data key.
+
+39
+00:02:02.065 --> 00:02:06.005
+The database keeps the ciphertext, the wrapped key, and a small header.
+
+40
+00:02:06.619 --> 00:02:08.299
+The untouched record opens.
+
+41
+00:02:08.529 --> 00:02:11.199
+A record moved to another record id is refused.
+
+42
+00:02:11.475 --> 00:02:14.655
+So is one with a flipped bit, and one with a changed version.
+
+43
+00:02:14.917 --> 00:02:18.757
+All three refusals give the same error, with no detail for an attacker.
+
+44
+00:02:19.377 --> 00:02:21.877
+Rotation touches only the small wrapped keys.
+
+45
+00:02:22.377 --> 00:02:26.577
+In the lecture's run, three wrapped keys were rewritten under a new master key,
+
+46
+00:02:26.807 --> 00:02:28.877
+and the data ciphertext did not change.
+
+47
+00:02:29.150 --> 00:02:31.230
+Then the old master key was retired.
+
+48
+00:02:31.620 --> 00:02:33.370
+The rewrapped record still opened.
+
+49
+00:02:33.669 --> 00:02:37.739
+A stale copy that was never rewrapped, such as one in a backup, did not.
+
+50
+00:02:38.364 --> 00:02:42.614
+So the question to carry away is this: who can check this, and who can open it?
+
+51
+00:02:42.867 --> 00:02:44.457
+Key agreement made the keys.
+
+52
+00:02:44.737 --> 00:02:46.267
+The signature named the server.
+
+53
+00:02:46.563 --> 00:02:48.073
+The MAC covered the handshake.
+
+54
+00:02:48.323 --> 00:02:50.563
+Authenticated encryption protected the data.
+
+55
+00:02:50.843 --> 00:02:53.213
+Use a maintained library for every one of them.

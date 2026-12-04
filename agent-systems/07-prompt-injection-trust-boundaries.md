@@ -6,7 +6,7 @@ slug: prompt-injection-trust-boundaries
 title: Prompt injection and trust boundaries
 promise: Look at an agent's tools, data sources and session design, predict whether untrusted text can steal data or trigger actions, and name the cheapest design change that closes the path.
 visibility: public
-video: false
+video: true
 minutes: 50
 objectives:
   - Explain why a model cannot reliably separate instructions from data, and why that makes provenance a job for the harness.

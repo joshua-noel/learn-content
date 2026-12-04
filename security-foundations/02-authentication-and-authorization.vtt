@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.980
+A request reaches Parcel, a service where people upload files
+
+2
+00:00:06.000 --> 00:00:09.660
+and share them by link, with a session cookie and a file number.
+
+3
+00:00:09.915 --> 00:00:12.505
+The first check asks one thing: who is acting?
+
+4
+00:00:12.769 --> 00:00:17.149
+With no valid login, the answer is four oh one, and the request ends there.
+
+5
+00:00:17.419 --> 00:00:21.329
+With a valid session, the request moves on, tagged with a user.
+
+6
+00:00:21.590 --> 00:00:23.910
+This check never asks what that user may do.
+
+7
+00:00:24.518 --> 00:00:26.638
+The second check asks a different question.
+
+8
+00:00:26.968 --> 00:00:30.408
+Given this user, this action and this file, is it allowed?
+
+9
+00:00:30.676 --> 00:00:34.896
+Parcel's rule is short: the user owns the file, or holds a grant.
+
+10
+00:00:35.183 --> 00:00:39.363
+Anything else is refused, with the same four oh four a missing file gets,
+
+11
+00:00:39.483 --> 00:00:42.013
+so a stranger cannot learn that the file exists.
+
+12
+00:00:42.288 --> 00:00:44.778
+If no rule says yes, the answer is no.
+
+13
+00:00:45.391 --> 00:00:47.821
+Where the check runs matters as much as what it says.
+
+14
+00:00:48.101 --> 00:00:52.241
+In this lecture's demo, Mallory, an ordinary user with her own account,
+
+15
+00:00:52.401 --> 00:00:55.581
+is logged in, and the only check is a hidden button on the page.
+
+16
+00:00:55.867 --> 00:00:57.627
+Her script never loads the page.
+
+17
+00:00:57.877 --> 00:01:01.777
+It asks for file one, file two, and on up to two hundred.
+
+18
+00:01:02.090 --> 00:01:06.200
+All two hundred come back, and one hundred eighty-five belong to someone else.
+
+19
+00:01:06.483 --> 00:01:08.303
+Put the same check beside the data,
+
+20
+00:01:08.433 --> 00:01:12.593
+and the same loop gets fifteen files: ten her own, five shared with her.
+
+21
+00:01:12.855 --> 00:01:15.685
+The check runs on every request, in server code.
+
+22
+00:01:16.323 --> 00:01:19.703
+After the password is verified, Parcel makes a session.
+
+23
+00:01:19.984 --> 00:01:23.664
+The token is one hundred twenty-eight random bits, new at every login.
+
+24
+00:01:23.912 --> 00:01:30.652
+It travels in a cookie marked Secure, HttpOnly and SameSite, never in a web address.
+
+25
+00:01:30.925 --> 00:01:33.355
+The server keeps only a plain hash of the token,
+
+26
+00:01:33.515 --> 00:01:35.865
+so a copy of the store is useless as a cookie.
+
+27
+00:01:36.477 --> 00:01:39.135
+On every later request, the server looks the token up
+
+28
+00:01:39.155 --> 00:01:42.007
+and checks an idle timeout and an absolute timeout.
+
+29
+00:01:42.275 --> 00:01:44.845
+At logout the server destroys the session itself.
+
+30
+00:01:45.207 --> 00:01:49.087
+Deleting the cookie is not enough, because a stolen copy would still work.
+
+31
+00:01:49.734 --> 00:01:52.434
+Passwords and typed codes share a weakness.
+
+32
+00:01:52.754 --> 00:01:54.714
+A fake page collects them with no trick.
+
+33
+00:01:55.000 --> 00:01:58.930
+Say the second proof, after the password, is a six digit code.
+
+34
+00:01:59.215 --> 00:02:01.275
+The user types it into the phishing page,
+
+35
+00:02:01.445 --> 00:02:04.125
+and the page passes it to the real site a second later.
+
+36
+00:02:04.403 --> 00:02:06.973
+The real site checks the code, and it is valid.
+
+37
+00:02:07.293 --> 00:02:09.413
+Nothing in the code says where it was typed.
+
+38
+00:02:10.039 --> 00:02:11.779
+A passkey changes the shape.
+
+39
+00:02:12.169 --> 00:02:14.539
+The browser reports the page's true origin,
+
+40
+00:02:14.709 --> 00:02:18.099
+the address it was really loaded from, whatever the page looks like.
+
+41
+00:02:18.391 --> 00:02:22.721
+The authenticator holds each credential for one relying party identifier only,
+
+42
+00:02:22.921 --> 00:02:24.541
+by default the site's domain.
+
+43
+00:02:24.807 --> 00:02:26.451
+On the lookalike site there is no credential
+
+44
+00:02:26.471 --> 00:02:29.587
+for that identifier, so there is nothing to relay.
+
+45
+00:02:29.842 --> 00:02:34.002
+On the real site, the authenticator signs the challenge together with the origin,
+
+46
+00:02:34.172 --> 00:02:36.602
+and the server checks the signature with the public key.
+
+47
+00:02:37.277 --> 00:02:41.107
+First, who is acting, proved by a secret that cannot be relayed.
+
+48
+00:02:41.390 --> 00:02:43.940
+Then, may this user do this to this thing,
+
+49
+00:02:44.000 --> 00:02:47.740
+checked at the data on every request, and refused by default.
+
+50
+00:02:48.022 --> 00:02:50.742
+Write down both checks, and test the refusals.

@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.930
+A tool contract starts with a definition.
+
+2
+00:00:05.140 --> 00:00:05.720
+A name.
+
+3
+00:00:05.986 --> 00:00:10.746
+A description. And a schema, which lists every argument and what each one may be.
+
+4
+00:00:11.063 --> 00:00:15.373
+Here, a table reservation needs four fields, and nothing else is allowed.
+
+5
+00:00:15.673 --> 00:00:18.313
+The party size is a whole number from 1 to 12.
+
+6
+00:00:18.680 --> 00:00:20.520
+The seating is indoor or patio.
+
+7
+00:00:20.840 --> 00:00:23.350
+The definition goes to the model with every request,
+
+8
+00:00:23.440 --> 00:00:25.730
+so the model knows the form before it fills it in.
+
+9
+00:00:26.344 --> 00:00:27.884
+The model answers with a call.
+
+10
+00:00:28.194 --> 00:00:31.794
+It has an ID, the tool name, and the arguments as JSON.
+
+11
+00:00:32.071 --> 00:00:33.541
+But the call is only text.
+
+12
+00:00:33.771 --> 00:00:34.821
+Nothing has run yet.
+
+13
+00:00:35.077 --> 00:00:37.887
+The model can write a call that looks perfect and is wrong.
+
+14
+00:00:38.187 --> 00:00:40.257
+So at the gate, your code checks it,
+
+15
+00:00:40.287 --> 00:00:42.977
+every time, before anything happens in the world.
+
+16
+00:00:43.673 --> 00:00:45.383
+Here are 9 calls we tested.
+
+17
+00:00:45.643 --> 00:00:47.403
+A string where a number belongs.
+
+18
+00:00:47.679 --> 00:00:50.219
+A missing field. An extra field.
+
+19
+00:00:50.639 --> 00:00:52.039
+A value not in the list.
+
+20
+00:00:52.307 --> 00:00:55.457
+A number out of range. A date that does not exist.
+
+21
+00:00:55.736 --> 00:00:58.726
+With format checking on, the schema rejects 6 of the 9.
+
+22
+00:00:58.746 --> 00:00:59.926
+3 pass.
+
+23
+00:01:00.542 --> 00:01:02.182
+One of those 6 is a trap.
+
+24
+00:01:02.522 --> 00:01:07.292
+The date 2026-13-45 passes a plain schema check.
+
+25
+00:01:07.562 --> 00:01:12.282
+In JSON Schema, a format is usually advisory unless you turn format checking on.
+
+26
+00:01:12.555 --> 00:01:15.275
+Turn it on, or the bad date reaches your tool.
+
+27
+00:01:15.893 --> 00:01:18.153
+A valid shape is not a correct request.
+
+28
+00:01:18.436 --> 00:01:21.706
+Of the 3 that passed, one asked for a date in the past,
+
+29
+00:01:21.876 --> 00:01:24.386
+and one asked for a restaurant that does not exist.
+
+30
+00:01:24.659 --> 00:01:26.319
+Your code rejects those two.
+
+31
+00:01:26.609 --> 00:01:28.369
+Only 1 call of 9 runs.
+
+32
+00:01:28.991 --> 00:01:30.801
+Now, three calls in one turn.
+
+33
+00:01:31.131 --> 00:01:33.681
+The tools finish in the order b, c, a.
+
+34
+00:01:33.972 --> 00:01:37.852
+That is fine. Each result carries the ID of the call it answers,
+
+35
+00:01:37.942 --> 00:01:40.342
+so the model can pair them, whatever the order.
+
+36
+00:01:40.599 --> 00:01:44.499
+The rule is one result for every call, all together in the next message.
+
+37
+00:01:44.776 --> 00:01:48.186
+Not two. Not four. Exactly one for each.
+
+38
+00:01:48.810 --> 00:01:51.010
+If you skip a call, you still answer it.
+
+39
+00:01:51.267 --> 00:01:53.747
+Mark the result as an error, and say why.
+
+40
+00:01:54.026 --> 00:01:56.886
+A message with only two of three results is invalid,
+
+41
+00:01:57.046 --> 00:01:59.216
+and the provider will reject the whole request.
+
+42
+00:01:59.509 --> 00:02:03.029
+So a loop that gives up halfway must still close every call it opened.
+
+43
+00:02:03.684 --> 00:02:06.764
+The model reads your error messages, so write them to help.
+
+44
+00:02:07.036 --> 00:02:08.266
+"Error" gives it nothing.
+
+45
+00:02:08.556 --> 00:02:11.926
+"Date 2020-01-01 is not in the future.
+
+46
+00:02:12.184 --> 00:02:16.624
+Today is 2026-11-23" says what to change,
+
+47
+00:02:16.774 --> 00:02:19.194
+and gives the model a chance to fix it on the next call.
+
+48
+00:02:19.474 --> 00:02:23.044
+Same failure, different message, a better chance of recovery.
+
+49
+00:02:23.669 --> 00:02:25.729
+A tool contract has four parts.
+
+50
+00:02:25.989 --> 00:02:30.929
+A definition, a call, a result tied to the call by its ID, and an error path.
+
+51
+00:02:31.276 --> 00:02:33.706
+Check every call. Answer every call.
+
+52
+00:02:34.026 --> 00:02:35.686
+And write every error for the model.
+
+53
+00:02:35.950 --> 00:02:39.270
+Do those three things and you avoid a whole class of loop bugs:
+
+54
+00:02:39.430 --> 00:02:43.500
+bad calls reaching the world, unanswered calls, and dead-end errors.

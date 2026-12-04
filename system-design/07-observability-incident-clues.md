@@ -6,7 +6,7 @@ slug: observability-incident-clues
 title: Observability and incident clues
 promise: Connect an SLO to the metrics, traces, and logs that find a slow or failing request, and run the first hour of an incident, undoing the last change before you diagnose.
 visibility: public
-video: false
+video: true
 minutes: 45
 objectives:
   - Explain the difference between a symptom and a cause, and say which one should page a person.

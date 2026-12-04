@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.980
+Box Office's seats would fit on one machine,
+
+2
+00:00:05.150 --> 00:00:07.940
+but one machine can still be overloaded by a hot event.
+
+3
+00:00:08.226 --> 00:00:09.976
+So we split the data by key.
+
+4
+00:00:10.286 --> 00:00:12.096
+A hash of the key picks the machine.
+
+5
+00:00:12.353 --> 00:00:16.143
+Anyone who knows the list of machines can compute the answer without asking.
+
+6
+00:00:16.404 --> 00:00:19.944
+But the rule must survive change, and that is where the trouble starts.
+
+7
+00:00:20.567 --> 00:00:24.787
+Adding a fifth machine under hash mod N moves eighty point one percent of the keys.
+
+8
+00:00:25.062 --> 00:00:28.622
+A ring with many points per machine moved twenty-two percent in our run,
+
+9
+00:00:28.812 --> 00:00:30.612
+and twenty with other machine names.
+
+10
+00:00:30.878 --> 00:00:34.027
+That is close to the new machine's fair share of twenty percent.
+
+11
+00:00:34.297 --> 00:00:38.047
+Placing each machine at many points on the ring keeps the load close to even.
+
+12
+00:00:38.304 --> 00:00:41.854
+Many systems instead fix the number of partitions and move whole ones.
+
+13
+00:00:42.477 --> 00:00:46.017
+Each piece of data has three copies, so one machine can fail.
+
+14
+00:00:46.282 --> 00:00:47.992
+The client sends a write to the leader.
+
+15
+00:00:48.259 --> 00:00:50.269
+The leader copies the write to the followers.
+
+16
+00:00:50.549 --> 00:00:52.219
+Copies must agree with each other.
+
+17
+00:00:52.549 --> 00:00:55.449
+So the real question is this: when is the write done?
+
+18
+00:00:55.710 --> 00:00:58.190
+Wait for nobody, and a crash loses it.
+
+19
+00:00:58.475 --> 00:01:02.035
+Wait for everybody, and one slow machine stalls the whole service.
+
+20
+00:01:02.659 --> 00:01:04.409
+The leader does not wait for everyone.
+
+21
+00:01:04.679 --> 00:01:07.889
+Once two of three copies have the write, it counts as committed.
+
+22
+00:01:08.173 --> 00:01:10.083
+The slow follower catches up later.
+
+23
+00:01:10.463 --> 00:01:14.463
+Now a separate test: we simulated five servers with assumed delays.
+
+24
+00:01:14.736 --> 00:01:17.293
+If the leader waits for every follower, ninety-nine percent
+
+25
+00:01:17.313 --> 00:01:20.406
+of commits finish within forty-six point nine milliseconds.
+
+26
+00:01:20.686 --> 00:01:23.646
+If it waits for a majority, within eleven point eight.
+
+27
+00:01:24.281 --> 00:01:27.581
+Any two groups of two, out of three, share a member.
+
+28
+00:01:27.849 --> 00:01:30.169
+So a reader who asks two copies always reaches
+
+29
+00:01:30.189 --> 00:01:32.379
+at least one that has every finished write.
+
+30
+00:01:32.654 --> 00:01:36.564
+Ask only one copy, and in our simulation of a hundred thousand reads,
+
+31
+00:01:36.694 --> 00:01:38.374
+about a third came back stale.
+
+32
+00:01:38.634 --> 00:01:43.374
+The rule is simple: W plus R must be greater than N, the number of copies.
+
+33
+00:01:43.724 --> 00:01:46.404
+It guarantees overlap, not perfect reads.
+
+34
+00:01:47.026 --> 00:01:50.906
+Now the network breaks. Replica C can no longer reach the other two.
+
+35
+00:01:51.192 --> 00:01:53.972
+It cannot tell if they crashed or if the link is slow.
+
+36
+00:01:54.237 --> 00:01:57.107
+Replicas A and B can still form a majority.
+
+37
+00:01:57.722 --> 00:02:01.532
+With a majority rule, only the side with two copies accepts writes.
+
+38
+00:02:01.797 --> 00:02:03.357
+The single copy refuses.
+
+39
+00:02:03.717 --> 00:02:05.717
+That costs availability on one side.
+
+40
+00:02:05.991 --> 00:02:08.591
+If instead any single copy may accept a write,
+
+41
+00:02:08.811 --> 00:02:11.751
+both sides accept, and the same seat is held twice.
+
+42
+00:02:12.091 --> 00:02:14.481
+Always available, and for a seat, wrong.
+
+43
+00:02:15.135 --> 00:02:16.715
+So choose per operation.
+
+44
+00:02:17.025 --> 00:02:19.265
+A seat hold needs the strongest guarantee,
+
+45
+00:02:19.425 --> 00:02:21.585
+because a stale answer sells a seat twice.
+
+46
+00:02:21.856 --> 00:02:23.866
+A quorum alone is not enough for that,
+
+47
+00:02:24.076 --> 00:02:27.306
+so hold reads must go through the leader or a consensus system.
+
+48
+00:02:27.558 --> 00:02:30.518
+A seat map can come from any copy, a moment old.
+
+49
+00:02:30.795 --> 00:02:32.305
+Partitions are inevitable.
+
+50
+00:02:32.705 --> 00:02:36.285
+What you control is which side wins, and which reads can be stale.
+
+51
+00:02:36.545 --> 00:02:39.525
+Write those choices down before the sale, not during it.

@@ -6,7 +6,7 @@ slug: peft-lora-and-qlora
 title: "PEFT: LoRA and QLoRA"
 promise: Explain how a low-rank update on frozen weights and 4-bit storage of those weights make fine-tuning fit on one GPU, choose the targets, rank and learning rate from current evidence, and compute the parameters, compute and memory involved.
 visibility: public
-video: false
+video: true
 minutes: 58
 objectives:
   - Compute the trainable parameters of a LoRA adapter, and say which backward matmuls it removes and which it keeps

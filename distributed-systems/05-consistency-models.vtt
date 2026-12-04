@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.350
+A history records every operation as an interval.
+
+2
+00:00:05.613 --> 00:00:09.343
+Each has a start, an end, a client, and a value.
+
+3
+00:00:09.640 --> 00:00:13.310
+Here client one writes the value one, from time zero to time ten.
+
+4
+00:00:13.569 --> 00:00:17.439
+Then client two reads, from twelve to fourteen, and gets zero.
+
+5
+00:00:17.704 --> 00:00:20.254
+Is that allowed? It depends on the model.
+
+6
+00:00:20.519 --> 00:00:24.229
+A model is a rule that accepts some histories and rejects others.
+
+7
+00:00:24.877 --> 00:00:29.627
+For linearizable, draw an arrow from A to B whenever A ends before B starts.
+
+8
+00:00:29.896 --> 00:00:32.946
+The write ends at ten. The read starts at twelve.
+
+9
+00:00:33.316 --> 00:00:36.556
+So the write must come first, and the read must see one.
+
+10
+00:00:36.906 --> 00:00:39.196
+It saw zero. No order works.
+
+11
+00:00:39.829 --> 00:00:43.459
+Sequential consistency keeps only the arrows inside one client.
+
+12
+00:00:43.722 --> 00:00:48.022
+Client two has a single operation, so nothing forces its read after the write.
+
+13
+00:00:48.286 --> 00:00:51.266
+Slide the read to the front, and zero is correct.
+
+14
+00:00:51.550 --> 00:00:53.750
+This history is sequentially consistent.
+
+15
+00:00:54.040 --> 00:00:56.070
+A reader may be behind other clients.
+
+16
+00:00:56.341 --> 00:00:58.411
+It may never be out of order with itself.
+
+17
+00:00:59.190 --> 00:01:03.310
+Now change who reads. If client one writes one and then reads zero,
+
+18
+00:01:03.330 --> 00:01:04.580
+its own write is missing.
+
+19
+00:01:04.871 --> 00:01:07.621
+That breaks sequential consistency and read your writes.
+
+20
+00:01:07.889 --> 00:01:12.369
+If client two reads one, and later reads zero, its reads went backwards.
+
+21
+00:01:12.639 --> 00:01:16.259
+That breaks monotonic reads, and sequential consistency too.
+
+22
+00:01:16.523 --> 00:01:19.423
+These session promises are made to one client at a time.
+
+23
+00:01:20.050 --> 00:01:22.360
+Eventual consistency promises less.
+
+24
+00:01:22.600 --> 00:01:25.000
+If updates stop, the copies converge.
+
+25
+00:01:25.274 --> 00:01:28.834
+It says nothing about when, or about what value they reach.
+
+26
+00:01:29.116 --> 00:01:31.496
+Two replicas each took fifty increments.
+
+27
+00:01:31.696 --> 00:01:34.696
+With last write wins, where the later timestamp wins,
+
+28
+00:01:34.816 --> 00:01:37.686
+both settle on fifty, and fifty increments vanish.
+
+29
+00:01:37.954 --> 00:01:41.784
+A counter that merges the per-replica counts settles on one hundred.
+
+30
+00:01:42.407 --> 00:01:45.697
+In one run of this lecture's model, a client writes at the leader.
+
+31
+00:01:45.986 --> 00:01:47.436
+The leader has it at once.
+
+32
+00:01:47.656 --> 00:01:49.646
+The followers apply the log a little later.
+
+33
+00:01:49.925 --> 00:01:53.125
+The client then reads three times, from three replicas.
+
+34
+00:01:53.438 --> 00:01:55.178
+Fifty milliseconds after the write,
+
+35
+00:01:55.408 --> 00:01:58.018
+the first read goes to a follower that does not have it yet.
+
+36
+00:01:58.275 --> 00:02:00.245
+The second goes to the leader and sees it.
+
+37
+00:02:00.495 --> 00:02:03.435
+The third goes to the other follower, which still lacks it.
+
+38
+00:02:04.037 --> 00:02:07.147
+Judge those reads. The first missed the client's own write.
+
+39
+00:02:07.397 --> 00:02:08.857
+Read your writes is broken.
+
+40
+00:02:09.157 --> 00:02:11.747
+The third came after the second and returned older data.
+
+41
+00:02:12.016 --> 00:02:13.836
+Monotonic reads is broken.
+
+42
+00:02:14.126 --> 00:02:16.346
+One write, two broken promises.
+
+43
+00:02:16.619 --> 00:02:19.129
+Whether either is a bug depends on what you promised.
+
+44
+00:02:19.748 --> 00:02:21.368
+What does each promise cost?
+
+45
+00:02:21.938 --> 00:02:24.018
+In this lecture's simulation,
+
+46
+00:02:24.168 --> 00:02:27.548
+followers ran about one hundred seventy-five milliseconds behind,
+
+47
+00:02:27.748 --> 00:02:31.078
+and reading from any replica gave sixty-one percent stale reads.
+
+48
+00:02:31.348 --> 00:02:33.748
+A version token, sent with each read,
+
+49
+00:02:33.908 --> 00:02:36.288
+makes a lagging replica hand the read to the leader.
+
+50
+00:02:36.574 --> 00:02:40.234
+A token that covers the whole session removed both session violations.
+
+51
+00:02:40.505 --> 00:02:42.935
+It sent eighty-three percent of reads to the leader.
+
+52
+00:02:43.213 --> 00:02:45.703
+Only the leader itself gave no stale reads.
+
+53
+00:02:46.340 --> 00:02:49.050
+The same history can pass one model and fail another.
+
+54
+00:02:49.326 --> 00:02:51.266
+Linearizable follows real time.
+
+55
+00:02:51.516 --> 00:02:53.836
+Sequential keeps one order, not the clock.
+
+56
+00:02:54.139 --> 00:02:56.159
+Session promises follow one client.
+
+57
+00:02:56.549 --> 00:02:59.699
+Eventual means the copies converge, not that they are right.

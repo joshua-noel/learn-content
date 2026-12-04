@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:02.650 --> 00:00:06.720
+Here is a toy training set, one line I wrote: fourteen tokens.
+
+2
+00:00:06.991 --> 00:00:09.591
+Every token is a question about the one that follows.
+
+3
+00:00:09.864 --> 00:00:11.644
+That makes thirteen examples.
+
+4
+00:00:12.324 --> 00:00:15.034
+8 different tokens appear, so the model is a table
+
+5
+00:00:15.054 --> 00:00:18.524
+with 8 rows and 8 columns, which is sixty-four numbers.
+
+6
+00:00:19.148 --> 00:00:21.998
+At the start, all sixty-four numbers are zero.
+
+7
+00:00:22.259 --> 00:00:24.539
+Every next token gets one chance in eight.
+
+8
+00:00:24.807 --> 00:00:28.257
+The loss is minus the log of the probability given to the true token.
+
+9
+00:00:28.677 --> 00:00:30.887
+Here, two point oh seven nine.
+
+10
+00:00:31.493 --> 00:00:33.903
+Take one pair: cat, then sat.
+
+11
+00:00:34.373 --> 00:00:36.383
+The table gave sat one chance out of eight.
+
+12
+00:00:36.657 --> 00:00:40.487
+The gradient is the predicted probability, minus one for the true word.
+
+13
+00:00:40.767 --> 00:00:42.857
+A step of size one raises the score for sat
+
+14
+00:00:42.877 --> 00:00:45.317
+by zero point eight seven five and lowers
+
+15
+00:00:45.337 --> 00:00:48.347
+each other score by zero point one two five.
+
+16
+00:00:48.666 --> 00:00:52.286
+After that step, sat has probability zero point two eight.
+
+17
+00:00:52.572 --> 00:00:55.652
+The loss on this pair is one point two seven four.
+
+18
+00:00:56.261 --> 00:00:59.351
+Now use all thirteen pairs at once, with a bigger step.
+
+19
+00:00:59.707 --> 00:01:02.237
+The loss starts at two point oh seven nine.
+
+20
+00:01:02.488 --> 00:01:05.508
+After one step it is one point seven seven six.
+
+21
+00:01:05.785 --> 00:01:08.285
+After ten, zero point seven four.
+
+22
+00:01:08.725 --> 00:01:11.735
+After a hundred, zero point four four nine.
+
+23
+00:01:11.992 --> 00:01:16.302
+It settles near zero point four two seven, and never reaches zero.
+
+24
+00:01:16.908 --> 00:01:21.798
+Why not zero? After the word the, four different words follow, once each.
+
+25
+00:01:22.059 --> 00:01:23.559
+No table can know which.
+
+26
+00:01:23.859 --> 00:01:28.189
+The best it can do is a quarter each, which costs one point three eight six.
+
+27
+00:01:28.458 --> 00:01:30.758
+That happens on four of the thirteen pairs.
+
+28
+00:01:31.076 --> 00:01:36.006
+Four thirteenths of one point three eight six is zero point four two seven.
+
+29
+00:01:36.276 --> 00:01:40.416
+This table sees only one word, so that is the best any table can do.
+
+30
+00:01:41.025 --> 00:01:43.236
+The T5 team reported that most of one month
+
+31
+00:01:43.256 --> 00:01:46.575
+of web crawl was menus, error messages and repeats.
+
+32
+00:01:46.889 --> 00:01:48.699
+Here are ten invented pages and a handful
+
+33
+00:01:48.719 --> 00:01:52.289
+of simple rules in the style of that team's 2019 recipe:
+
+34
+00:01:52.549 --> 00:01:57.359
+drop code, placeholder text, lines that are not full sentences, and repeats.
+
+35
+00:01:57.637 --> 00:02:00.787
+223 words shrink to 112.
+
+36
+00:02:01.017 --> 00:02:02.557
+10 pages shrink to 5.
+
+37
+00:02:03.219 --> 00:02:05.739
+Then someone chooses how much of each source to read.
+
+38
+00:02:06.030 --> 00:02:11.650
+GPT-3 read its filtered web crawl zero point four four times, less than once.
+
+39
+00:02:11.918 --> 00:02:15.178
+The encyclopedia was six tenths of a percent of the tokens.
+
+40
+00:02:15.451 --> 00:02:19.511
+It supplied three percent of the mix, and was read three point four times.
+
+41
+00:02:20.132 --> 00:02:22.172
+Repeating small data has a price.
+
+42
+00:02:22.472 --> 00:02:26.322
+I trained a tiny model on twenty kilobytes, about a hundred passes.
+
+43
+00:02:26.592 --> 00:02:30.192
+Its loss on the text it trains on falls to zero point three eight.
+
+44
+00:02:30.464 --> 00:02:33.844
+Its loss on text it never saw falls to three point oh six,
+
+45
+00:02:34.004 --> 00:02:37.654
+then climbs back to five point two six, close to a blind guess.
+
+46
+00:02:37.926 --> 00:02:40.126
+One run, but the shape is the point.
+
+47
+00:02:40.749 --> 00:02:45.269
+One loop: predict, measure the surprise, change every parameter a little.
+
+48
+00:02:45.524 --> 00:02:48.074
+The objective decides which positions are scored.
+
+49
+00:02:48.514 --> 00:02:50.544
+The data decides what the model can learn.
+
+50
+00:02:50.810 --> 00:02:54.350
+And the loss only says how well it predicts text like its training text.

@@ -6,7 +6,7 @@ slug: replication
 title: Replication
 promise: Explain how a PostgreSQL standby stays current, say exactly what each commit level waits for and what a failover can lose, and design reads and monitoring around lag.
 visibility: public
-video: false
+video: true
 minutes: 32
 objectives:
   - Explain why the write-ahead log is the unit of physical replication, and read one insert's log records.

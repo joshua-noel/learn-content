@@ -6,7 +6,7 @@ slug: recovery-and-operations
 title: Recovery and operations
 promise: Say what a snapshot, a membership change and a restore each protect, and what each can lose. Change a Raft cluster's members without ever allowing two majorities, recover a cluster that has lost its quorum and show exactly which acknowledged writes came back, restore a database to a chosen moment, rewind a failed primary, and check that damage is found before the day you need the backup.
 visibility: public
-video: false
+video: true
 minutes: 65
 objectives:
   - Explain how snapshots and log compaction keep a Raft log finite, what a follower that is too far behind receives, and where etcd's own settings fit.

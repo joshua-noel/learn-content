@@ -6,7 +6,7 @@ slug: indexes-and-b-trees
 title: Indexes and B-trees
 promise: Explain how a B-tree finds a row in a handful of page reads, how a full page splits, what every extra index costs on every write, and why the planner sometimes ignores an index you built.
 visibility: public
-video: false
+video: true
 minutes: 55
 objectives:
   - Compute how many pages a B-tree lookup reads and estimate the size of an index from its key width.

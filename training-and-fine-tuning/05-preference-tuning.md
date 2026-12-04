@@ -6,7 +6,7 @@ slug: preference-tuning
 title: Preference tuning
 promise: Derive the policy gradient, the PPO clip and the DPO loss from one KL-regularized objective, run each on a small example, and read a DPO training log well enough to tell a healthy run from a broken one.
 visibility: public
-video: false
+video: true
 minutes: 62
 objectives:
   - Derive the policy gradient, show why subtracting a baseline does not bias it, and explain what the PPO ratio and clip do

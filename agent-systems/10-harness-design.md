@@ -6,7 +6,7 @@ slug: harness-design
 title: Harness design
 promise: Build the ordinary code around a model so that a run has explicit state, can pause for approval and resume from a checkpoint without repeating a side effect, retries safely, and leaves a trace you can read.
 visibility: public
-video: false
+video: true
 minutes: 44
 objectives:
   - List the parts of a harness and say what each one is responsible for.

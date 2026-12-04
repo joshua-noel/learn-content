@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:02.620 --> 00:00:06.100
+Say you build 5 AI apps, and each needs 8 services.
+
+2
+00:00:06.383 --> 00:00:09.533
+Without a standard, you write a connector for every pair.
+
+3
+00:00:09.798 --> 00:00:15.798
+That is 40 connectors. The Model Context Protocol, MCP, is one shared plug.
+
+4
+00:00:16.092 --> 00:00:17.712
+Each app builds one client.
+
+5
+00:00:18.102 --> 00:00:19.842
+Each service builds one server.
+
+6
+00:00:20.187 --> 00:00:23.817
+5 plus 8 is 13 pieces, and everything fits together.
+
+7
+00:00:24.423 --> 00:00:25.873
+The app is called the host.
+
+8
+00:00:26.163 --> 00:00:28.393
+It runs the model and holds the conversation.
+
+9
+00:00:28.670 --> 00:00:32.040
+For each service it connects to, the host creates a client.
+
+10
+00:00:32.317 --> 00:00:34.797
+Each client talks to exactly one server.
+
+11
+00:00:35.127 --> 00:00:38.937
+A server is not supposed to see the whole conversation, or any other server.
+
+12
+00:00:39.196 --> 00:00:42.586
+The host has to keep that rule, and the host stays in charge.
+
+13
+00:00:43.203 --> 00:00:45.473
+A server can offer three kinds of things.
+
+14
+00:00:45.738 --> 00:00:48.948
+Tools are actions, and the model decides when to call them.
+
+15
+00:00:49.224 --> 00:00:53.844
+Resources are data, like a file, and the application decides how to use them.
+
+16
+00:00:54.114 --> 00:00:58.054
+Prompts are templates, like a slash command, and the user picks them.
+
+17
+00:00:58.659 --> 00:01:02.889
+Now an exchange. The client asks the server what it offers.
+
+18
+00:01:03.157 --> 00:01:07.197
+Every request carries its own protocol version and the client's capabilities.
+
+19
+00:01:07.468 --> 00:01:09.418
+There is no handshake and no session.
+
+20
+00:01:09.818 --> 00:01:13.088
+The server answers with the versions it supports and its capabilities.
+
+21
+00:01:13.588 --> 00:01:15.048
+Here, it has tools.
+
+22
+00:01:15.677 --> 00:01:17.567
+Next the client lists the tools.
+
+23
+00:01:17.887 --> 00:01:22.127
+One tool comes back, named get weather, and it takes a location argument.
+
+24
+00:01:22.408 --> 00:01:23.998
+The model decides to use it.
+
+25
+00:01:24.338 --> 00:01:26.258
+The host checks that the call is allowed.
+
+26
+00:01:26.528 --> 00:01:29.588
+Then the client sends the call, and the result comes back.
+
+27
+00:01:29.948 --> 00:01:32.188
+Fifteen degrees Celsius, cloudy.
+
+28
+00:01:32.845 --> 00:01:36.775
+Here are the sizes from a tiny demo server we wrote and ran in one process.
+
+29
+00:01:37.044 --> 00:01:41.454
+Discover, list and call add up to 1,476 bytes.
+
+30
+00:01:41.726 --> 00:01:45.846
+In the call, 182 bytes, sixty percent of the request,
+
+31
+00:01:45.996 --> 00:01:48.846
+are the version, client name and capabilities.
+
+32
+00:01:49.131 --> 00:01:51.011
+That is the price of no handshake,
+
+33
+00:01:51.141 --> 00:01:54.651
+counted in bytes on the wire, not tokens in the model's window.
+
+34
+00:01:54.901 --> 00:01:58.601
+In return, any server copy can answer any request on its own.
+
+35
+00:01:59.205 --> 00:02:01.125
+You do not need to relist every time.
+
+36
+00:02:01.372 --> 00:02:03.062
+Results carry a time to live;
+
+37
+00:02:03.232 --> 00:02:06.502
+on our demo server the tool list stays fresh for five minutes.
+
+38
+00:02:06.783 --> 00:02:08.783
+Suppose ten calls in four minutes.
+
+39
+00:02:09.093 --> 00:02:14.043
+If you rediscover and relist every time, that is 14,760 bytes.
+
+40
+00:02:14.319 --> 00:02:17.449
+If you cache, it is 5,481.
+
+41
+00:02:17.749 --> 00:02:21.019
+About 2.7 times less, by our own arithmetic.
+
+42
+00:02:21.660 --> 00:02:23.480
+What if the versions do not match?
+
+43
+00:02:23.800 --> 00:02:27.130
+The server replies with an error that lists the versions it supports.
+
+44
+00:02:27.409 --> 00:02:29.279
+The client picks one and tries again.
+
+45
+00:02:29.649 --> 00:02:31.659
+That is the whole version negotiation.
+
+46
+00:02:32.273 --> 00:02:35.393
+Remember this. MCP is a standard plug.
+
+47
+00:02:35.783 --> 00:02:38.613
+Servers offer tools, resources and prompts.
+
+48
+00:02:38.887 --> 00:02:41.887
+Every request carries its own version and capabilities.
+
+49
+00:02:42.159 --> 00:02:44.589
+And the plug fits, but the host still decides what
+
+50
+00:02:44.609 --> 00:02:47.209
+the model may use and what a person must approve.
+
+51
+00:02:47.544 --> 00:02:50.134
+A server's descriptions are text the model reads,
+
+52
+00:02:50.244 --> 00:02:52.974
+so a hostile or changed description can steer it.

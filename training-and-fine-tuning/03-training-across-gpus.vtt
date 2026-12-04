@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:05.580
+Take a model with seven point five billion parameters.
+
+2
+00:00:05.859 --> 00:00:08.989
+Training it with Adam needs sixteen bytes per parameter.
+
+3
+00:00:09.260 --> 00:00:12.810
+That is fifteen gigabytes of weights, fifteen of gradients,
+
+4
+00:00:12.910 --> 00:00:17.020
+and ninety of optimizer state, the extra numbers Adam keeps for every weight.
+
+5
+00:00:17.273 --> 00:00:19.023
+One hundred twenty gigabytes.
+
+6
+00:00:19.353 --> 00:00:21.933
+The GPU has eighty. It does not fit.
+
+7
+00:00:22.528 --> 00:00:24.408
+Memory is only half the problem.
+
+8
+00:00:24.688 --> 00:00:27.978
+A seventy billion parameter model on fifteen trillion tokens needs
+
+9
+00:00:27.998 --> 00:00:31.508
+about six point three times ten to the twenty-fourth operations.
+
+10
+00:00:31.770 --> 00:00:36.548
+A thousand and twenty-four H100 GPUs, running at half of their dense peak
+
+11
+00:00:36.568 --> 00:00:40.990
+of nine hundred eighty-nine teraflops each, take about a hundred forty-four days.
+
+12
+00:00:41.253 --> 00:00:43.803
+One GPU would take about four hundred years.
+
+13
+00:00:44.419 --> 00:00:45.869
+The first cut is the batch.
+
+14
+00:00:46.109 --> 00:00:49.989
+Every GPU holds a full copy of the model and trains on its own slice.
+
+15
+00:00:50.253 --> 00:00:53.893
+Then they average their gradients, so every copy takes the same step.
+
+16
+00:00:54.164 --> 00:00:57.544
+With equal slices, each holding the same number of tokens,
+
+17
+00:00:57.714 --> 00:01:00.974
+that is what one big GPU would compute, up to rounding.
+
+18
+00:01:01.589 --> 00:01:04.139
+Copies waste memory. So shard the state.
+
+19
+00:01:04.719 --> 00:01:08.359
+Split the optimizer state across sixty-four GPUs
+
+20
+00:01:08.379 --> 00:01:11.219
+and each holds thirty-one point four gigabytes.
+
+21
+00:01:11.500 --> 00:01:14.310
+Split the gradients too, sixteen point six.
+
+22
+00:01:14.530 --> 00:01:15.800
+Split the weights as well,
+
+23
+00:01:15.950 --> 00:01:19.210
+and each GPU holds one point nine gigabytes of model state.
+
+24
+00:01:19.481 --> 00:01:23.641
+Activations come on top, and splitting the weights costs more communication.
+
+25
+00:01:24.274 --> 00:01:26.634
+Some layers are too big for one GPU.
+
+26
+00:01:26.926 --> 00:01:29.326
+Tensor parallelism splits each matrix.
+
+27
+00:01:29.646 --> 00:01:33.746
+Cut the first by columns, so each GPU can apply the nonlinearity alone.
+
+28
+00:01:34.001 --> 00:01:37.211
+Cut the second by rows. One sum at the end joins them.
+
+29
+00:01:37.480 --> 00:01:42.260
+That sum happens in every layer, so these GPUs must sit on the fastest wires.
+
+30
+00:01:42.882 --> 00:01:47.932
+The third cut is depth. Give each GPU a block of layers and stream micro-batches,
+
+31
+00:01:47.992 --> 00:01:50.042
+small pieces of the batch, through them.
+
+32
+00:01:50.310 --> 00:01:53.950
+The cost is the bubble: at the start and the end, some stages wait.
+
+33
+00:01:54.209 --> 00:01:57.189
+In the simplest schedule, with four equal stages,
+
+34
+00:01:57.279 --> 00:02:00.339
+one micro-batch leaves seventy-five percent of the time idle.
+
+35
+00:02:00.618 --> 00:02:03.308
+With four micro-batches, forty-three percent.
+
+36
+00:02:03.638 --> 00:02:05.548
+With sixteen, sixteen percent.
+
+37
+00:02:06.161 --> 00:02:07.681
+Real runs use all three.
+
+38
+00:02:08.311 --> 00:02:11.901
+In one configuration of Llama 3 405B,
+
+39
+00:02:12.011 --> 00:02:16.481
+eight GPUs of tensor parallelism sat inside each server,
+
+40
+00:02:16.711 --> 00:02:19.241
+with sixteen pipeline stages along servers,
+
+41
+00:02:19.421 --> 00:02:22.251
+and sixty-four data-parallel copies across the cluster.
+
+42
+00:02:22.519 --> 00:02:27.729
+Eight times sixteen times sixty-four is eight thousand one hundred ninety-two GPUs.
+
+43
+00:02:28.006 --> 00:02:33.446
+The rule is simple: the more often a cut synchronizes, the closer its GPUs must sit.
+
+44
+00:02:34.046 --> 00:02:36.526
+At this scale, interruptions are frequent,
+
+45
+00:02:36.676 --> 00:02:38.776
+and most of the unexpected ones are hardware.
+
+46
+00:02:39.051 --> 00:02:42.951
+Llama 3 saw four hundred sixty-six interruptions in fifty-four days,
+
+47
+00:02:43.161 --> 00:02:45.151
+four hundred nineteen of them unexpected.
+
+48
+00:02:45.424 --> 00:02:47.914
+That is about one every two point eight hours.
+
+49
+00:02:48.186 --> 00:02:52.076
+So the run saves checkpoints often, and restarts from the last one.
+
+50
+00:02:52.325 --> 00:02:54.485
+Parallelism is not only arithmetic.
+
+51
+00:02:54.785 --> 00:02:57.215
+It is also keeping thousands of machines in step.

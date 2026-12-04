@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:02.610 --> 00:00:04.650
+Raft keeps a log on five servers.
+
+2
+00:00:04.870 --> 00:00:05.830
+One is the leader.
+
+3
+00:00:06.096 --> 00:00:07.996
+It sends each new entry to the others.
+
+4
+00:00:08.265 --> 00:00:12.935
+When a majority, three of five, has an entry, the entry is committed.
+
+5
+00:00:13.215 --> 00:00:15.855
+Now watch four ways a committed entry could be lost,
+
+6
+00:00:16.015 --> 00:00:17.595
+and the rule that stops each one.
+
+7
+00:00:18.198 --> 00:00:21.068
+The leader crashes. The followers hear nothing.
+
+8
+00:00:21.388 --> 00:00:23.788
+Each has an election timeout, drawn at random
+
+9
+00:00:23.808 --> 00:00:26.738
+between a hundred fifty and three hundred milliseconds.
+
+10
+00:00:27.014 --> 00:00:31.664
+The first to run out adds one to its term, votes for itself, and asks for votes.
+
+11
+00:00:31.932 --> 00:00:33.872
+A timeout only starts an election.
+
+12
+00:00:34.242 --> 00:00:35.802
+It never decides what is safe.
+
+13
+00:00:36.544 --> 00:00:41.294
+Loss one: two leaders. The rule: each server votes once per term,
+
+14
+00:00:41.444 --> 00:00:43.574
+and a candidate needs three of five.
+
+15
+00:00:43.880 --> 00:00:47.610
+Any two groups of three share a server, and that server voted once.
+
+16
+00:00:47.889 --> 00:00:50.229
+So two leaders cannot win the same term.
+
+17
+00:00:50.480 --> 00:00:52.300
+In this lecture's three-server test,
+
+18
+00:00:52.410 --> 00:00:55.680
+a server that forgot its vote let two leaders win the same term.
+
+19
+00:00:56.290 --> 00:00:59.750
+In this lecture's simulation, with every timeout the same,
+
+20
+00:00:59.870 --> 00:01:03.180
+ninety-three point eight percent of elections needed more than one round.
+
+21
+00:01:03.452 --> 00:01:07.042
+Eighty-one point five percent still had no leader after ten seconds.
+
+22
+00:01:07.312 --> 00:01:09.622
+With a spread from one fifty to three hundred,
+
+23
+00:01:09.712 --> 00:01:12.382
+only six point four percent needed a second round.
+
+24
+00:01:12.872 --> 00:01:15.442
+The median was one hundred sixty-eight milliseconds.
+
+25
+00:01:16.067 --> 00:01:18.977
+Loss two: a new leader missing a committed entry.
+
+26
+00:01:19.238 --> 00:01:21.748
+The rule: a server refuses to vote for a candidate
+
+27
+00:01:21.768 --> 00:01:24.098
+whose log is less up to date than its own.
+
+28
+00:01:24.361 --> 00:01:28.471
+The later last term is more up to date; if tied, the longer log.
+
+29
+00:01:28.773 --> 00:01:32.533
+A committed entry is on a majority, and a winner needs a majority.
+
+30
+00:01:32.800 --> 00:01:36.780
+So some voter holds the entry, and would refuse a candidate without it.
+
+31
+00:01:37.423 --> 00:01:39.513
+Loss three: logs that disagree.
+
+32
+00:01:39.883 --> 00:01:42.953
+The new leader, in term eight, repairs a follower.
+
+33
+00:01:43.225 --> 00:01:46.305
+It asks, does your entry before this one match mine?
+
+34
+00:01:46.564 --> 00:01:49.674
+If not, it steps back one entry and asks again.
+
+35
+00:01:49.934 --> 00:01:53.274
+This follower held four entries, so it took seven rounds.
+
+36
+00:01:53.550 --> 00:01:57.560
+Then the leader copies everything after the match, overwriting any conflict.
+
+37
+00:01:57.850 --> 00:02:00.310
+Entries overwritten this way were never committed.
+
+38
+00:02:00.928 --> 00:02:03.648
+Loss four: a majority that is not a commit.
+
+39
+00:02:03.935 --> 00:02:06.985
+An entry from term two sits on three of five servers.
+
+40
+00:02:07.256 --> 00:02:09.196
+Counting copies would call it committed.
+
+41
+00:02:09.676 --> 00:02:12.786
+But S5, whose last entry is from term three,
+
+42
+00:02:12.936 --> 00:02:15.076
+can still win a later term and overwrite it.
+
+43
+00:02:15.346 --> 00:02:18.996
+So a leader counts copies only for entries from its own term.
+
+44
+00:02:19.268 --> 00:02:22.808
+When one reaches a majority, everything before it is committed too.
+
+45
+00:02:23.438 --> 00:02:25.008
+We replayed this in code.
+
+46
+00:02:25.398 --> 00:02:28.718
+With the rule kept, S1's commit index stays zero.
+
+47
+00:02:28.970 --> 00:02:33.730
+S5 later wins term five and overwrites index two on three other servers,
+
+48
+00:02:33.970 --> 00:02:35.580
+and nothing committed is lost.
+
+49
+00:02:35.849 --> 00:02:38.869
+With the rule removed, S1 commits index two,
+
+50
+00:02:39.049 --> 00:02:41.959
+and the checker reports a safety violation at that index.
+
+51
+00:02:42.580 --> 00:02:47.470
+One caution. In this lecture's test, three thousand random schedules with crashes,
+
+52
+00:02:47.620 --> 00:02:50.470
+restarts and cut links left the correct rule intact.
+
+53
+00:02:50.742 --> 00:02:52.362
+The broken rule passed too.
+
+54
+00:02:52.652 --> 00:02:54.642
+Only the hand-built schedule caught it.
+
+55
+00:02:54.928 --> 00:02:57.438
+Write the hard cases down as directed tests.
+
+56
+00:02:57.706 --> 00:03:00.246
+Votes and log rules keep committed entries safe.

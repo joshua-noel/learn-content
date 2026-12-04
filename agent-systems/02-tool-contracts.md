@@ -6,7 +6,7 @@ slug: tool-contracts
 title: Tool contracts
 promise: Define a tool so that bad calls are caught, good calls are traceable, every failure tells the model what to do next, and you can measure whether the tool is any good.
 visibility: public
-video: false
+video: true
 minutes: 46
 objectives:
   - Name the four parts of a tool contract and say who writes each one.

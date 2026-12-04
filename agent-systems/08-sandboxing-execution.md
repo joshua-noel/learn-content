@@ -6,7 +6,7 @@ slug: sandboxing-execution
 title: Sandboxing execution
 promise: Choose and combine isolation layers for a tool that runs code, and predict which layer stops which attack.
 visibility: public
-video: false
+video: true
 minutes: 38
 objectives:
   - "Name the question each isolation layer answers: what it can see, which system calls it can make, how much it can use, which privileges it holds, and whose kernel it asks."
