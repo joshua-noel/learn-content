@@ -149,53 +149,53 @@ drop code, placeholder text, lines that are not full sentences, and repeats.
 Then someone chooses how much of each source to read.
 
 38
-00:02:06.030 --> 00:02:11.650
+00:02:06.030 --> 00:02:11.780
 GPT-3 read its filtered web crawl zero point four four times, less than once.
 
 39
-00:02:11.918 --> 00:02:15.178
+00:02:12.056 --> 00:02:15.316
 The encyclopedia was six tenths of a percent of the tokens.
 
 40
-00:02:15.451 --> 00:02:19.511
+00:02:15.589 --> 00:02:19.599
 It supplied three percent of the mix, and was read three point four times.
 
 41
-00:02:20.132 --> 00:02:22.172
+00:02:20.225 --> 00:02:22.265
 Repeating small data has a price.
 
 42
-00:02:22.472 --> 00:02:26.322
+00:02:22.565 --> 00:02:26.415
 I trained a tiny model on twenty kilobytes, about a hundred passes.
 
 43
-00:02:26.592 --> 00:02:30.192
+00:02:26.685 --> 00:02:30.285
 Its loss on the text it trains on falls to zero point three eight.
 
 44
-00:02:30.464 --> 00:02:33.844
+00:02:30.557 --> 00:02:33.937
 Its loss on text it never saw falls to three point oh six,
 
 45
-00:02:34.004 --> 00:02:37.654
+00:02:34.097 --> 00:02:37.747
 then climbs back to five point two six, close to a blind guess.
 
 46
-00:02:37.926 --> 00:02:40.126
+00:02:38.019 --> 00:02:40.219
 One run, but the shape is the point.
 
 47
-00:02:40.749 --> 00:02:45.269
+00:02:40.842 --> 00:02:45.362
 One loop: predict, measure the surprise, change every parameter a little.
 
 48
-00:02:45.524 --> 00:02:48.074
+00:02:45.617 --> 00:02:48.167
 The objective decides which positions are scored.
 
 49
-00:02:48.514 --> 00:02:50.544
+00:02:48.607 --> 00:02:50.637
 The data decides what the model can learn.
 
 50
-00:02:50.810 --> 00:02:54.350
+00:02:50.904 --> 00:02:54.444
 And the loss only says how well it predicts text like its training text.
